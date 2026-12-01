@@ -69,6 +69,11 @@
           "script": "linear_a/apply_hand_corrections_2026-10-15.py",
           "command": "python3 linear_a/apply_hand_corrections_2026-10-15.py",
           "record": "ERRATA.md"
+        },
+        {
+          "script": "linear_a/apply_lineara_raw_glyphs_2026-10-17.py",
+          "command": "python3 linear_a/apply_lineara_raw_glyphs_2026-10-17.py /path/to/mwenge--lineara.xyz",
+          "record": "verification/lineara-raw-glyphs-2026-10-17.md"
         }
       ],
       "note": "The script that first built this file is not in this repository, so the file is hand-maintained here. Every later change is a dated post-pass script in linear_a/, listed in post_passes in the order it ran."
@@ -553,9 +558,10 @@
         "RILA Supplement 1 (Del Freo, Zurbach 2024) pp. 77, 80, 81, 83 and its sign index",
         "Karetsou, Godart, Olivier, Minos 37-38 (2002-2003) pp. 443-446",
         "Del Freo, Rapport 2016-2021, Ariadne Suppl. 5 (2024) p. 106",
-        "a reader's register of differences, 2026-10-14 (row numbers), held in the private companion repository"
+        "a reader's register of differences, 2026-10-14 (row numbers), held in the private companion repository",
+        "Muhly, Olivier, ArchEph 2008 p. 204 (SY Za 2, for the glyph text)"
       ],
-      "note": "Read from the page images by hand; each entry names its page and crop image (the crops are in the private companion repository, in the research folder of the 2026-10-15 verification). Sign values from linear_a/data/signs.json. See ERRATA.md."
+      "note": "Read from the page images by hand; each entry names its page and crop image (the crops are in the private companion repository, in the research folder of the 2026-10-15 verification). Sign values from linear_a/data/signs.json. See ERRATA.md. 2026-10-17: the entries also apply to the glyph text (applies_to, glyph_layer_new, glyph_rule); three rows carry glyph tokens the editions print outside the words (SY Za 2 OLIV and divider, OLE; PK Za 27 the opening lacuna and divider), each with glyph_source."
     }
   }
 }

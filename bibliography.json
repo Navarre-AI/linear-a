@@ -1,15 +1,15 @@
 {
  "schema": "lineara bibliography v1, generated from the private works master",
  "generated": "2026-10-17",
- "master_sha256": "33c5d00807b2b222af9e570a8dee1b173083aa909e71e5c1fca58fbe1177b57b",
+ "master_sha256": "672cacbc6f808a24c114672595be5dedb21af4d30be2392355b3163cb993a431",
  "counts": {
-  "works": 746,
-  "files": 823,
-  "verified": 427,
+  "works": 745,
+  "files": 822,
+  "verified": 426,
   "candidate": 95,
   "unresolved": 220,
   "none": 4,
-  "held_not_listed": 1
+  "held_not_listed": 2
  },
  "works": [
   {
@@ -1134,6 +1134,46 @@
    "private_paths_other": []
   },
   {
+   "work_id": "bda49631-2d0b-5402-9491-3bfe88d584d3",
+   "citation": "Cline, E. H. (1998). Welcoming Remarks. The Aegean and the Orient in the Second Millennium. Proceedings of the 50th Anniversary Symposium, Cincinnati, 18-20 April 1997 (Aegaeum 18), ed. E.H. Cline and D. Harris-Cline, Liège and Austin.",
+   "authors": [
+    "Cline, Eric H."
+   ],
+   "year": 1998,
+   "title": "Welcoming Remarks",
+   "container": "The Aegean and the Orient in the Second Millennium. Proceedings of the 50th Anniversary Symposium, Cincinnati, 18-20 April 1997 (Aegaeum 18), ed. E.H. Cline and D. Harris-Cline, Liège and Austin",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null,
+   "public_url": "https://web.archive.org/web/20160327032516/http://www2.ulg.ac.be/archgrec/IMG/aegeum/aegaeum18(pdf)/05%20Welcome%201.pdf",
+   "open_access": true,
+   "link_status": "candidate",
+   "category": "BIBLIOGRAPHIC",
+   "files": null,
+   "private_path": "references/bibliographic/Cline-1998-Ch05-Welcoming-Remarks-Day1-Aegaeum18.pdf",
+   "private_paths_other": []
+  },
+  {
+   "work_id": "8661247f-8fbc-5fb3-a1e2-3a122eb80797",
+   "citation": "Discussion (chaired by Cline) (1998). Closing session and final remarks. In The Aegean and the Orient in the Second Millennium, ed. E.H. Cline and D. Harris-Cline (Aegaeum 18), Liège. https://web.archive.org/web/20041028195309/http://www.ulg.ac.be/archgrec/aegaeum18.html",
+   "authors": null,
+   "year": 1998,
+   "title": "Closing session and final remarks",
+   "container": "The Aegean and the Orient in the Second Millennium, ed. E.H. Cline and D. Harris-Cline (Aegaeum 18), Liège",
+   "volume": "18",
+   "issue": null,
+   "pages": null,
+   "doi": null,
+   "public_url": "https://web.archive.org/web/20041028195309/http://www.ulg.ac.be/archgrec/aegaeum18.html",
+   "open_access": null,
+   "link_status": "candidate",
+   "category": "BIBLIOGRAPHIC",
+   "files": null,
+   "private_path": "references/bibliographic/Cline-1998-Ch38-Closing-Session-Aegaeum18.pdf",
+   "private_paths_other": []
+  },
+  {
    "work_id": "6b58c0d8-338d-53e9-9e00-7f0ef06e5e7f",
    "citation": "Cline and Harris-Cline (1998). Prolegomena to the Cincinnati Conference. In The Aegean and the Orient in the Second Millennium (Aegaeum 18), ed. E.H. Cline and D. Harris-Cline, Liège and Austin.",
    "authors": [
@@ -1302,30 +1342,6 @@
    "private_paths_other": []
   },
   {
-   "work_id": "d7acb9a4-f6f2-5815-8bb0-e32a448f5ed1",
-   "citation": "Evans, A. (1930). The Palace of Minos: A Comparative Account of the Successive Stages of the Early Cretan Civilization as Illustrated by the Discoveries at Knossos, Vol. III. London: Macmillan.",
-   "authors": [
-    "Evans, Arthur"
-   ],
-   "year": 1930,
-   "title": "The Palace of Minos: A Comparative Account of the Successive Stages of the Early Cretan Civilization as Illustrated by the Discoveries at Knossos, Vol. III",
-   "container": "London: Macmillan",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "doi": null,
-   "public_url": "https://archive.org/details/palaceofminos0003arth",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "BIBLIOGRAPHIC",
-   "files": "3 files (chunk, full)",
-   "private_path": "references/bibliographic/Evans_1928_Palace_of_Minos_Vol_III.pdf",
-   "private_paths_other": [
-    "references/bibliographic/Evans_1928_Palace_of_Minos_Vol_III_chunk1of2.pdf",
-    "references/bibliographic/Evans_1928_Palace_of_Minos_Vol_III_chunk2of2.pdf"
-   ]
-  },
-  {
    "work_id": "504c0cfc-992d-5386-a303-657d1daef1bd",
    "citation": "Evans, A. (1928). The Palace of Minos: A Comparative Account of the Successive Stages of the Early Cretan Civilization as Illustrated by the Discoveries at Knossos, Vol. II, Part I. London: Macmillan.",
    "authors": [
@@ -1345,6 +1361,30 @@
    "files": null,
    "private_path": "references/bibliographic/Evans_1928_Palace_of_Minos_Vol_II_Pt_1.pdf",
    "private_paths_other": []
+  },
+  {
+   "work_id": "d7acb9a4-f6f2-5815-8bb0-e32a448f5ed1",
+   "citation": "Evans, A. (1930). The Palace of Minos: A Comparative Account of the Successive Stages of the Early Cretan Civilization as Illustrated by the Discoveries at Knossos, Vol. III. London: Macmillan.",
+   "authors": [
+    "Evans, Arthur"
+   ],
+   "year": 1930,
+   "title": "The Palace of Minos: A Comparative Account of the Successive Stages of the Early Cretan Civilization as Illustrated by the Discoveries at Knossos, Vol. III",
+   "container": "London: Macmillan",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null,
+   "public_url": "https://archive.org/details/palaceofminos0003arth",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "BIBLIOGRAPHIC",
+   "files": "3 files (chunk, full)",
+   "private_path": "references/bibliographic/Evans_1930_Palace_of_Minos_Vol_III.pdf",
+   "private_paths_other": [
+    "references/bibliographic/Evans_1930_Palace_of_Minos_Vol_III_chunk1of2.pdf",
+    "references/bibliographic/Evans_1930_Palace_of_Minos_Vol_III_chunk2of2.pdf"
+   ]
   },
   {
    "work_id": "9c6cd3c6-2703-500a-b5df-5f386b5a3d36",
@@ -1457,27 +1497,6 @@
    "private_paths_other": [
     "references/inbox/salgarella-petrakis-2026-worlds/related-papers/Review_of_Philppa_Steele_2024_Exploring.pdf"
    ]
-  },
-  {
-   "work_id": "bda49631-2d0b-5402-9491-3bfe88d584d3",
-   "citation": "Cline, E. H. (1998). Welcoming Remarks. The Aegean and the Orient in the Second Millennium. Proceedings of the 50th Anniversary Symposium, Cincinnati, 18-20 April 1997 (Aegaeum 18), ed. E.H. Cline and D. Harris-Cline, Liège and Austin.",
-   "authors": [
-    "Cline, Eric H."
-   ],
-   "year": 1998,
-   "title": "Welcoming Remarks",
-   "container": "The Aegean and the Orient in the Second Millennium. Proceedings of the 50th Anniversary Symposium, Cincinnati, 18-20 April 1997 (Aegaeum 18), ed. E.H. Cline and D. Harris-Cline, Liège and Austin",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "doi": null,
-   "public_url": "https://web.archive.org/web/20160327032516/http://www2.ulg.ac.be/archgrec/IMG/aegeum/aegaeum18(pdf)/05%20Welcome%201.pdf",
-   "open_access": true,
-   "link_status": "candidate",
-   "category": "BIBLIOGRAPHIC",
-   "files": null,
-   "private_path": "references/bibliographic/Kantor-1998-Ch05-Welcoming-Remarks-Day1-Aegaeum18.pdf",
-   "private_paths_other": []
   },
   {
    "work_id": "07a65373-8a05-507e-bd2f-41d9d9cd16a9",
@@ -1683,9 +1702,9 @@
    "public_url": "https://openlibrary.org/books/OL391339M",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
-   "private_path": "references/bibliographic/Pope_1975_Story_of_Decipherment_Thames_Hudson.pdf",
+   "private_path": "references/bibliographic/Pope_1999_Story_of_Decipherment_Revised_Ed_Thames_Hudson.pdf",
    "private_paths_other": []
   },
   {
@@ -1702,7 +1721,7 @@
    "public_url": "https://sites.utexas.edu/scripts/",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "BIBLIOGRAPHIC",
    "files": null,
    "private_path": "references/bibliographic/Program-in-Aegean-Scripts-and-Prehistory.pdf",
    "private_paths_other": []
@@ -1748,27 +1767,6 @@
    "category": "BIBLIOGRAPHIC",
    "files": null,
    "private_path": "references/bibliographic/Sacconi-Godart-2026-Pasiphae-e-i-suoi-Vent-anni-Pasiphae20.pdf",
-   "private_paths_other": []
-  },
-  {
-   "work_id": "8661247f-8fbc-5fb3-a1e2-3a122eb80797",
-   "citation": "Cline, E. H. (1998). Closing session and final remarks. In The Aegean and the Orient in the Second Millennium, ed. E.H. Cline and D. Harris-Cline (Aegaeum 18), Liège. https://web.archive.org/web/20041028195309/http://www.ulg.ac.be/archgrec/aegaeum18.html",
-   "authors": [
-    "Cline, Eric H."
-   ],
-   "year": 1998,
-   "title": "Closing session and final remarks",
-   "container": "The Aegean and the Orient in the Second Millennium, ed. E.H. Cline and D. Harris-Cline (Aegaeum 18), Liège",
-   "volume": "18",
-   "issue": null,
-   "pages": null,
-   "doi": null,
-   "public_url": "https://web.archive.org/web/20041028195309/http://www.ulg.ac.be/archgrec/aegaeum18.html",
-   "open_access": null,
-   "link_status": "candidate",
-   "category": "BIBLIOGRAPHIC",
-   "files": null,
-   "private_path": "references/bibliographic/Various-1998-Ch38-Closing-Session-Aegaeum18.pdf",
    "private_paths_other": []
   },
   {
@@ -2005,7 +2003,7 @@
    "link_status": "unresolved",
    "category": "COMPARATIVE",
    "files": null,
-   "private_path": "references/comparative/Baroni_2014_Alphabetic_vs_Non_Alphabetic_Writing.pdf",
+   "private_path": "references/comparative/Baroni_2011_Alphabetic_vs_Non_Alphabetic_Writing_RivLing_23.pdf",
    "private_paths_other": []
   },
   {
@@ -2216,7 +2214,7 @@
    "link_status": "candidate",
    "category": "COMPARATIVE",
    "files": null,
-   "private_path": "references/comparative/Bourogiannis_2021_Between-Scripts-And-Languages_Understanding-Relations-II-Ch-9.pdf",
+   "private_path": "references/comparative/Bourogiannis_2020_Between-Scripts-And-Languages_Understanding-Relations-II-Ch-9.pdf",
    "private_paths_other": []
   },
   {
@@ -2582,6 +2580,27 @@
    "private_paths_other": []
   },
   {
+   "work_id": "254702b7-f638-575b-ba16-b75e72088df3",
+   "citation": "Doob, P. R. (1990). The Idea of the Labyrinth from Classical Antiquity through the Middle Ages. Cornell University Press, Ithaca and London. https://doi.org/10.7591/9781501738463",
+   "authors": [
+    "Doob, Penelope Reed"
+   ],
+   "year": 1990,
+   "title": "The Idea of the Labyrinth from Classical Antiquity through the Middle Ages",
+   "container": "Cornell University Press, Ithaca and London",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": "10.7591/9781501738463",
+   "public_url": "https://doi.org/10.7591/9781501738463",
+   "open_access": true,
+   "link_status": "candidate",
+   "category": "COMPARATIVE",
+   "files": null,
+   "private_path": "references/comparative/Doob_1990_Idea_of_the_Labyrinth_Cornell.pdf",
+   "private_paths_other": []
+  },
+  {
    "work_id": "4bde0be2-b59b-53ca-a3fb-64f051af3620",
    "citation": "Doumas (1987). Early Cycladic Society: The Evidence from the Graves.",
    "authors": [
@@ -2815,6 +2834,27 @@
    "private_paths_other": []
   },
   {
+   "work_id": "ab5595aa-f297-5518-a36a-9872a46427d6",
+   "citation": "Gelb, I. J. (1969). Sequential Reconstruction of Proto-Akkadian. Assyriological Studies 18, Chicago: The University of Chicago Press. https://archive.org/details/sequentialrecons0000gelb",
+   "authors": [
+    "Gelb, Ignace J."
+   ],
+   "year": 1969,
+   "title": "Sequential Reconstruction of Proto-Akkadian",
+   "container": "Assyriological Studies 18, Chicago: The University of Chicago Press",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": null,
+   "public_url": "https://archive.org/details/sequentialrecons0000gelb",
+   "open_access": false,
+   "link_status": "verified",
+   "category": "COMPARATIVE",
+   "files": null,
+   "private_path": "references/comparative/Gelb_1969_Sequential_Reconstruction_Proto_Akkadian_AS_18.pdf",
+   "private_paths_other": []
+  },
+  {
    "work_id": "424592ed-f6fd-598e-96d3-4c0e6db8696b",
    "citation": "Grigore, G. (2017). Polyfunctional Latin graphemes used in writing the spoken Arabic of Siirt. Jerusalem Studies in Arabic and Islam 44.",
    "authors": [
@@ -2917,6 +2957,27 @@
    "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/comparative/Gordon-1954-Ugarit-and-Caphtor-Minos3.pdf",
+   "private_paths_other": []
+  },
+  {
+   "work_id": "b0e98245-9b32-5c9e-9570-74df9dc67a3d",
+   "citation": "Hackl, J. (2009). Uruk, syllabic, and other peculiarities of LB orthography. N.A.B.U. 2009 n°4 (décembre), note 65.",
+   "authors": [
+    "Hackl, Johannes"
+   ],
+   "year": 2009,
+   "title": "Uruk, syllabic, and other peculiarities of LB orthography",
+   "container": "N.A.B.U. (Nouvelles Assyriologiques Brèves et Utilitaires)",
+   "volume": "2009",
+   "issue": "4",
+   "pages": null,
+   "doi": null,
+   "public_url": "https://sepoa.fr/wp/wp-content/uploads/2012/06/2009-4.pdf",
+   "open_access": true,
+   "link_status": "candidate",
+   "category": "COMPARATIVE",
+   "files": null,
+   "private_path": "references/comparative/Hackl_2009_Uruk_Syllabic_LB_Orthography_NABU_2009_65.pdf",
    "private_paths_other": []
   },
   {
@@ -3366,27 +3427,6 @@
    "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/comparative/Killebrew-1998-Ch20-Aegean-Style-Material-Canaan-Aegaeum18.pdf",
-   "private_paths_other": []
-  },
-  {
-   "work_id": "254702b7-f638-575b-ba16-b75e72088df3",
-   "citation": "Doob, P. R. (1990). The Idea of the Labyrinth from Classical Antiquity through the Middle Ages. Cornell University Press, Ithaca and London. https://doi.org/10.7591/9781501738463",
-   "authors": [
-    "Doob, Penelope Reed"
-   ],
-   "year": 1990,
-   "title": "The Idea of the Labyrinth from Classical Antiquity through the Middle Ages",
-   "container": "Cornell University Press, Ithaca and London",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "doi": "10.7591/9781501738463",
-   "public_url": "https://doi.org/10.7591/9781501738463",
-   "open_access": true,
-   "link_status": "candidate",
-   "category": "COMPARATIVE",
-   "files": null,
-   "private_path": "references/comparative/Kitts_2010_Idea_of_the_Labyrinth.pdf",
    "private_paths_other": []
   },
   {
@@ -4173,27 +4213,6 @@
    "private_paths_other": []
   },
   {
-   "work_id": "b0e98245-9b32-5c9e-9570-74df9dc67a3d",
-   "citation": "Hackl, J. (2009). Uruk, syllabic, and other peculiarities of LB orthography. N.A.B.U. 2009 n°4 (décembre), note 65.",
-   "authors": [
-    "Hackl, Johannes"
-   ],
-   "year": 2009,
-   "title": "Uruk, syllabic, and other peculiarities of LB orthography",
-   "container": "N.A.B.U. (Nouvelles Assyriologiques Brèves et Utilitaires)",
-   "volume": "2009",
-   "issue": "4",
-   "pages": null,
-   "doi": null,
-   "public_url": "https://sepoa.fr/wp/wp-content/uploads/2012/06/2009-4.pdf",
-   "open_access": true,
-   "link_status": "candidate",
-   "category": "COMPARATIVE",
-   "files": null,
-   "private_path": "references/comparative/Petrakis_2010_Uruk_syllabic_NABU_2009.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "c2031654-c02b-5c8b-9ac0-d8c43761fd65",
    "citation": "Petrakis (year not verified). The arrival of the rhyton in Early Mycenaean Greece.",
    "authors": [
@@ -4485,7 +4504,7 @@
    "link_status": "verified",
    "category": "COMPARATIVE",
    "files": null,
-   "private_path": "references/comparative/Sheratt-1998-Ch37-Small-Worlds-Interaction-Identity-Aegaeum1.pdf",
+   "private_path": "references/comparative/Sherratt-1998-Ch37-Small-Worlds-Interaction-Identity-Aegaeum18.pdf",
    "private_paths_other": []
   },
   {
@@ -4633,27 +4652,6 @@
    "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/comparative/Sturmer-1987-Ch11-Keramik-der-Nekropole-von-Chrysolakkos-Aeg.pdf",
-   "private_paths_other": []
-  },
-  {
-   "work_id": "ab5595aa-f297-5518-a36a-9872a46427d6",
-   "citation": "Gelb, I. J. (1969). Sequential Reconstruction of Proto-Akkadian. Assyriological Studies 18, Chicago: The University of Chicago Press. https://archive.org/details/sequentialrecons0000gelb",
-   "authors": [
-    "Gelb, Ignace J."
-   ],
-   "year": 1969,
-   "title": "Sequential Reconstruction of Proto-Akkadian",
-   "container": "Assyriological Studies 18, Chicago: The University of Chicago Press",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "doi": null,
-   "public_url": "https://archive.org/details/sequentialrecons0000gelb",
-   "open_access": false,
-   "link_status": "verified",
-   "category": "COMPARATIVE",
-   "files": null,
-   "private_path": "references/comparative/The_Assyrian_Dictionary_of_the_Oriental.pdf",
    "private_paths_other": []
   },
   {
@@ -5733,27 +5731,6 @@
    "private_paths_other": []
   },
   {
-   "work_id": "f10fd8cf-4c63-5267-b374-f413c5ed3872",
-   "citation": "Duhoux, Y. (2002). Review of A. Bartoněk, Handbuch des mykenischen Griechisch (Heidelberg 2003). Minos 37-38, 453-456.",
-   "authors": [
-    "Duhoux, Yves"
-   ],
-   "year": 2002,
-   "title": "Review of A. Bartoněk, Handbuch des mykenischen Griechisch (Heidelberg 2003)",
-   "container": "Minos",
-   "volume": "37-38",
-   "issue": null,
-   "pages": "453-456",
-   "doi": null,
-   "public_url": "https://revistas.usal.es/dos/index.php/0544-3733/article/view/16501",
-   "open_access": true,
-   "link_status": "verified",
-   "category": "INBOX",
-   "files": null,
-   "private_path": "references/core/ANTONIN-BARTONEK-Handbuch-des-mykenische.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "9592f1cf-d87a-5de3-a7ea-b0480a63a1cb",
    "citation": "Alberti, M. E., Dionisio, G. and Jasink, A. M. (eds.) (2025). Meaningful Practices: Non-scribal Communication in the Aegean and the Near East during the Bronze Age. Strumenti per la didattica e la ricerca (Periploi). https://doi.org/10.36253/979-12-215-0765-2",
    "authors": [
@@ -6057,7 +6034,7 @@
    "link_status": "candidate",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Boyes_Steele_2020_Understanding_Relations_Between_Scripts_Vol1.pdf",
+   "private_path": "references/core/Boyes_Steele_2020_Understanding_Relations_Between_Scripts_Vol2_Early_Alphabets.pdf",
    "private_paths_other": []
   },
   {
@@ -6080,7 +6057,7 @@
    "link_status": "verified",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Boyes_etal_eds_2023_Social_Cultural_Contexts_Historic_Writing.pdf",
+   "private_path": "references/core/Boyes_etal_eds_2021_Social_Cultural_Contexts_Historic_Writing.pdf",
    "private_paths_other": []
   },
   {
@@ -6252,7 +6229,7 @@
    "public_url": "https://phl.uoc.gr/publications/supplement-series/",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/core/Civitillo_2024_CH_LA_Seal_Stones_Ariadne_S5.pdf",
    "private_paths_other": []
@@ -6306,29 +6283,6 @@
    ]
   },
   {
-   "work_id": "f369960d-6a03-5569-94fb-26e2a0cc9006",
-   "citation": "Davis, B., Maran, J. and Wirghová, S. (2014). A New Cypro-Minoan Inscription from Tiryns: TIRY Avas 002. Kadmos 53(1-2), 91-109. https://doi.org/10.1515/kadmos-2014-0005",
-   "authors": [
-    "Davis, Brent",
-    "Maran, Joseph",
-    "Wirghová, Soňa"
-   ],
-   "year": 2014,
-   "title": "A New Cypro-Minoan Inscription from Tiryns: TIRY Avas 002",
-   "container": "Kadmos",
-   "volume": "53",
-   "issue": "1-2",
-   "pages": "91-109",
-   "doi": "10.1515/kadmos-2014-0005",
-   "public_url": "https://doi.org/10.1515/kadmos-2014-0005",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "CORE",
-   "files": null,
-   "private_path": "references/core/Cypro_Minoan_2025_Tiryns_Inscription.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "dad5a232-adab-5746-8384-c0064f228705",
    "citation": "Davis, S. (1967). The Decipherment of the Minoan Linear A and Pictographic Scripts.",
    "authors": [
@@ -6344,7 +6298,7 @@
    "public_url": "https://archive.org/details/deciphermentofmi0000simo",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/core/DavisS_1967_Decipherment_Minoan_LA_Pictographic_Witwatersrand.pdf",
    "private_paths_other": []
@@ -6457,6 +6411,29 @@
    "private_paths_other": [
     "references/inbox/davis-2026-undeciphered/Davis_2026_Undeciphered_all.pdf"
    ]
+  },
+  {
+   "work_id": "f369960d-6a03-5569-94fb-26e2a0cc9006",
+   "citation": "Davis, B., Maran, J. and Wirghová, S. (2014). A New Cypro-Minoan Inscription from Tiryns: TIRY Avas 002. Kadmos 53(1-2), 91-109. https://doi.org/10.1515/kadmos-2014-0005",
+   "authors": [
+    "Davis, Brent",
+    "Maran, Joseph",
+    "Wirghová, Soňa"
+   ],
+   "year": 2014,
+   "title": "A New Cypro-Minoan Inscription from Tiryns: TIRY Avas 002",
+   "container": "Kadmos",
+   "volume": "53",
+   "issue": "1-2",
+   "pages": "91-109",
+   "doi": "10.1515/kadmos-2014-0005",
+   "public_url": "https://doi.org/10.1515/kadmos-2014-0005",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "CORE",
+   "files": null,
+   "private_path": "references/core/Davis_Maran_Wirghova_2014_New_Cypro_Minoan_Inscription_Tiryns_Kadmos_53.pdf",
+   "private_paths_other": []
   },
   {
    "work_id": "8b017d13-19e9-59b6-8be1-a5229cb0ef82",
@@ -6581,9 +6558,31 @@
    "public_url": "https://phl.uoc.gr/publications/supplement-series/",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/core/DelFreo_2024_Rapport_CH_LA_LB_2016_2021_Ariadne_S5.pdf",
+   "private_paths_other": []
+  },
+  {
+   "work_id": "d53d3e97-1d10-5b22-8a3c-3b417dac8c23",
+   "citation": "Del Freo, M. and Zurbach, J. (2011). La préparation d'un supplément au Recueil des inscriptions en linéaire A. Observations à partir d'un travail en cours. Bulletin de correspondance hellénique 135(1), 73-97. https://doi.org/10.3406/bch.2011.7827",
+   "authors": [
+    "Del Freo, Maurizio",
+    "Zurbach, Julien"
+   ],
+   "year": 2011,
+   "title": "La préparation d'un supplément au Recueil des inscriptions en linéaire A. Observations à partir d'un travail en cours",
+   "container": "Bulletin de correspondance hellénique",
+   "volume": "135",
+   "issue": "1",
+   "pages": "73-97",
+   "doi": "10.3406/bch.2011.7827",
+   "public_url": "https://doi.org/10.3406/bch.2011.7827",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "CORE",
+   "files": null,
+   "private_path": "references/core/DelFreo_Zurbach_2011_Preparation_Supplement_GORILA_BCH_135.pdf",
    "private_paths_other": []
   },
   {
@@ -6799,6 +6798,27 @@
    "private_paths_other": []
   },
   {
+   "work_id": "f10fd8cf-4c63-5267-b374-f413c5ed3872",
+   "citation": "Duhoux, Y. (2002). Review of A. Bartoněk, Handbuch des mykenischen Griechisch (Heidelberg 2003). Minos 37-38, 453-456.",
+   "authors": [
+    "Duhoux, Yves"
+   ],
+   "year": 2002,
+   "title": "Review of A. Bartoněk, Handbuch des mykenischen Griechisch (Heidelberg 2003)",
+   "container": "Minos",
+   "volume": "37-38",
+   "issue": null,
+   "pages": "453-456",
+   "doi": null,
+   "public_url": "https://revistas.usal.es/dos/index.php/0544-3733/article/view/16501",
+   "open_access": true,
+   "link_status": "verified",
+   "category": "BIBLIOGRAPHIC",
+   "files": null,
+   "private_path": "references/core/Duhoux_2002_2003_Review_Bartonek_Handbuch_Mykenischen_Griechisch_Minos_37_38.pdf",
+   "private_paths_other": []
+  },
+  {
    "work_id": "7bed88b6-bdb5-5101-b35f-da34e5678f13",
    "citation": "Duhoux, Y. (2009). Les langues du linéaire A et du disque de Phaestos.",
    "authors": [
@@ -6835,7 +6855,7 @@
    "public_url": "https://phl.uoc.gr/publications/supplement-series/",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/core/Egetmeyer_2024_Cypriot_Syllabic_Inscriptions_2016_2020_Ariadne_S5.pdf",
    "private_paths_other": []
@@ -6901,7 +6921,7 @@
    "link_status": "unresolved",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Evans_1909_Scripta_Minoa_Vol_II.pdf",
+   "private_path": "references/core/Evans_Myres_1952_Scripta_Minoa_Vol_II.pdf",
    "private_paths_other": []
   },
   {
@@ -7016,31 +7036,25 @@
    "private_paths_other": []
   },
   {
-   "work_id": "0c8db729-5c10-5351-b7f2-17adb727ac71",
-   "citation": "Rouvier, T., Louessard, A., Simonetti, E., Hybois, S., Bascou, J., Pontonnier, C., Pillet, H. and Sauret, C. (2022). Manual Wheelchair Biomechanics while Overcoming Various Environmental Barriers: A Systematic Review. PLOS ONE. https://doi.org/10.1371/journal.pone.0269657",
+   "work_id": "c9f85d5f-4248-5400-9fba-bdbe4be30f6f",
+   "citation": "Ferrara, S. and Weingarten, J. (2022). Cretan Hieroglyphic seals and script: a view from the East. Pasiphae 16. https://doi.org/10.19272/202233301007",
    "authors": [
-    "Rouvier, Théo",
-    "Louessard, Aude",
-    "Simonetti, Emeline",
-    "Hybois, Samuel",
-    "Bascou, Joseph",
-    "Pontonnier, Charles",
-    "Pillet, Hélène",
-    "Sauret, Christophe"
+    "Ferrara, Silvia",
+    "Weingarten, Judith"
    ],
    "year": 2022,
-   "title": "Manual Wheelchair Biomechanics while Overcoming Various Environmental Barriers: A Systematic Review",
-   "container": "PLOS ONE",
-   "volume": null,
+   "title": "Cretan Hieroglyphic seals and script: a view from the East",
+   "container": "Pasiphae",
+   "volume": "16",
    "issue": null,
    "pages": null,
-   "doi": "10.1371/journal.pone.0269657",
-   "public_url": "https://doi.org/10.1371/journal.pone.0269657",
-   "open_access": true,
+   "doi": "10.19272/202233301007",
+   "public_url": "https://doi.org/10.19272/202233301007",
+   "open_access": null,
    "link_status": "verified",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Ferrara_2022_Deep_Learning_Bronze_Age_Writing.pdf",
+   "private_path": "references/core/Ferrara-Weingarten-2022-Cretan-Hieroglyphic-Seals-and-Script.pdf",
    "private_paths_other": []
   },
   {
@@ -7241,7 +7255,7 @@
    "link_status": "verified",
    "category": "CORE",
    "files": "2 files (duplicate, full)",
-   "private_path": "references/core/Finlayson_2026_Form_Follows_Function_Aegean_BA_Writing.pdf",
+   "private_path": "references/core/Finlayson_2013_Form_Follows_Function_Aegean_BA_Writing.pdf",
    "private_paths_other": [
     "references/inbox/salgarella-petrakis-2026-worlds/related-papers/Form_Follows_Function_Writing_and_its_su.pdf"
    ]
@@ -7807,28 +7821,6 @@
    "private_paths_other": []
   },
   {
-   "work_id": "d53d3e97-1d10-5b22-8a3c-3b417dac8c23",
-   "citation": "Del Freo, M. and Zurbach, J. (2011). La préparation d'un supplément au Recueil des inscriptions en linéaire A. Observations à partir d'un travail en cours. Bulletin de correspondance hellénique 135(1), 73-97. https://doi.org/10.3406/bch.2011.7827",
-   "authors": [
-    "Del Freo, Maurizio",
-    "Zurbach, Julien"
-   ],
-   "year": 2011,
-   "title": "La préparation d'un supplément au Recueil des inscriptions en linéaire A. Observations à partir d'un travail en cours",
-   "container": "Bulletin de correspondance hellénique",
-   "volume": "135",
-   "issue": "1",
-   "pages": "73-97",
-   "doi": "10.3406/bch.2011.7827",
-   "public_url": "https://doi.org/10.3406/bch.2011.7827",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "CORE",
-   "files": null,
-   "private_path": "references/core/Godart_Olivier_2011_Preparation_GORILA_Supplement_BCH.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "57e9fe18-17a2-5901-94e0-dcaac7a22488",
    "citation": "Guidi, L. (1990). Greco λαβύρινθος: note di linguistica mediterranea. Minos.",
    "authors": [
@@ -7913,7 +7905,7 @@
    "link_status": "candidate",
    "category": "CORE",
    "files": "2 files (duplicate, full)",
-   "private_path": "references/core/Hallager_etal_2014_VRY_S_4_4_01_First_CH_Western_Crete.pdf",
+   "private_path": "references/core/Hallager_etal_2011_VRY_S_4_4_01_First_CH_Western_Crete_Kadmos_50.pdf",
    "private_paths_other": [
     "references/inbox/salgarella-petrakis-2026-worlds/related-papers/ERIK_HALLAGER_ELENI_PAPADOPOULOU_IRIS_TZ.pdf"
    ]
@@ -8022,7 +8014,7 @@
    "public_url": "https://doi.org/10.26248/ariadne.vi.1866",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/core/JimenezDelgado_2024_Mycenaean_Names_in_to_Minoan_Anthroponymy_Ariadne_S5.pdf",
    "private_paths_other": []
@@ -8485,7 +8477,7 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/core/Kazansky_2012_Evidence_for_Lycian_in_LA_Syllabary.pdf",
    "private_paths_other": []
@@ -8509,7 +8501,7 @@
    "link_status": "candidate",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Kiely_Perna_2014_Four_Unpublished_Cypriot_Syllabic_Inscriptions_BM.pdf",
+   "private_path": "references/core/Kiely_Perna_2010_Four_Unpublished_Cypriot_Syllabic_Inscriptions_BM_Kadmos_49.pdf",
    "private_paths_other": []
   },
   {
@@ -8981,6 +8973,28 @@
    "private_paths_other": [
     "references/inbox/salgarella-petrakis-2026-worlds/related-papers/Jose_L_Melena_Mycenaean_Writing_in_A_Com.pdf"
    ]
+  },
+  {
+   "work_id": "d92f341a-5da6-5546-b630-f57e11b664bc",
+   "citation": "Melena, José L., Palaima, Thomas G. (2001). 100 Years of Linear B from Knossos. American Journal of Archaeology 105(2), 316-320. https://doi.org/10.2307/507275",
+   "authors": [
+    "Melena, José L.",
+    "Palaima, Thomas G."
+   ],
+   "year": 2001,
+   "title": "100 Years of Linear B from Knossos",
+   "container": "American Journal of Archaeology",
+   "volume": "105",
+   "issue": "2",
+   "pages": "316-320",
+   "doi": "10.2307/507275",
+   "public_url": "https://doi.org/10.2307/507275",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "CORE",
+   "files": null,
+   "private_path": "references/core/Melena_Palaima_2001_100_Years_Linear_B_Knossos_AJA_105.pdf",
+   "private_paths_other": []
   },
   {
    "work_id": "63851c1c-9f0e-540f-b79d-63197223d778",
@@ -9902,28 +9916,6 @@
    "private_paths_other": []
   },
   {
-   "work_id": "d92f341a-5da6-5546-b630-f57e11b664bc",
-   "citation": "Melena, José L., Palaima, Thomas G. (2001). 100 Years of Linear B from Knossos. American Journal of Archaeology 105(2), 316-320. https://doi.org/10.2307/507275",
-   "authors": [
-    "Melena, José L.",
-    "Palaima, Thomas G."
-   ],
-   "year": 2001,
-   "title": "100 Years of Linear B from Knossos",
-   "container": "American Journal of Archaeology",
-   "volume": "105",
-   "issue": "2",
-   "pages": "316-320",
-   "doi": "10.2307/507275",
-   "public_url": "https://doi.org/10.2307/507275",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "CORE",
-   "files": null,
-   "private_path": "references/core/Palaima_2024_100_Years_Linear_B_Knossos.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "2786dbd4-77e0-57c8-a01b-923324d1f1cc",
    "citation": "Palmer (year not verified). Linear A commodities: a comparison of resources.",
    "authors": [
@@ -10004,7 +9996,7 @@
    "public_url": "https://doi.org/10.26248/ariadne.vi.1846",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/core/Perna_2024_Cypro_Minoan_Corpus_Rapporto_Ariadne_S5.pdf",
    "private_paths_other": []
@@ -10304,27 +10296,6 @@
    "private_paths_other": []
   },
   {
-   "work_id": "e6f37a00-57b0-5f1b-91e4-c5bbc5fdf7d5",
-   "citation": "Petrakis, Vassilis (2021). Transforming Expressions and Perceptions of Prestige in the Middle Helladic and Early Mycenaean Southwestern Peloponnese. (Social) Place and Space in Early Mycenaean Greece (Mykenische Studien 35), eds B. Eder and M. Zavadil, 295-. Austrian Academy of Sciences Press, Vienna. https://doi.org/10.1553/978oeaw88544",
-   "authors": [
-    "Petrakis, Vassilis"
-   ],
-   "year": 2021,
-   "title": "Transforming Expressions and Perceptions of Prestige in the Middle Helladic and Early Mycenaean Southwestern Peloponnese",
-   "container": "(Social) Place and Space in Early Mycenaean Greece (Mykenische Studien 35), eds B. Eder and M. Zavadil",
-   "volume": null,
-   "issue": null,
-   "pages": "295-",
-   "doi": "10.1553/978oeaw88544",
-   "public_url": "https://doi.org/10.1553/978oeaw88544",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "CORE",
-   "files": null,
-   "private_path": "references/core/Petrakis_2017_Transforming_Expressions_Perceptions_MS_35.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "8cc9b8a7-da96-5664-a94c-24064ff82cb7",
    "citation": "PETRAKIS, Vassilis (2020). THE ADVENTURES OF THE MYCENAEAN PALATIAL MEGARON. Neoteros, 283-309. https://doi.org/10.2307/j.ctv1q26kwq.46",
    "authors": [
@@ -10343,6 +10314,27 @@
    "category": "CORE",
    "files": null,
    "private_path": "references/core/Petrakis_2020_Adventures_Mycenaean_Palatial_Megaron.pdf",
+   "private_paths_other": []
+  },
+  {
+   "work_id": "e6f37a00-57b0-5f1b-91e4-c5bbc5fdf7d5",
+   "citation": "Petrakis, Vassilis (2021). Transforming Expressions and Perceptions of Prestige in the Middle Helladic and Early Mycenaean Southwestern Peloponnese. (Social) Place and Space in Early Mycenaean Greece (Mykenische Studien 35), eds B. Eder and M. Zavadil, 295-. Austrian Academy of Sciences Press, Vienna. https://doi.org/10.1553/978oeaw88544",
+   "authors": [
+    "Petrakis, Vassilis"
+   ],
+   "year": 2021,
+   "title": "Transforming Expressions and Perceptions of Prestige in the Middle Helladic and Early Mycenaean Southwestern Peloponnese",
+   "container": "(Social) Place and Space in Early Mycenaean Greece (Mykenische Studien 35), eds B. Eder and M. Zavadil",
+   "volume": null,
+   "issue": null,
+   "pages": "295-",
+   "doi": "10.1553/978oeaw88544",
+   "public_url": "https://doi.org/10.1553/978oeaw88544",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "CORE",
+   "files": null,
+   "private_path": "references/core/Petrakis_2021_Transforming_Expressions_Perceptions_MS_35.pdf",
    "private_paths_other": []
   },
   {
@@ -10671,28 +10663,6 @@
    ]
   },
   {
-   "work_id": "0ca376f4-9aad-56ec-bcf4-b2fd4f43b352",
-   "citation": "Salgarella, Ester, Castellan, Simon (2021). SigLA: The Signs of Linear A. A Palæographical Database. Grapholinguistics in the 21st Century 2020. Proceedings (Grapholinguistics and Its Applications 5), 945-962. https://doi.org/10.36824/2020-graf-salg",
-   "authors": [
-    "Salgarella, Ester",
-    "Castellan, Simon"
-   ],
-   "year": 2021,
-   "title": "SigLA: The Signs of Linear A. A Palæographical Database",
-   "container": "Grapholinguistics in the 21st Century 2020. Proceedings (Grapholinguistics and Its Applications 5)",
-   "volume": "5",
-   "issue": null,
-   "pages": "945-962",
-   "doi": "10.36824/2020-graf-salg",
-   "public_url": "https://doi.org/10.36824/2020-graf-salg",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "CORE",
-   "files": null,
-   "private_path": "references/core/Salgarella_2020_SigLA_Signs_of_Linear_A.pdf",
-   "private_paths_other": []
-  },
-  {
    "work_id": "baf19b4b-8d07-5134-afb7-76933748118b",
    "citation": "Salgarella, Ester (2020). A Note on the Linear A et B Ideogram AB 131/VIN(um) ‘Wine’ and Its Variants: References to Time Notation? Ktèma : civilisations de l'Orient, de la Grèce et de Rome antiques 45(1), 161-171. https://doi.org/10.3406/ktema.2020.2676",
    "authors": [
@@ -10826,6 +10796,28 @@
    "private_paths_other": [
     "references/inbox/salgarella-petrakis-2026-worlds/related-papers/SigLA_The_Signs_of_Linear_A_A_Palaeograp.pdf"
    ]
+  },
+  {
+   "work_id": "0ca376f4-9aad-56ec-bcf4-b2fd4f43b352",
+   "citation": "Salgarella, Ester, Castellan, Simon (2021). SigLA: The Signs of Linear A. A Palæographical Database. Grapholinguistics in the 21st Century 2020. Proceedings (Grapholinguistics and Its Applications 5), 945-962. https://doi.org/10.36824/2020-graf-salg",
+   "authors": [
+    "Salgarella, Ester",
+    "Castellan, Simon"
+   ],
+   "year": 2021,
+   "title": "SigLA: The Signs of Linear A. A Palæographical Database",
+   "container": "Grapholinguistics in the 21st Century 2020. Proceedings (Grapholinguistics and Its Applications 5)",
+   "volume": "5",
+   "issue": null,
+   "pages": "945-962",
+   "doi": "10.36824/2020-graf-salg",
+   "public_url": "https://doi.org/10.36824/2020-graf-salg",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "CORE",
+   "files": null,
+   "private_path": "references/core/Salgarella_Castellan_2021_SigLA_Signs_of_Linear_A_Grapholinguistics_5.pdf",
+   "private_paths_other": []
   },
   {
    "work_id": "0ee64ae8-8d50-5e18-8e74-98a0019b8a7e",
@@ -11154,30 +11146,9 @@
    "public_url": "https://doi.org/10.2307/j.ctvh1dr51.11",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
-   "files": null,
-   "private_path": "references/core/Steele-2017-URBS-Vol1-chapter6-via-CREWS.pdf",
-   "private_paths_other": []
-  },
-  {
-   "work_id": "9a653a09-da8b-50ea-80bf-c52ac66c9bb9",
-   "citation": "Valério, M. (2017). Script comparison in the investigation of Cypro-Minoan. In Understanding Relations Between Scripts. The Aegean Writing Systems, ed. P.M. Steele, Oxford & Philadelphia: Oxbow Books. https://doi.org/10.2307/j.ctvh1dr51.13",
-   "authors": [
-    "Valério, Miguel"
-   ],
-   "year": 2017,
-   "title": "Script comparison in the investigation of Cypro-Minoan",
-   "container": "Understanding Relations Between Scripts. The Aegean Writing Systems, ed. P.M. Steele, Oxford & Philadelphia: Oxbow Books",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "doi": "10.2307/j.ctvh1dr51.13",
-   "public_url": "https://doi.org/10.2307/j.ctvh1dr51.13",
-   "open_access": null,
-   "link_status": "verified",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Steele_2017_Script_Comparison_Cypro_Minoan.pdf",
+   "private_path": "references/core/Steele-2017-URBS-Vol1-chapter6-via-CREWS.pdf",
    "private_paths_other": []
   },
   {
@@ -11204,7 +11175,7 @@
    ]
   },
   {
-   "work_id": "362be7c8-2120-5dd6-90c6-932d73b242e1",
+   "work_id": "26806e37-2200-5ce3-8fd6-6a9e18ae6f75",
    "citation": "Steele, P. M. (2024). Exploring Writing Systems and Practices in the Bronze Age Aegean. Contexts of and Relations between Early Writing Systems 7, Oxford & Philadelphia: Oxbow Books. https://doi.org/10.2307/jj.9941114",
    "authors": [
     "Steele, Philippa M."
@@ -11221,9 +11192,9 @@
    "link_status": "verified",
    "category": "CORE",
    "files": "2 files (duplicate, full)",
-   "private_path": "references/core/Steele_2021_Exploring_Writing_Systems_Bronze_Age_Aegean.pdf",
+   "private_path": "references/core/Steele_2024_Exploring_Writing_Systems_Bronze_Age_Aegean.pdf",
    "private_paths_other": [
-    "references/core/Steele_2023_Exploring_Writing_Systems_CREWS_Vol3.pdf"
+    "references/core/Steele_2024_Exploring_Writing_Systems_Bronze_Age_Aegean_compressed.pdf"
    ]
   },
   {
@@ -11500,7 +11471,7 @@
    "link_status": "verified",
    "category": "CORE",
    "files": "3 files (duplicate, full)",
-   "private_path": "references/core/Tzachili_Karnava_2016_MINOS_Inscribed_Pithos.pdf",
+   "private_path": "references/core/Tzachili_Karnava_2016_Inscribed_Lychnos_Base_Akrotiri_Minos_39.pdf",
    "private_paths_other": [
     "references/core/Tzachili-2016-Inscribed-Lychnos-Base-Akrotiri-Minos39.pdf",
     "sources/repos/mwenge--lineara.xyz/papers/THEZb15.pdf"
@@ -11612,6 +11583,27 @@
    "category": "CORE",
    "files": null,
    "private_path": "references/core/Valerio_2007_Diktaian_Master_Linear_A.pdf",
+   "private_paths_other": []
+  },
+  {
+   "work_id": "9a653a09-da8b-50ea-80bf-c52ac66c9bb9",
+   "citation": "Valério, M. (2017). Script comparison in the investigation of Cypro-Minoan. In Understanding Relations Between Scripts. The Aegean Writing Systems, ed. P.M. Steele, Oxford & Philadelphia: Oxbow Books. https://doi.org/10.2307/j.ctvh1dr51.13",
+   "authors": [
+    "Valério, Miguel"
+   ],
+   "year": 2017,
+   "title": "Script comparison in the investigation of Cypro-Minoan",
+   "container": "Understanding Relations Between Scripts. The Aegean Writing Systems, ed. P.M. Steele, Oxford & Philadelphia: Oxbow Books",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "doi": "10.2307/j.ctvh1dr51.13",
+   "public_url": "https://doi.org/10.2307/j.ctvh1dr51.13",
+   "open_access": null,
+   "link_status": "verified",
+   "category": "CORE",
+   "files": null,
+   "private_path": "references/core/Valerio_2017_Script_Comparison_Cypro_Minoan_URBS.pdf",
    "private_paths_other": []
   },
   {
@@ -11743,25 +11735,35 @@
    "private_paths_other": []
   },
   {
-   "work_id": "c9f85d5f-4248-5400-9fba-bdbe4be30f6f",
-   "citation": "Ferrara, S. and Weingarten, J. (2022). Cretan Hieroglyphic seals and script: a view from the East. Pasiphae 16. https://doi.org/10.19272/202233301007",
+   "work_id": "fefa852a-25a1-5a90-a1e5-e1badbbb753f",
+   "citation": "Watrous, L. V., Buell, D. M., McEnroe, J. C., Younger, J. G., Turner, L. A., Kunkel, B. S., Glowacki, K., Gallimore, S., Smith, A., Pantou, P. A., Chapin, A. and Margaritis, E. (2015). Excavations at Gournia, 2010-2012. Hesperia 84(3), 397-465. https://doi.org/10.2972/hesperia.84.3.0397",
    "authors": [
-    "Ferrara, Silvia",
-    "Weingarten, Judith"
+    "Watrous, L. Vance",
+    "Buell, D. Matthew",
+    "McEnroe, John C.",
+    "Younger, John G.",
+    "Turner, Lee Ann",
+    "Kunkel, Brian S.",
+    "Glowacki, Kevin",
+    "Gallimore, Scott",
+    "Smith, Angus",
+    "Pantou, Panagiota A.",
+    "Chapin, Anne",
+    "Margaritis, Evi"
    ],
-   "year": 2022,
-   "title": "Cretan Hieroglyphic seals and script: a view from the East",
-   "container": "Pasiphae",
-   "volume": "16",
-   "issue": null,
-   "pages": null,
-   "doi": "10.19272/202233301007",
-   "public_url": "https://doi.org/10.19272/202233301007",
+   "year": 2015,
+   "title": "Excavations at Gournia, 2010-2012",
+   "container": "Hesperia",
+   "volume": "84",
+   "issue": "3",
+   "pages": "397-465",
+   "doi": "10.2972/hesperia.84.3.0397",
+   "public_url": "https://doi.org/10.2972/hesperia.84.3.0397",
    "open_access": null,
    "link_status": "verified",
    "category": "CORE",
    "files": null,
-   "private_path": "references/core/Weingarten-Ferrara-2022-Cretan-Hieroglyphic-Seals-and-Script.pdf",
+   "private_path": "references/core/Watrous-etal-2015-Excavations-Gournia-20102012.pdf",
    "private_paths_other": []
   },
   {
@@ -11934,38 +11936,6 @@
    "category": "CORE",
    "files": null,
    "private_path": "references/core/Younger-2005-Cretan-Hieroglyphic-Wool-Units-LANA-Double.pdf",
-   "private_paths_other": []
-  },
-  {
-   "work_id": "fefa852a-25a1-5a90-a1e5-e1badbbb753f",
-   "citation": "Watrous, L. V., Buell, D. M., McEnroe, J. C., Younger, J. G., Turner, L. A., Kunkel, B. S., Glowacki, K., Gallimore, S., Smith, A., Pantou, P. A., Chapin, A. and Margaritis, E. (2015). Excavations at Gournia, 2010-2012. Hesperia 84(3), 397-465. https://doi.org/10.2972/hesperia.84.3.0397",
-   "authors": [
-    "Watrous, L. Vance",
-    "Buell, D. Matthew",
-    "McEnroe, John C.",
-    "Younger, John G.",
-    "Turner, Lee Ann",
-    "Kunkel, Brian S.",
-    "Glowacki, Kevin",
-    "Gallimore, Scott",
-    "Smith, Angus",
-    "Pantou, Panagiota A.",
-    "Chapin, Anne",
-    "Margaritis, Evi"
-   ],
-   "year": 2015,
-   "title": "Excavations at Gournia, 2010-2012",
-   "container": "Hesperia",
-   "volume": "84",
-   "issue": "3",
-   "pages": "397-465",
-   "doi": "10.2972/hesperia.84.3.0397",
-   "public_url": "https://doi.org/10.2972/hesperia.84.3.0397",
-   "open_access": null,
-   "link_status": "verified",
-   "category": "CORE",
-   "files": null,
-   "private_path": "references/core/Younger-2015-Excavations-Gournia-20102012.pdf",
    "private_paths_other": []
   },
   {
@@ -12160,7 +12130,7 @@
    "private_paths_other": []
   },
   {
-   "work_id": "w-cf5f21c9631c",
+   "work_id": "1b62cd9f-d55c-5aca-b8c1-d300f3ac7837",
    "citation": "Hoffner, H. A. (Executive Editor), & Güterbock, H. G. (Senior Editor) (Eds.) (1989). The Hittite Dictionary of the Oriental Institute of the University of Chicago, Volume L-N. Chicago: The Oriental Institute of the University of Chicago. ISBN 0-918986-58-3.",
    "authors": [
     "Hoffner, Harry A.",
@@ -12176,13 +12146,13 @@
    "public_url": "https://isac.uchicago.edu/publications/hittite-dictionary-volume-l-n",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/hittite-sumerograms/CHD_L-N.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-a557b0640d2f",
+   "work_id": "0728f8d1-894b-5022-88b0-c2578974b636",
    "citation": "Hoffner, H. A. (Executive Editor), & Güterbock, H. G. (Senior Editor) (Eds.) (1997). The Hittite Dictionary of the Oriental Institute of the University of Chicago, Volume P. Chicago: The Oriental Institute of the University of Chicago. ISBN 978-1-88592-308-0.",
    "authors": [
     "Hoffner, Harry A.",
@@ -12198,13 +12168,13 @@
    "public_url": "https://isac.uchicago.edu/publications/hittite-dictionary-volume-p",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/hittite-sumerograms/CHD_P.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-06d800d1de24",
+   "work_id": "1748bf1d-45d6-53dc-b123-34aebe3396e7",
    "citation": "van den Hout, T. (Executive Editor), Hoffner, H. A.†, Güterbock, H. G.†, & Goedegebuure, P. M. (Senior Editors) (Eds.) (2019). The Hittite Dictionary of the Oriental Institute of the University of Chicago, Volume Š. Chicago: The Oriental Institute of the University of Chicago. ISBN 978-1-61491-050-3.",
    "authors": [
     "van den Hout, Theo",
@@ -12222,13 +12192,13 @@
    "public_url": "https://isac.uchicago.edu/publications/hittite-dictionary-volume-s",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/hittite-sumerograms/CHD_S.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-66cb98ffadf3",
+   "work_id": "611bee9a-dd32-5321-85d5-2544db57444a",
    "citation": "Laroche, E. (1960). Les hiéroglyphes hittites. Première partie: L'écriture. Paris: Éditions du Centre National de la Recherche Scientifique.",
    "authors": [
     "Laroche, Emmanuel"
@@ -12243,7 +12213,7 @@
    "public_url": "https://archive.org/details/les-hieroglyphes-hittites-premiere-partie",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/Laroche1960_LesHieroglyphesHittites_I_Lecriture.pdf",
    "private_paths_other": [
@@ -12251,7 +12221,7 @@
    ]
   },
   {
-   "work_id": "w-324a1ce55bf3",
+   "work_id": "fbf3b8d9-2baa-5454-bde6-54c4d51e16e6",
    "citation": "Payne, A. (2017). Determination in the Anatolian hieroglyphic script of the Empire and Transitional Period. Altorientalische Forschungen 44(2), 221-234. https://doi.org/10.1515/aofo-2017-0019",
    "authors": [
     "Payne, Annick"
@@ -12266,13 +12236,13 @@
    "public_url": "https://doi.org/10.1515/aofo-2017-0019",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/Payne2017_Determination_Empire-Transitional_AoF44.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7e9db788bc8d",
+   "work_id": "0e1a9fc8-60d5-51ae-a8f0-2805305a16e7",
    "citation": "Payne, A. (2024). Phonetic classifiers in the Anatolian hieroglyphic script. KASKAL 1 (Nuova serie). https://doi.org/10.30687/KASKAL/5235-1939/2024/01/005",
    "authors": [
     "Payne, Annick"
@@ -12287,13 +12257,13 @@
    "public_url": "https://doi.org/10.30687/KASKAL/5235-1939/2024/01/005",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/Payne2024_PhoneticClassifiers_AnatolianHieroglyphic_KASKAL.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-72323c121ff5",
+   "work_id": "164d5dcc-b120-539c-ba61-285cce7f20dc",
    "citation": "Anders, G. (n.d.). FontLab font report. Font: LUWGLYPH (12_Zeichenliste). Hethitologie-Portal Mainz, Luwische Hieroglyphen Fonts.",
    "authors": [
     "Anders, Gunter"
@@ -12308,13 +12278,13 @@
    "public_url": "https://hethport.net/luwglyph/luwglyph_PDFs/12_Zeichenliste.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/machine-readable/hethport_luwglyph/12_Zeichenliste.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-5dbceb63b660",
+   "work_id": "36fd21f4-8927-5f79-864a-57df4a538724",
    "citation": "Anders, G. (n.d.). LUWHITTA/B: Luwisch-Hethitische Hieroglyphen Fonts für Macintosh und Windows, Version 1.0 (Begleittext). Hethitologie-Portal Mainz.",
    "authors": [
     "Anders, Gunter"
@@ -12329,13 +12299,13 @@
    "public_url": "https://hethport.net/luwglyph/",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/machine-readable/hethport_luwglyph/Begleittext.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-05e1ed1e7142",
+   "work_id": "73a0ef73-8ca5-566b-9451-a1d8baaa2a67",
    "citation": "Anders, G. (n.d.). Instruktionen [installation and use of the LUWHITTA/B fonts]. Hethitologie-Portal Mainz.",
    "authors": [
     "Anders, Gunter"
@@ -12350,13 +12320,13 @@
    "public_url": "https://hethport.net/luwglyph/Instruktionen.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/machine-readable/hethport_luwglyph/Instruktionen.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-0682dbe85777",
+   "work_id": "87958589-57b0-575a-9c2b-9e68fdb07014",
    "citation": "Anders, G. (2004). Signlist 8.10.04, Version 1.0 [Laroche-numbered sign list for the LUWHITTA/B fonts]. Hethitologie-Portal Mainz.",
    "authors": [
     "Anders, Gunter"
@@ -12371,13 +12341,13 @@
    "public_url": "https://hethport.net/luwglyph/",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/machine-readable/hethport_luwglyph/Signlist.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-afdaa2c21f5f",
+   "work_id": "778fc1ab-32b7-5430-83ac-413c27aea42a",
    "citation": "Anders, G. (2012). Signlist 12.02.2012, Version 2.0 [Laroche-numbered sign list for the Luwian hieroglyph fonts]. Hethitologie-Portal Mainz.",
    "authors": [
     "Anders, Gunter"
@@ -12392,13 +12362,13 @@
    "public_url": "https://hethport.net/luwglyph/Signlist_2012.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/machine-readable/hethport_luwglyph/Signlist_2012.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e38d7844b5b3",
+   "work_id": "019fff93-b650-57bf-9ae7-89ba17a0306c",
    "citation": "Walls, J. (2025). The LuwianType package (version 1.3, February 1, 2025). CTAN.",
    "authors": [
     "Walls, Jonathan"
@@ -12413,13 +12383,13 @@
    "public_url": "https://ctan.org/pkg/luwiantype",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/machine-readable/luwiantype/Documentation/luwiantype-doc.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-68fe48497387",
+   "work_id": "0e88895c-24fe-56ba-ad4e-f7e46232b517",
    "citation": "Everson, M. (2006). Preliminary proposal to encode Anatolian Hieroglyphs in the SMP of the UCS. ISO/IEC JTC1/SC2/WG2 N3144 = L2/06-305. 2006-09-20.",
    "authors": [
     "Everson, Michael"
@@ -12434,13 +12404,13 @@
    "public_url": "https://www.unicode.org/L2/L2006/06305-n3144-luwian.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/L2-06-305_N3144_Everson_Anatolian-Hieroglyphs_Preliminary-proposal_2006-09-20.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-79e2e828d10b",
+   "work_id": "d63d0582-e3fc-59e0-8944-be70ead0a633",
    "citation": "Everson, M. (2007). Proposal to encode Anatolian Hieroglyphs in the SMP of the UCS. ISO/IEC JTC1/SC2/WG2 N3236R = L2/07-096R. 2007-05-01.",
    "authors": [
     "Everson, Michael"
@@ -12455,13 +12425,13 @@
    "public_url": "https://www.unicode.org/L2/L2007/07096r-n3236r-anatolian.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/L2-07-096R_N3236R_Everson_Anatolian-Hieroglyphs_Proposal_2007-05-01.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-ad8f78524bc8",
+   "work_id": "ede96525-1653-5898-a04c-0edac91d88d2",
    "citation": "Everson, M. (2011). Revised code chart for Anatolian Hieroglyphs. ISO/IEC JTC1/SC2/WG2 N4147 = L2/11-363. 2011-10-21.",
    "authors": [
     "Everson, Michael"
@@ -12476,13 +12446,13 @@
    "public_url": "https://www.unicode.org/L2/L2011/11363-n4147-anatolian-chart.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/L2-11-363_N4147_Everson_Anatolian-Hieroglyphs_Revised-code-chart_2011-10-21.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c6c1a518a194",
+   "work_id": "a5a1ceed-4260-5a48-882b-dbe43de545b4",
    "citation": "Everson, M. (2012). Revised proposal to encode Anatolian Hieroglyphs in the SMP of the UCS. ISO/IEC JTC1/SC2/WG2 N4264 = L2/12-136. 2012-05-02.",
    "authors": [
     "Everson, Michael"
@@ -12497,13 +12467,13 @@
    "public_url": "https://www.unicode.org/L2/L2012/12136-n4624-anatolian.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/L2-12-136_N4264_Everson_Anatolian-Hieroglyphs_Revised-proposal_2012-05-02.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-61c3cc981247",
+   "work_id": "3e936d69-ce98-5299-9ca9-aa5f9a1db60e",
    "citation": "Everson, M., & Anderson, D. (2012). Final proposal to encode Anatolian Hieroglyphs in the SMP of the UCS. ISO/IEC JTC1/SC2/WG2 N4282 = L2/12-213. 2012-07-15.",
    "authors": [
     "Everson, Michael",
@@ -12519,13 +12489,13 @@
    "public_url": "https://www.unicode.org/L2/L2012/12213-n4282-anatolian.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/L2-12-213_N4282_Everson-Anderson_Anatolian-Hieroglyphs_Final-proposal_2012-07-15.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-323ef8e81761",
+   "work_id": "01064422-1fc5-565b-aebd-635de5dc13de",
    "citation": "Anderson, D. (2013). Anatolian RA or RI. L2/13-120 (to UTC). 8 May 2013.",
    "authors": [
     "Anderson, Deborah"
@@ -12540,13 +12510,13 @@
    "public_url": "https://www.unicode.org/L2/L2013/13120-anatolian-ra-ri.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/L2-13-120_Anderson_Anatolian-RA-or-RI_2013-05-08.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c8fd686c4da0",
+   "work_id": "dea8dc3a-9cb3-5a66-8ab8-04dba49f4055",
    "citation": "The Unicode Consortium (n.d.). Anatolian Hieroglyphs, range 14400-1467F. Code chart excerpt, The Unicode Standard, Version 17.0.",
    "authors": [
     "The Unicode Consortium"
@@ -12561,13 +12531,13 @@
    "public_url": "https://web.archive.org/web/20260823222103/https://www.unicode.org/charts/PDF/U14400.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/Unicode_Code-Chart_Anatolian-Hieroglyphs_U14400.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-1212cdd4d82e",
+   "work_id": "d252e16e-0a27-52d6-b8b5-6ae395b2021f",
    "citation": "Everson, M. (2006). Preliminary proposal to encode Anatolian Hieroglyphs in the SMP of the UCS. ISO/IEC JTC1/SC2/WG2 N3144 = L2/06-305 (WG2 archive copy). 2006-09-20.",
    "authors": [
     "Everson, Michael"
@@ -12582,13 +12552,13 @@
    "public_url": "https://www.unicode.org/wg2/docs/n3144.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/WG2-N3144_Everson_Anatolian-Hieroglyphs_Preliminary-proposal_WG2-copy_2006-09-20.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d3e7e137251e",
+   "work_id": "2f074fe3-7a6e-59a3-8167-29a5b602b4c5",
    "citation": "Everson, M. (2007). Proposal to encode Anatolian Hieroglyphs in the SMP of the UCS. ISO/IEC JTC1/SC2/WG2 N3236R = L2/07-096R (WG2 archive copy). 2007-05-01.",
    "authors": [
     "Everson, Michael"
@@ -12603,13 +12573,13 @@
    "public_url": "https://www.unicode.org/wg2/docs/n3236.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/WG2-N3236R_Everson_Anatolian-Hieroglyphs_Proposal_WG2-copy_2007-05-01.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-5a44e982b908",
+   "work_id": "34c5ab15-db9b-537e-aa08-035de6fefe00",
    "citation": "ISO/IEC JTC 1/SC 2 Secretariat (2013). Summary of voting on SC 2 N 4268, ISO/IEC CD 10646 (Ed.4), Information technology: Universal Coded Character Set (UCS). SC 2 N 4275 = WG2 N4398. 2013-03-25.",
    "authors": [
     "ISO/IEC JTC 1/SC 2 Secretariat"
@@ -12624,13 +12594,13 @@
    "public_url": "https://www.unicode.org/wg2/docs/n4398.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/anatolian-logograms-2026-08-13/laroche-hawkins-corpora/unicode-proposals/WG2-N4398_SC2-Summary-of-Voting_CD-10646-4ed_incl-Anatolian-ballot-comments_2013-03-25.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-849f731ebf1d",
+   "work_id": "cba7b27e-41d2-5139-b843-63b752dfc358",
    "citation": "Chadwick, J. (1987). Linear B and Related Scripts (Reading the Past). London: British Museum Publications. ISBN 0-7141-8068-8.",
    "authors": [
     "Chadwick, John"
@@ -12645,13 +12615,13 @@
    "public_url": "https://openlibrary.org/works/OL3259698W",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/chadwick-1987-linear-b-related-scripts/Chadwick_1987_Linear_B_and_Related_Scripts.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-155ca0699ca4",
+   "work_id": "c1b92448-300e-5e06-8d81-485c342a5976",
    "citation": "Del Freo, M. 2023, \"Linear A and Linear B syllabograms: formal similarities and possible homophonies\", in Aura Jorro, Del Freo and Piquero (eds), The Legacy of Michael Ventris (Incunabula Graeca CVIII), pp. 65-87 (42 pp. with volume front matter, 1.4 MB, CNR IRIS copy, all rights reserved)",
    "authors": null,
    "year": null,
@@ -12664,13 +12634,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "none",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/del-freo-2023-linear-a-linear-b-syllabograms/DelFreo_2023_Linear_A_and_Linear_B_syllabograms_IncunabulaGraeca108.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-60aa6405f188",
+   "work_id": "866a1ab8-1ccf-577b-95c9-f3e5ce22e484",
    "citation": "Del Freo, M. and Zurbach, J., with a note by Christakis, K. S. 2023, \"'Minoan' or 'Mycenaean' Wine? Observations on an LM IIIA Inscribed Pithos from Knossos\", SMEA NS 9, pp. 99-106 (12 pp. with volume front matter, 2.3 MB, CNR IRIS copy, no licence in file)",
    "authors": null,
    "year": null,
@@ -12683,13 +12653,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "none",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "references/inbox/del-freo-zurbach-christakis-2023-knossos-pithos/DelFreo_Zurbach_Christakis_2023_Minoan_or_Mycenaean_Wine_SMEA_NS9.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c9ea592e5379",
+   "work_id": "1a6e95a7-8281-5687-8cb0-88cfeb35da69",
    "citation": "Donnelly, C. M. (ed.) 2025, Too Much Writing, Too Few Scribes (Archaeopress ANEA 13): publisher's SAMPLE PDF only, title pages, copyright page and contents (12 pp., 2.2 MB, Archaeopress)",
    "authors": null,
    "year": null,
@@ -12702,13 +12672,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "none",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/donnelly-2025-too-much-writing-sample/9781803279954-sample.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-619522c319d0",
+   "work_id": "f3705b9f-509c-5e98-ab8c-af2cfcc66e77",
    "citation": "Cassandra M. Donnelly, review of Matilde Civitillo, Silvia Ferrara and Torsten Meissner (eds), Cretan Hieroglyphic (Cambridge Classical Studies, Cambridge University Press 2024, 352 pp., ISBN 9781009490108), Bryn Mawr Classical Review 2026.01.17.",
    "authors": null,
    "year": null,
@@ -12721,13 +12691,13 @@
    "public_url": "https://bmcr.brynmawr.edu/2026/2026.01.17/",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "BIBLIOGRAPHIC",
    "files": null,
    "private_path": "references/inbox/donnelly-2026-bmcr-cretan-hieroglyphic/bmcr-2026.01.17.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-323cca7c1179",
+   "work_id": "d3f3497d-cbd2-5b91-9594-fae2e56d7288",
    "citation": "[Gardiner, A. H.: not printed in the extract] (n.d.). Sign-list. List of hieroglyphic signs. In: Egyptian Grammar [pp. 438 ff.].",
    "authors": null,
    "year": null,
@@ -12740,13 +12710,13 @@
    "public_url": "https://web.ff.cuni.cz/ustavy/egyptologie/pdf/Gardiner_signlist.pdf",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/egyptian-signs-2026-08-13/Gardiner_signlist_CharlesUniv.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-5852605eab57",
+   "work_id": "62d06db3-90f0-5faf-8be0-e3f6117c2cc7",
    "citation": "To Ergon tes en Athenais Archaiologikes Etaireias kata to 2013 (The Work of the Archaeological Society at Athens in 2013), Athens 2014, whole volume (85 PDF pages). Zominthos report by Efi Sapouna-Sakellaraki.",
    "authors": null,
    "year": null,
@@ -12759,13 +12729,13 @@
    "public_url": "https://www.archetai.gr/images/pdfs/ergon/Publ_ERGON_2013.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "references/inbox/ergon-2013-zominthos/Publ_ERGON_2013.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e20f0934b589",
+   "work_id": "94d2c37e-f16a-5cca-a3e7-ce8bb95f75c4",
    "citation": "To Ergon tes en Athenais Archaiologikes Etaireias kata to 2019 (The Work of the Archaeological Society at Athens in 2019), Athens 2020, whole volume (88 PDF pages). Zominthos report (Efi Sapouna-Sakellaraki).",
    "authors": null,
    "year": null,
@@ -12778,13 +12748,13 @@
    "public_url": "https://www.archetai.gr/images/pdfs/ergon/Publ_ERGON_2019.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "references/inbox/ergon-2019-zominthos/Publ_ERGON_2019.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-b8048259bd2d",
+   "work_id": "7e98f8a8-084e-54de-bf84-6180e2af8829",
    "citation": "Beekes, R. S. P. (2007). Pre-Greek: The Pre-Greek loans in Greek (third version, January 2007; second version November 2003). Author's manuscript.",
    "authors": [
     "Beekes, Robert S. P."
@@ -12799,13 +12769,13 @@
    "public_url": "https://www.robertbeekes.nl/wp-content/uploads/2019/08/b122.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/eteocretan-tyrsenian-2026-08-13/Beekes_2007_PreGreek_loans_in_Greek_3rd_version.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d8d916b2a8c3",
+   "work_id": "0d3c883d-6b45-57bd-aae6-3fa63ec1cc10",
    "citation": "Beekes, R. (2009). Pre-Greek names. Journal of Indo-European Studies 37(1-2).",
    "authors": [
     "Beekes, Robert"
@@ -12820,13 +12790,13 @@
    "public_url": "https://www.robertbeekes.nl/wp-content/uploads/2019/08/b124.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/eteocretan-tyrsenian-2026-08-13/Beekes_2009_PreGreek_Names_JIES_37.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-8feac6f2f898",
+   "work_id": "7f7b65a2-9d19-574b-95bf-ae1718be691e",
    "citation": "De Decker, F. (2016). An etymological case study on the ‹PG› and ‹PG?› vocabulary in Robert Beekes's new Etymological Dictionary of Greek: M. Studia Linguistica Universitatis Iagellonicae Cracoviensis 133, 75-96. https://doi.org/10.4467/20834624SL.16.006.5152",
    "authors": [
     "De Decker, Filip"
@@ -12841,13 +12811,13 @@
    "public_url": "https://doi.org/10.4467/20834624SL.16.006.5152",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/eteocretan-tyrsenian-2026-08-13/DeDecker_2016_Etymological_Methodological_Observations_PreGreek_M_SLing133_75-96.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-43e2a4145f62",
+   "work_id": "ac0fdbd5-261e-561c-9b43-dd9df4d54a39",
    "citation": "De Decker, F. (2016). Etymological and methodological observations on the ‹PG› and ‹PG?› vocabulary in Robert Beekes's Etymological Dictionary of Greek: N. Studia Linguistica Universitatis Iagellonicae Cracoviensis 133, 149-169. https://doi.org/10.4467/20834624SL.16.011.5680",
    "authors": [
     "De Decker, Filip"
@@ -12862,13 +12832,13 @@
    "public_url": "https://doi.org/10.4467/20834624SL.16.011.5680",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/eteocretan-tyrsenian-2026-08-13/DeDecker_2016_Etymological_Methodological_Observations_PreGreek_N_SLing133_149-169.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4a9d9dfbe89d",
+   "work_id": "91e7ef1d-714e-5533-81b9-575c26babeed",
    "citation": "Kenanidis, I. K., & Papakitsos, E. C. (2014-2015). The Eteocretan inscription from Psychro (Crete) is genuine. Anistoriton Journal 14 (2014-2015), ViewPoints.",
    "authors": [
     "Kenanidis, Ioannis K.",
@@ -12884,13 +12854,13 @@
    "public_url": "http://www.anistor.gr/english/enback/2015_2v_Anistoriton.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/eteocretan-tyrsenian-2026-08-13/Kenanidis_Papakitsos_2015_Psychro_Inscription_is_Genuine_Anistoriton.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-6e339725e64e",
+   "work_id": "0d64b064-b759-5f89-9cce-3652c8e56723",
    "citation": "Kenanidis, I. K., & Papakitsos, E. C. (2017). A decipherment of the Eteocretan inscription from Psychro (Crete). Asian Research Journal of Arts & Social Sciences 4(3), 1-10. https://doi.org/10.9734/ARJASS/2017/36988",
    "authors": [
     "Kenanidis, Ioannis K.",
@@ -12906,13 +12876,13 @@
    "public_url": "https://doi.org/10.9734/ARJASS/2017/36988",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/eteocretan-tyrsenian-2026-08-13/Kenanidis_Papakitsos_Decipherment_Psychro_IndexCopernicus.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7dfd02e9089c",
+   "work_id": "a8e31a6a-1c96-57e8-8930-699e2b94c0eb",
    "citation": "Becker, N. (2018). Die goldenen Siegelringe der Ägäischen Bronzezeit. Heidelberg: Heidelberg University Publishing. ISBN 978-3-947732-13-5 (PDF). https://doi.org/10.17885/heiup.424",
    "authors": [
     "Becker, Nadine"
@@ -12927,13 +12897,13 @@
    "public_url": "https://doi.org/10.17885/heiup.424",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/faculty-asks-2026-08-14/Becker2018_GoldeneSiegelringe_heiUP_OA.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-706de4db94d2",
+   "work_id": "b38bef53-7ce5-5759-bd9c-a5a620c5b29a",
    "citation": "Dautais, L., & Gabolde, M. (2025). \"Crossing the wine-dark sea\" from Knossos to Memphis: Hellenized Cretans in Egypt in the mid-Eighteenth Dynasty (BM EA 5647). Journal of Ancient Egyptian Interconnections 47 (September 2025), 7-28.",
    "authors": [
     "Dautais, Louis",
@@ -12949,13 +12919,13 @@
    "public_url": "https://egyptianexpedition.org/download/jaei-47-07-dautais-and-gabolde/",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/faculty-asks-2026-08-14/Dautais_Gabolde_2025_BM_EA5647_Keftiu_JAEI47.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-1c02f491257d",
+   "work_id": "1c84cd2a-0065-5fc3-a026-54bc82ca3536",
    "citation": "Desset, F., Tabibzadeh, K., Basello, G. P., & Marchesi, G., with the collaboration of L. Colonna d'Istria (2026). Linear Elamite Inscriptions and Related Cuneiform Texts I. Linear Elamite Texts from Susa (OrientLab Series Maior 10). Bologna: Ante Quem and University of Bologna. ISBN 978-88-7849-226-4 (e-PDF).",
    "authors": [
     "Desset, François",
@@ -12973,13 +12943,13 @@
    "public_url": "https://www.antequem.it/it/OrientLab-Series-Maior/Linear-Elamite-Inscriptions-and-Related-Cuneiform-Texts-I-Linear-Elamite-Texts-from-Susa-c665",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/faculty-asks-2026-08-14/Desset_etal_2026_Linear_Elamite_Inscriptions_I_Susa_OrientLab10.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e1e8c1e00605",
+   "work_id": "1430ae25-17f3-5bd2-b84a-c368dda5bdf3",
    "citation": "Trognitz, M. (2019). A graph database of Aegean seals with uncertain attributes. In A. Kuczera, T. Wübbena & T. Kollatz (Eds.), Die Modellierung des Zweifels: Schlüsselideen und -konzepte zur graphbasierten Modellierung von Unsicherheiten (Zeitschrift für digitale Geisteswissenschaften, Sonderband 4). Wolfenbüttel. https://doi.org/10.17175/sb004_010",
    "authors": [
     "Trognitz, Martina"
@@ -12994,13 +12964,13 @@
    "public_url": "https://doi.org/10.17175/sb004_010",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/faculty-asks-2026-08-14/Trognitz2019_GraphDatabaseAegeanSeals_ZfdG.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-0365d92fca4a",
+   "work_id": "308dd8bf-ad60-5245-bd6c-b7bc25bbfde5",
    "citation": "Wolf, D. (n.d.). Late Minoan soft stone seals: a window on social change? In: Proceedings of the 13th International Congress of Cretan Studies (Agios Nikolaos, 5-9.10.2022). ISBN 978-960-9480-55-0.",
    "authors": [
     "Wolf, Diana"
@@ -13015,13 +12985,13 @@
    "public_url": "https://13-iccs.gr/assets/051_A1_WOLF.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/faculty-asks-2026-08-14/Wolf_LateMinoanSoftStoneSeals_13ICCS.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-ebfcc236e971",
+   "work_id": "50c66779-e310-5047-a51f-ad0056114db2",
    "citation": "Silvia Ferrara, 'The Royal and the Layman? Possible Onomastics on Late Bronze Age Clay Balls', Studi Micenei ed Egeo-Anatolici Nuova Serie 1 (2015), pp. 105-115.",
    "authors": null,
    "year": 2015,
@@ -13034,13 +13004,13 @@
    "public_url": "https://smea.ispc.cnr.it/wp-content/uploads/2025/09/Ferrara_SMEA_01.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/ferrara-2015-clay-balls-onomastics/Ferrara_SMEA_01.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-44c0f0b5ef99",
+   "work_id": "90f3e40f-452d-55eb-91a4-9570ea7f4e77",
    "citation": "Ester Salgarella, Laura Bellinato, Silvia Ferrara, \"On Aegean spices: decipherment prospects on Linear A and B spice-related signs\", Kadmos 64 (2025), 1/2, pp. 29-44. DOI 10.1515/kadmos-2025-0002. De Gruyter.",
    "authors": null,
    "year": 2025,
@@ -13053,13 +13023,13 @@
    "public_url": "https://cris.unibo.it/retrieve/2a682d51-d675-4a43-b6c4-3b29e1de78d4/10.1515_kadmos-2025-0002.pdf",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/ferrara-salgarella-bellinato-2025-aegean-spices/Ferrara-Salgarella-Bellinato-2025-On-Aegean-spices-Kadmos-64.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-3b7a5a3ab20d",
+   "work_id": "a5c4b3b9-1ae5-5e50-8503-ac166b8cd067",
    "citation": "Ferrara, S., Weingarten, J. and Cadogan, G. (2016). Cretan Hieroglyphic at Myrtos-Pyrgos. Studi Micenei ed Egeo-Anatolici, 81-99.",
    "authors": [
     "Ferrara, S.",
@@ -13076,7 +13046,7 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": "2 files (duplicate, full)",
    "private_path": "references/inbox/ferrara-weingarten-cadogan-2016-myrtos-pyrgos/Ferrara-Weingarten-Cadogan_SMEA_02.pdf",
    "private_paths_other": [
@@ -13084,7 +13054,7 @@
    ]
   },
   {
-   "work_id": "w-ce1d9ab63ae8",
+   "work_id": "a50f3222-1d84-57a2-bae5-c505374d9835",
    "citation": "Georgia Flouda, 'Materiality and Script: Constructing a Narrative on the Minoan Inscribed Axe from the Arkalochori Cave', Studi Micenei ed Egeo-Anatolici Nuova Serie 1 (2015), pp. 43-56.",
    "authors": null,
    "year": 2015,
@@ -13097,13 +13067,13 @@
    "public_url": "https://smea.ispc.cnr.it/wp-content/uploads/2025/09/Flouda_SMEA_01.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/flouda-2015-arkalochori-axe/Flouda_SMEA_01.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-3796ad021340",
+   "work_id": "952bb947-acc3-56af-b6b6-72bfbe4989ef",
    "citation": "Eu Min, N. C., Perono Cacciafoco, F., & Cavallaro, F. P. (2019). Linear A libation tables: a Semitic connection explored. Annals of the University of Craiova, Series Philology, Linguistics (Analele Universității din Craiova, Seria Științe Filologice, Lingvistică) 41(1-2), 51-63.",
    "authors": [
     "Eu Min, Niki Cassandra",
@@ -13120,13 +13090,13 @@
    "public_url": "https://litere.ucv.ro/litere/sites/default/files/litere/Cercetare/Activitate%20stiintifica/Analele%20Facultatii%20de%20Litere/cuprins_anale_lingvistica_2019.pdf",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/harvester-volume-2026-09-19/added-2026-09-19/books-2026-09-19/Eu_PeronoCacciafoco_Cavallaro_2019_Linear_A_Libation_Tables_Semitic_AUC_Lingvistica_41.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-6dfd73e0b81e",
+   "work_id": "a7bb5270-787f-52fb-882b-9c6f7bf51049",
    "citation": "Luo, J., Cao, Y., & Barzilay, R. (2019). Neural decipherment via minimum-cost flow: from Ugaritic to Linear B. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (pp. 3146-3155). Florence: ACL. https://doi.org/10.18653/v1/P19-1303",
    "authors": [
     "Luo, Jiaming",
@@ -13143,13 +13113,13 @@
    "public_url": "https://doi.org/10.18653/v1/P19-1303",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/harvester-volume-2026-09-19/added-2026-09-19/books-2026-09-19/Luo_Cao_Barzilay_2019_Neural_Decipherment_Ugaritic_Linear_B_ACL.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-6c49ac217a43",
+   "work_id": "c58580a9-e671-576b-a5d1-c89f30b6eaa4",
    "citation": "Nepal, A., & Perono Cacciafoco, F. (2024). Minoan cryptanalysis: computational approaches to deciphering Linear A and assessing its connections with language families from the Mediterranean and the Black Sea areas. Information 15(2), 73. https://doi.org/10.3390/info15020073",
    "authors": [
     "Nepal, Aaradh",
@@ -13165,13 +13135,13 @@
    "public_url": "https://doi.org/10.3390/info15020073",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/harvester-volume-2026-09-19/added-2026-09-19/books-2026-09-19/Nepal_PeronoCacciafoco_2024_Minoan_Cryptanalysis_Information_15_73.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d34822bcf46c",
+   "work_id": "40151c23-ff2f-5457-89f8-76533bb36ab1",
    "citation": "Ravi, S., & Knight, K. (2011). Deciphering foreign language. In Proceedings of the 49th Annual Meeting of the Association for Computational Linguistics (pp. 12-21). Portland, Oregon: ACL.",
    "authors": [
     "Ravi, Sujith",
@@ -13187,13 +13157,13 @@
    "public_url": "https://aclanthology.org/P11-1002/",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/harvester-volume-2026-09-19/added-2026-09-19/books-2026-09-19/Ravi_Knight_2011_Deciphering_Foreign_Language_ACL.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-b5cf464a8ec7",
+   "work_id": "38dc1567-f684-5f3d-9b57-43dbecfac6ac",
    "citation": "[Younger, J. G. (comp.)] (n.d.). LinA_Syme.pdf: photos and drawings of the new Linear A documents from Syme, after P. Muhly & J.-P. Olivier, \"Linear A Inscriptions from the Syme Sanctuary, Crete\", Arkhaiologike Ephemeris 2008, 197-223. Posted on J. G. Younger, Linear A Texts (people.ku.edu/~jyounger/LinearA/misctexts.html).",
    "authors": null,
    "year": null,
@@ -13206,13 +13176,13 @@
    "public_url": "https://web.archive.org/web/20121020125412/http://people.ku.edu/~jyounger/LinearA/LinA_Syme.pdf",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "references/inbox/harvester-volume-2026-09-19/added-2026-09-19/younger-linear-a-wayback-2026-09-19/LinA_Syme.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-172ebfb54613",
+   "work_id": "ee82f39a-7450-5b4e-be7c-b75f9c286254",
    "citation": "Younger, J. G. (n.d.). [PDF list of separations within sign groups, between sign groups and logograms or numbers, and within numbers; document-info title \"LinearA_word_divisions\"]. Linked as \"hypenization.pdf\" from Linear A Texts & Inscriptions in phonetic transcription, people.ku.edu/~jyounger/LinearA/.",
    "authors": [
     "Younger, John G."
@@ -13227,13 +13197,13 @@
    "public_url": "https://web.archive.org/web/20230621133123/http://people.ku.edu/~jyounger/LinearA/hypenization.pdf",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/harvester-volume-2026-09-19/added-2026-09-19/younger-linear-a-wayback-2026-09-19/hypenization.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9b31fa9f27ba",
+   "work_id": "2f1e68dd-2e2b-5282-99bc-951c3bec709e",
    "citation": "Campbell, D. R. M. (2007). Mood and Modality in Hurrian. PhD dissertation, Department of Near Eastern Languages and Civilizations, The University of Chicago.",
    "authors": [
     "Campbell, Dennis R. M."
@@ -13248,13 +13218,13 @@
    "public_url": "https://web.archive.org/web/20260703051843/https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/campbell_dissertation.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/hurrian-2026-08-13/Campbell_2007_Mood_and_Modality_in_Hurrian_diss.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e8524886103f",
+   "work_id": "b848e844-8726-5473-bc94-c50a9764468e",
    "citation": "Giorgieri, M. (2000). Schizzo grammaticale della lingua hurrica. La Parola del Passato 55 (fasc. I-VI: La civiltà dei Hurriti), 171-277.",
    "authors": [
     "Giorgieri, Mauro"
@@ -13269,7 +13239,7 @@
    "public_url": "https://www.academia.edu/2177846/Schizzo_grammaticale_della_lingua_hurrica",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "3 files (duplicate, full, ocr-copy)",
    "private_path": "references/inbox/hurrian-2026-08-13/Giorgieri_2000_Schizzo_grammaticale_lingua_hurrica_ParolaDelPassato_55_171-277.pdf",
    "private_paths_other": [
@@ -13278,7 +13248,7 @@
    ]
   },
   {
-   "work_id": "w-48ae2f5aa761",
+   "work_id": "446cd02f-5d38-58c6-ad20-792576f74e00",
    "citation": "Hutchens, C. A. (2022). Hurrian Phonemic Inventory and Syllable Structure. MA thesis, Applied Linguistics, Dallas International University.",
    "authors": [
     "Hutchens, Christopher Allen"
@@ -13293,7 +13263,7 @@
    "public_url": "https://web.archive.org/web/20251105214510/https://www.diu.edu/documents/theses/Hutchens_Christopher-thesis.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/hurrian-2026-08-13/Hutchens_2022_Hurrian_Phonemic_Inventory_and_Syllable_Structure_MAthesis.pdf",
    "private_paths_other": [
@@ -13301,7 +13271,7 @@
    ]
   },
   {
-   "work_id": "w-c4b60bfa8852",
+   "work_id": "23731c0c-2ee7-544f-b5f2-5a32b0388fd5",
    "citation": "Laroche, E. (1980). Glossaire de la langue hourrite. Paris: Éditions Klincksieck. ISBN 2-252-01984-0.",
    "authors": [
     "Laroche, Emmanuel"
@@ -13316,13 +13286,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/hurrian-2026-08-13/Laroche_1980_Glossaire_de_la_langue_hourrite_textPDF.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-2cf9d252ed7b",
+   "work_id": "4fec5cc2-dbf5-5162-810f-7f133c9f76b3",
    "citation": "Melchert, H. C. (n.d.). Translation Strategies in the Hurro-Hittite Bilingual from Boğazköy. Author's manuscript, University of California, Los Angeles.",
    "authors": [
     "Melchert, H. Craig"
@@ -13337,13 +13307,13 @@
    "public_url": "https://web.archive.org/web/20230426122606/https://linguistics.ucla.edu/people/Melchert/K%C3%B6lnWorkshop.pdf",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/hurrian-2026-08-13/Melchert_Translation_Strategies_Hurro-Hittite_Bilingual_Bogazkoy.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-10b07c76a14c",
+   "work_id": "b79bde5d-666f-5801-8573-c1bda41ce675",
    "citation": "Speiser, E. A. (1941). Introduction to Hurrian. The Annual of the American Schools of Oriental Research 20 (1940-1941). New Haven: American Schools of Oriental Research. https://doi.org/10.2307/3768466",
    "authors": [
     "Speiser, Ephraim Avigdor"
@@ -13358,13 +13328,13 @@
    "public_url": "https://doi.org/10.2307/3768466",
    "open_access": false,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/hurrian-2026-08-13/Speiser_1941_Introduction_to_Hurrian_AASOR20.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-2ca264fcf785",
+   "work_id": "f638d1c1-6ce0-5f97-b45d-6b611c3d3549",
    "citation": "Wegner, I. (2020/2023). An Introduction to the Hurrian Language. Revised, edited, and reformatted by A. R. Bomhard. Florence, SC. English translation of Einführung in die hurritische Sprache (Wiesbaden: Harrassowitz, 2000). CC BY-NC-ND 4.0.",
    "authors": [
     "Wegner, Ilse",
@@ -13380,7 +13350,7 @@
    "public_url": "https://archive.org/details/wegner-bomhard-an-introduction-to-the-hurrian-language-2020",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/hurrian-2026-08-13/Wegner_Bomhard_2020_An_Introduction_to_the_Hurrian_Language.pdf",
    "private_paths_other": [
@@ -13388,7 +13358,7 @@
    ]
   },
   {
-   "work_id": "w-f9d5b61a273a",
+   "work_id": "3c73ca1c-808d-5f69-9c2a-8598f6a86956",
    "citation": "Wegner, I. (n.d.). Introduction to the Hurrian Language. Unofficial English translation of Einführung in die hurritische Sprache, posted at zhaaburi.wordpress.com. Not a citable edition.",
    "authors": [
     "Wegner, Ilse"
@@ -13403,13 +13373,13 @@
    "public_url": "https://zhaaburi.wordpress.com/wp-content/uploads/2016/05/hurrian.pdf",
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/hurrian-2026-08-13/Wegner_Einfuhrung_hurritische_Sprache_UNOFFICIAL_English_trans.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7c5ba83ce10e",
+   "work_id": "d7bab153-584b-58e2-a994-d2ba2339570a",
    "citation": "Wilhelm, G. (1989). The Hurrians. Translated by J. Barnes, with a chapter by D. L. Stein. Ancient Near East Series. Warminster: Aris & Phillips. ISBN 0-85668-442-2.",
    "authors": [
     "Wilhelm, Gernot"
@@ -13424,13 +13394,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/hurrian-2026-08-13/Wilhelm_1989_The_Hurrians.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-be8f84e2e87e",
+   "work_id": "1cabad03-2b00-5560-8713-be8cf7a11b4f",
    "citation": "Karnava, A. 2019, \"4.3 The inscribed loomweight\", in I. Nikolakopoulou, Akrotiri, Thera. Middle Bronze Age, vol. I (ASA Library 318), pp. 501-504 (39 pp. author's offprint with volume front matter and bibliography, 724 KB, academia.edu, not for redistribution)",
    "authors": null,
    "year": null,
@@ -13443,13 +13413,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "none",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "references/inbox/karnava-2019-inscribed-loomweight/Karnava_2019_The_inscribed_loomweight_Akrotiri_MBA_501-504.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e6886e66ed39",
+   "work_id": "07f4c9fa-b52e-57f8-9ed5-084063a11210",
    "citation": "'Bibliography relevant to Mycenaean studies since 2020 (sent by the participants)', 16th International Colloquium on Mycenaean Studies, Madrid, UNED, 2025.",
    "authors": null,
    "year": null,
@@ -13462,13 +13432,13 @@
    "public_url": "https://blogs.uned.es/madridmycenaeancolloquium/wp-content/uploads/sites/601/2025/09/Bibliography-relevant-to-Mycenaean-studies-since-2020.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "BIBLIOGRAPHIC",
    "files": null,
    "private_path": "references/inbox/madrid-2025-bibliography-since-2020/Bibliography-relevant-to-Mycenaean-studies-since-2020.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4b6d4db0759c",
+   "work_id": "acd51500-a2e5-5cf3-9baa-2aeee4b55d1b",
    "citation": "16th International Colloquium on Mycenaean Studies (Madrid, 3-6 September 2025), Book of abstracts, UNED, 2025 (PDF author field: Juan Piquero Rodríguez).",
    "authors": null,
    "year": null,
@@ -13481,13 +13451,13 @@
    "public_url": "https://blogs.uned.es/madridmycenaeancolloquium/wp-content/uploads/sites/601/2025/09/Book-of-abstracts.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "BIBLIOGRAPHIC",
    "files": null,
    "private_path": "references/inbox/madrid-2025-book-of-abstracts/Book-of-abstracts.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d53fdc41558e",
+   "work_id": "7874d734-1d39-57d8-b83b-a1c35d3e98c0",
    "citation": "A. Mavridaki, N. Zacharis and E. C. Papakitsos, 'Enhancing a Software Platform for the Decipherment of Linear-A Inscriptions', WSEAS Transactions on Information Science and Applications 22 (2025), DOI 10.37394/23209.2025.22.42.",
    "authors": null,
    "year": 2025,
@@ -13500,13 +13470,13 @@
    "public_url": "https://wseas.com/journals/isa/2025/a825109-020",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/mavridaki-2025-linear-a-platform/a825109-020(2025).pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7290a3bf5cc3",
+   "work_id": "5ea0cdc3-5a71-503f-bb36-95c3b3ff6504",
    "citation": "Callaway, C. (2014). Two Letters to Tatiana Proskouriakoff from J. Eric S. Thompson (1958-1959). The PARI Journal 14(4), 1-9.",
    "authors": [
     "Callaway, Carl"
@@ -13521,13 +13491,13 @@
    "public_url": "https://www.mesoweb.com/pari/publications/journal/1404/Calloway2014.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Calloway_2014_TwoLettersToProskouriakoffFromThompson_PARIJournal.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-ca583e3c2928",
+   "work_id": "898acc81-9d5c-5a6a-b7f7-8ac62686bacf",
    "citation": "Coe, M., Houston, S., Miller, M., & Taube, K. (2015). The Fourth Maya Codex. In C. Golden, S. Houston & J. Skidmore (eds.), Maya Archaeology 3, 116-167. San Francisco: Precolumbia Mesoweb Press.",
    "authors": [
     "Coe, Michael",
@@ -13545,13 +13515,13 @@
    "public_url": "https://www.mesoweb.com/articles/Coe_etal/Fourth_Codex.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Coe-Houston-Miller-Taube_2015_TheFourthMayaCodex.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-251fb262fb69",
+   "work_id": "c5639436-8783-5556-8bcd-66f5b2d83ad6",
    "citation": "Stuart, D. (1985). The Inscriptions on Four Shell Plaques from Piedras Negras, Guatemala. In E. P. Benson (ed.), Fourth Palenque Round Table, 1980, 175-183. San Francisco: Pre-Columbian Art Research Institute.",
    "authors": [
     "Stuart, David"
@@ -13566,13 +13536,13 @@
    "public_url": "https://www.mesoweb.com/pari/publications/RT06/FourShellPlaques.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/FourShellPlaques_PiedrasNegras_PARI-RT06.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-2327b090ed3d",
+   "work_id": "9e46c661-c34c-5773-b4a9-943fab7b00c0",
    "citation": "Kettunen, H., & Helmke, C. (2020). Introduction to Maya Hieroglyphs. Seventeenth revised edition. Wayeb.",
    "authors": [
     "Kettunen, Harri",
@@ -13588,13 +13558,13 @@
    "public_url": "https://www.mesoweb.com/mesoweb/htdocs/resources/handbook/IMH2020.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Kettunen-Helmke_IntroToMayaHieroglyphs_2020.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-1fdb36918860",
+   "work_id": "39175c4c-0b64-5132-aa9b-bc4b7a6840d2",
    "citation": "Kettunen, H., & Helmke, C. (2018). Introduction to Maya Hieroglyphs. Fifteenth edition. XXIII European Maya Conference, Valencia 2018. Wayeb; Universidad de Valencia; Universidad Politécnica de Valencia.",
    "authors": [
     "Kettunen, Harri",
@@ -13610,13 +13580,13 @@
    "public_url": "https://www.wayeb.org/wp-content/uploads/2018/11/Kettunen_Helmke_WH_English_EMC2018.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Kettunen-Helmke_WorkshopHandbook_EMC2018.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-254a3480ceff",
+   "work_id": "45f20338-e1a9-56e9-bf71-c72078132d85",
    "citation": "Kowalski, J. K. (1985). The Historical Interpretation of the Inscriptions of Uxmal. In E. P. Benson (ed.), Fourth Palenque Round Table, 1980. San Francisco: Pre-Columbian Art Research Institute. Electronic version.",
    "authors": [
     "Kowalski, Jeff Karl"
@@ -13631,13 +13601,13 @@
    "public_url": "https://www.precolumbia.org/pari/publications/RT06/Uxmal.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Kowalski_HistoricalInterpretationsUxmal_PARI-RT06.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-8af5d0bacfcb",
+   "work_id": "7efb25a1-887d-59da-9b85-0e0ed69c842a",
    "citation": "Looper, M., Macri, M. J., Polyukhovych, Y., & Vail, G. (2022). MHD Reference Materials 1: Glyph Catalog [preliminary revised grapheme list]. Glyph Dwellers Report 71.",
    "authors": [
     "Looper, Matthew",
@@ -13655,13 +13625,13 @@
    "public_url": "http://www.glyphdwellers.com/pdf/R71.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Looper-Macri-Polyukhovych-Vail_2022_MHD-PreliminaryRevisedGlyphCatalog_GlyphDwellers-R71.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9d04c197803c",
+   "work_id": "07ea5b59-0f00-515d-b147-4359bb799e47",
    "citation": "Looper, M., & Macri, M. J. (2022). MHD Reference Materials 5: The Historical Development of the Maya Script: Preliminary Results. Glyph Dwellers Report 75.",
    "authors": [
     "Looper, Matthew",
@@ -13677,13 +13647,13 @@
    "public_url": "http://glyphdwellers.com/pdf/R75.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Looper-Macri_2022_HistoricalDevelopmentOfTheMayaScript_GlyphDwellers-R75.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-58a87151eae8",
+   "work_id": "5ea9f46a-b9d0-5361-8ad1-f44eff1b2de9",
    "citation": "Looper, M., & Macri, M. J. (2022). MHD Reference Materials 2: Texts, Site Codes, Collections. Glyph Dwellers Report 72.",
    "authors": [
     "Looper, Matthew",
@@ -13699,13 +13669,13 @@
    "public_url": "http://glyphdwellers.com/pdf/R72.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Looper-Macri_2022_TextsSiteCodesCollections_GlyphDwellers-R72.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4881947a696d",
+   "work_id": "4b22429a-4cd7-5c02-8625-9126b764d32e",
    "citation": "Mora-Marín, D. F. (2008). Full phonetic complementation, semantic classifiers, and semantic determinatives in ancient Mayan hieroglyphic writing. Ancient Mesoamerica 19(2), 195-213. https://doi.org/10.1017/S0956536108000345",
    "authors": [
     "Mora-Marín, David F."
@@ -13720,13 +13690,13 @@
    "public_url": "https://doi.org/10.1017/S0956536108000345",
    "open_access": false,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/MoraMarin_FullPhoneticComplementation-SemanticClassifiers.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7cbbe0091d33",
+   "work_id": "68e2ccbb-bb0b-57d3-b760-e175dd2d44be",
    "citation": "Mora-Marín, D. F. (2003). The origin of Mayan syllabograms and orthographic conventions. Written Language & Literacy 6(2), 193-238. https://doi.org/10.1075/wll.6.2.04mor",
    "authors": [
     "Mora-Marín, David F."
@@ -13741,13 +13711,13 @@
    "public_url": "https://doi.org/10.1075/wll.6.2.04mor",
    "open_access": false,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/MoraMarin_OriginOfMayanSyllabograms-Acrophony.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9e72950dc96e",
+   "work_id": "99f91227-b626-5eba-8b08-453661f619ac",
    "citation": "Roman-Rangel, E., Pallan, C., Odobez, J.-M., & Gatica-Perez, D. (2011). Analyzing Ancient Maya Glyph Collections with Contextual Shape Descriptors. International Journal of Computer Vision 94(1), 101-117 (online 2010). https://doi.org/10.1007/s11263-010-0387-x",
    "authors": [
     "Roman-Rangel, Edgar",
@@ -13765,13 +13735,13 @@
    "public_url": "https://doi.org/10.1007/s11263-010-0387-x",
    "open_access": false,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/RomanRangel-etal_2011_HOOSC-ContextualShapeDescriptors-MayaGlyphs_IJCV.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c5c9bfd22c44",
+   "work_id": "a54927b3-822d-5522-af9b-8acb4cdc2ebc",
    "citation": "Stuart, D. (1987). Ten Phonetic Syllables. Research Reports on Ancient Maya Writing 14. Washington, D.C.: Center for Maya Research.",
    "authors": [
     "Stuart, David"
@@ -13786,13 +13756,13 @@
    "public_url": "https://www.mesoweb.com/bearc/cmr/RRAMW14.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Stuart_1987_TenPhoneticSyllables_RRAMW14.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-8cbf629fa206",
+   "work_id": "598d25a8-0fff-5506-9a1d-63a7346288d2",
    "citation": "Tokovinine, A. (2017). Beginner's Visual Catalog of Maya Hieroglyphs. Department of Anthropology, University of Alabama.",
    "authors": [
     "Tokovinine, Alexandre"
@@ -13807,13 +13777,13 @@
    "public_url": "https://www.mesoweb.com/resources/catalog/Tokovinine_Catalog.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Tokovinine_2017_BeginnersVisualCatalogOfMayaHieroglyphs.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-397962a7a1ed",
+   "work_id": "d8d3f871-7773-55a9-93b4-d38642cc7e95",
    "citation": "The Unicode Consortium. Mayan Numerals, Range 1D2E0-1D2FF. Code chart excerpt from The Unicode Standard, Version 17.0.",
    "authors": [
     "The Unicode Consortium"
@@ -13828,13 +13798,13 @@
    "public_url": "https://web.archive.org/web/20260914170932/https://www.unicode.org/charts/PDF/U1D2E0.pdf",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Unicode_Chart_MayanNumerals_U1D2E0.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-f9e48b013393",
+   "work_id": "82d9f5d2-1e23-572b-ad10-0a53e1e3755b",
    "citation": "Vail, G. (2022). Preliminary Classic Maya Syllabary and List of Classic Maya Signs. Unicode document L2/23-020, to the Script Ad Hoc and Unicode Technical Committee, 8 December 2022.",
    "authors": [
     "Vail, Gabrielle"
@@ -13849,13 +13819,13 @@
    "public_url": "https://www.unicode.org/L2/L2023/23020-mayan-sign-list.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Unicode_L2-23-020_Vail_ClassicMayaSyllabary-SignList.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-463e7987bee8",
+   "work_id": "34aaa6bb-ba86-5d2f-9ebe-1ec2c77b27ef",
    "citation": "Pallán Gayol, C. (2023). Updated List of Characters for Mayan Codices. Unicode document L2/23-228, to the Unicode Technical Committee, 9 October 2023 (corrections to version of 26 September 2020).",
    "authors": [
     "Pallán Gayol, Carlos"
@@ -13870,13 +13840,13 @@
    "public_url": "https://www.unicode.org/L2/L2023/23228-mayan-update_korr.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Unicode_L2-23-228_PallanGayol_MayanCodicesCharList.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-b17bee7fdb2e",
+   "work_id": "a5e84bc4-6a13-561e-aa29-a9d6c0be5bbe",
    "citation": "Zender, M. (2017). Theory and Method in Maya Decipherment. The PARI Journal 18(2), 1-48.",
    "authors": [
     "Zender, Marc"
@@ -13891,13 +13861,13 @@
    "public_url": "https://www.mesoweb.com/pari/journal/archive/PARI1802.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/maya-2026-08-13/Zender_2017_TheoryAndMethodInMayaDecipherment_PARIJournal-18-2.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-6a3e5d8bb6ff",
+   "work_id": "d00b1d60-7f17-520c-a5bb-2808a1a68a13",
    "citation": "Barbara Montecchi, 'Distribution and Functions of Minoan Inscribed Clay Vessels and the Consequences for the Question of Literacy in the Bronze Age Aegean', Studi Micenei ed Egeo-Anatolici Nuova Serie 6 (2020), pp. 49-66.",
    "authors": null,
    "year": 2020,
@@ -13910,13 +13880,13 @@
    "public_url": "https://smea.ispc.cnr.it/wp-content/uploads/2025/09/Montecchi_SMEA_06.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/montecchi-2020-inscribed-vessels/Montecchi_SMEA_06.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-62cfb7145c55",
+   "work_id": "fad0df32-e5b5-5998-a356-457b8f1f4264",
    "citation": "Muhly, P., & Olivier, J.-P. (2008). Linear A inscriptions from the Syme sanctuary, Crete. Archaiologike Ephemeris 147 (2008), 197-223.",
    "authors": [
     "Muhly, Polymnia",
@@ -13932,13 +13902,13 @@
    "public_url": null,
    "open_access": false,
    "link_status": "unresolved",
-   "category": "INBOX",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "references/inbox/muhly-olivier-2008-syme/Muhly-Olivier-2008-Linear-A-Syme-ArchEph-147-pp197-223.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9059d6f60f7c",
+   "work_id": "44add62d-9d69-52c3-93a4-56084add6a27",
    "citation": "Nestor. Bibliography of Aegean Prehistory and Related Areas, volume 52 (2025), issues 1-9, ed. Carol Hershenson, Department of Classics, University of Cincinnati (PDF title: 'Nestor Bibliography of Aegean and Related Areas 2025'; PDF author field: John Wallrodt).",
    "authors": null,
    "year": 2025,
@@ -13951,13 +13921,13 @@
    "public_url": "https://classics.uc.edu/nestor/images/stories/annual_issues/nestor_2025.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "BIBLIOGRAPHIC",
    "files": null,
    "private_path": "references/inbox/nestor-2025-annual/nestor_2025.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4a7002dc1d16",
+   "work_id": "77b59933-68ff-513a-bfb4-24d46782a84e",
    "citation": "Ma, Yiran Rex (2026). Towards Computational Chinese Paleography. arXiv:2601.06753v2. https://doi.org/10.48550/arXiv.2601.06753",
    "authors": [
     "Ma, Yiran Rex"
@@ -13972,13 +13942,13 @@
    "public_url": "https://arxiv.org/abs/2601.06753",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/oracle-bone-2026-08-13/ComputationalChinesePaleography_2601.06753.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-5cc89d374e64",
+   "work_id": "f2a66d37-1742-5e43-b18c-dfcf75663db7",
    "citation": "Wang, P., Zhang, K., Wang, X., Han, S., Liu, Y., Wan, J., Guan, H., Kuang, Z., Jin, L., Bai, X., & Liu, Y. (2024). An open dataset for oracle bone character recognition and decipherment. Scientific Data 11, 976. https://doi.org/10.1038/s41597-024-03807-x",
    "authors": [
     "Wang, Pengjie",
@@ -14003,13 +13973,13 @@
    "public_url": "https://doi.org/10.1038/s41597-024-03807-x",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/oracle-bone-2026-08-13/HUST-OBC_Wang2024_SciData_open-dataset-OBC.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c07abac78670",
+   "work_id": "b37d4951-af3c-5ae6-ba90-30c1fb3b921a",
    "citation": "Diao, Xiaolei; Zhou, Zhihan; Shi, Lida et al. (2025). InteChar: A Unified Oracle Bone Character List for Ancient Chinese Language Modeling. arXiv:2508.15791v1. https://doi.org/10.48550/arXiv.2508.15791",
    "authors": [
     "Diao, Xiaolei",
@@ -14030,13 +14000,13 @@
    "public_url": "https://arxiv.org/abs/2508.15791",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/oracle-bone-2026-08-13/InteChar_2508.15791.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-975c0865c7c7",
+   "work_id": "83219e9e-4934-5aba-9f44-da03bc2f5aa7",
    "citation": "Li, Ziqi; Chen, Zijian; Chen, Tingzhu et al. (2026). Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding. arXiv:2606.31169v1. https://doi.org/10.48550/arXiv.2606.31169",
    "authors": [
     "Li, Ziqi",
@@ -14054,13 +14024,13 @@
    "public_url": "https://arxiv.org/abs/2606.31169",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/oracle-bone-2026-08-13/OBI-SentenceLevel_2606.31169.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9843341574d2",
+   "work_id": "2ffb1e10-5cec-52c6-98fc-336c0cc0bb70",
    "citation": "Li, Bang; Luo, Donghao; Liang, Yujie et al. (2024). Oracle Bone Inscriptions Multi-modal Dataset. arXiv:2407.03900v1. https://doi.org/10.48550/arXiv.2407.03900",
    "authors": [
     "Li, Bang",
@@ -14094,13 +14064,13 @@
    "public_url": "https://arxiv.org/abs/2407.03900",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/oracle-bone-2026-08-13/OBIMD_2407.03900.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7e28a3c7670c",
+   "work_id": "d700b375-c7ad-50ef-a8b5-8a83d68612d7",
    "citation": "Li, Caoshuo; Ding, Zengmao; Hu, Xiaobin et al. (2025). OracleAgent: A Multimodal Reasoning Agent for Oracle Bone Script Research. arXiv:2510.26114v1. https://doi.org/10.48550/arXiv.2510.26114",
    "authors": [
     "Li, Caoshuo",
@@ -14130,13 +14100,13 @@
    "public_url": "https://arxiv.org/abs/2510.26114",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/oracle-bone-2026-08-13/OracleAgent_2510.26114.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-052dc3f45b68",
+   "work_id": "4a5d52cb-2b6b-59f8-9e4f-82f8fca1618a",
    "citation": "Schwartz, A. C. (2019). The Oracle Bone Inscriptions from Huayuanzhuang East. Translated with an Introduction and Commentary. Library of Sinology 3. Boston/Berlin: De Gruyter. https://doi.org/10.1515/9781501505294",
    "authors": [
     "Schwartz, Adam Craig"
@@ -14151,7 +14121,7 @@
    "public_url": "https://doi.org/10.1515/9781501505294",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/oracle-bone-2026-08-13/Schwartz2019_OracleBoneInscriptions_HuayuanzhuangEast_OA.pdf",
    "private_paths_other": [
@@ -14159,7 +14129,7 @@
    ]
   },
   {
-   "work_id": "w-6d3e67fc4298",
+   "work_id": "d95b5c99-3b31-5b4f-9bb7-6e63bfdbe6e0",
    "citation": "Packard, D. W. (1974). Minoan Linear A. Berkeley, Los Angeles, London: University of California Press. ISBN 0-520-02580-6. https://doi.org/10.1525/9780520332072",
    "authors": [
     "Packard, David W."
@@ -14174,13 +14144,13 @@
    "public_url": "https://doi.org/10.1525/9780520332072",
    "open_access": false,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/packard-1974-minoan-linear-a/Packard_1974_Minoan_Linear_A.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-a2847c7c3901",
+   "work_id": "11724066-ab1d-5a82-9c5c-c909321230ae",
    "citation": "Rachele Pierini, 'Syllabogram *65 or Logogram *129 (= far)? The Sign on Thebes Tablets, AB 65 in Linear A, and Some Remarks on the o-Stem Genitive Singular in -Xo', Studi Micenei ed Egeo-Anatolici Nuova Serie 4 (2018), pp. 111-130.",
    "authors": null,
    "year": 2018,
@@ -14193,13 +14163,13 @@
    "public_url": "https://smea.ispc.cnr.it/wp-content/uploads/2025/09/Pierini_SMEA_04.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": null,
    "private_path": "references/inbox/pierini-2018-sign-ab65-129/Pierini_SMEA_04.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-607a2e4acbf4",
+   "work_id": "9fd25eb7-4f56-5cf2-be73-02986176f0ce",
    "citation": "Revesz, P. Z. (2017). Establishing the West-Ugric Language Family with Minoan, Hattic and Hungarian by a Decipherment of Linear A. WSEAS Transactions on Information Science and Applications 14, 306-335.",
    "authors": [
     "Revesz, Peter Z."
@@ -14214,7 +14184,7 @@
    "public_url": "https://wseas.com/journals/articles.php?id=3078",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/revesz-2017-west-ugric/Revesz_2017_West_Ugric_Minoan.pdf",
    "private_paths_other": []
@@ -14267,7 +14237,7 @@
    ]
   },
   {
-   "work_id": "w-7a58de2c7e27",
+   "work_id": "708f509f-2c3c-5f3b-8972-651d4a0fe408",
    "citation": "Michael Schümann, 'The Linear A Inscription IO Za 2 - A Ritual Invocation from the Sanctuary of Tinu and Ida-Mate', self-published preprint, June 2026, version 1.0, Zenodo, DOI 10.5281/zenodo.20698076.",
    "authors": null,
    "year": null,
@@ -14280,13 +14250,13 @@
    "public_url": "https://zenodo.org/records/20698076",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/schuemann-2026-io-za-2/Schuemann_Linear_A_IOZa2_en_v1.0.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-1cf4fd0d7a9b",
+   "work_id": "813eba1c-5029-58cd-8501-5826cea01b6b",
    "citation": "Brockelmann, C. (1908). Grundriss der vergleichenden Grammatik der semitischen Sprachen. I. Band: Laut- und Formenlehre. Berlin: Reuther & Reichard.",
    "authors": [
     "Brockelmann, Carl"
@@ -14301,7 +14271,7 @@
    "public_url": "https://archive.org/details/32882013310902-grundrissderver",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/Brockelmann_1908_Grundriss-vergleichenden-Grammatik-semitischen-Sprachen_Band1.pdf",
    "private_paths_other": [
@@ -14309,7 +14279,7 @@
    ]
   },
   {
-   "work_id": "w-a883d31a8c2c",
+   "work_id": "a53e3af8-8691-5656-b4a0-d392772688eb",
    "citation": "Brockelmann, C. (1913). Grundriss der vergleichenden Grammatik der semitischen Sprachen. II. Band: Syntax. Berlin: Reuther & Reichard.",
    "authors": [
     "Brockelmann, Carl"
@@ -14324,13 +14294,13 @@
    "public_url": "https://archive.org/details/BdSyntax",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Brockelmann_1913_Grundriss-vergleichenden-Grammatik-semitischen-Sprachen_Band2-Syntax.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-18ccbb5c532e",
+   "work_id": "42d4ae59-662f-5550-a433-a16e7afadb12",
    "citation": "Brown, F., Driver, S. R., & Briggs, C. A. (1907). A Hebrew and English Lexicon of the Old Testament, with an Appendix Containing the Biblical Aramaic. Oxford: Clarendon Press.",
    "authors": [
     "Brown, Francis",
@@ -14347,13 +14317,13 @@
    "public_url": "https://archive.org/details/hebrewenglishlex01brow",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/BrownDriverBriggs_1907_Hebrew-and-English-Lexicon-of-the-Old-Testament.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e91c6d928cff",
+   "work_id": "53417754-7654-5e54-aeb8-5d2e998effb9",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1964). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 1: A, Part 1. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14369,13 +14339,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-1-part-1",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_A1_1964_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4696ab8aae6b",
+   "work_id": "62f4d0e4-9a54-575b-94af-7ad24aba353c",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1968). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 1: A, Part 2. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14391,13 +14361,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-1-part-2",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_A2_1968_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-0c81f9c4e59a",
+   "work_id": "47d9a45e-bdc1-5ba3-9fee-84980322db28",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1965). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 2: B. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14413,13 +14383,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-2-b",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_B_1965_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d02ecf3cfaad",
+   "work_id": "0aea73b4-280e-546f-996c-72afa18293a4",
    "citation": "A. Leo Oppenheim (ed. in charge) (1959). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 3: D. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14434,13 +14404,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-3-d",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_D_1959_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-de31a67e9575",
+   "work_id": "00cd254d-0e7b-55e6-90e7-b680224ac62e",
    "citation": "A. Leo Oppenheim (ed. in charge) (1958). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 4: E. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14455,13 +14425,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-4-e",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_E_1958_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-89a26dcf1cb5",
+   "work_id": "8cb5258a-7f6a-5073-b20e-5a4e929fb728",
    "citation": "A. Leo Oppenheim (ed. in charge) (1956). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 5: G. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14476,13 +14446,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-5-g",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_G_1956_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d579bf36e000",
+   "work_id": "2fb013a5-8ed4-590d-99f7-5480d136c221",
    "citation": "A. Leo Oppenheim (ed. in charge) (1956). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 6: Ḫ. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14497,13 +14467,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-6-h",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_H_1956_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9475de28c702",
+   "work_id": "04ad7ec8-8f09-562d-b9cc-f7d985d13e19",
    "citation": "A. Leo Oppenheim (ed. in charge) (1960). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 7: I and J. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14518,13 +14488,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-7-i-j",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_I-J_1960_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c8bd91638357",
+   "work_id": "d6033465-2557-52d6-8155-881b4ad229f7",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1971). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 8: K. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14540,13 +14510,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-8-k",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_K_1971_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-8ad45e0e53ea",
+   "work_id": "e8ade751-0d53-575a-82df-2d44566df9ad",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1973). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 9: L. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14562,13 +14532,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-9-l",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_L_1973_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-70817119686f",
+   "work_id": "06654842-945a-5419-a691-00d5519a470b",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1977). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 10: M, Part 1. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14584,13 +14554,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-10-m-part-1",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_M1_1977_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-5086d5989d2e",
+   "work_id": "a15e00e0-5c61-5a12-b3c1-47a103d12a5a",
    "citation": "A. Leo Oppenheim and Erica Reiner (eds. in charge) (1977). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 10: M, Part 2. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)",
@@ -14606,13 +14576,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-10-m-part-2",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_M2_1977_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-0082096770f9",
+   "work_id": "14bfac3a-d025-5584-9a46-26e98397b487",
    "citation": "Erica Reiner (ed. in charge) (1980). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 11: N, Part 1. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14627,13 +14597,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-11-n-part-1",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_N1_1980_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4cf1a9362362",
+   "work_id": "5b683e11-40cc-5fdd-84f9-56fcb58e7047",
    "citation": "Erica Reiner (ed. in charge) (1980). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 11: N, Part 2. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14648,13 +14618,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-11-n-part-2",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_N2_1980_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-2edf0ec425fd",
+   "work_id": "8de577f1-216a-5f8c-b872-9e1cd6b32ea0",
    "citation": "Martha T. Roth (ed. in charge) (2005). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 12: P. Chicago: The Oriental Institute.",
    "authors": [
     "Roth, Martha T. (ed.)"
@@ -14669,13 +14639,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-12-p",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_P_2005_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-3835213465b1",
+   "work_id": "b7efa925-c845-59e8-9a2c-6ddf66a6e537",
    "citation": "Erica Reiner (ed. in charge) (1982). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 13: Q. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14690,13 +14660,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-13-q",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Q_1982_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-321a84a786d8",
+   "work_id": "908d5d9d-c96f-5d07-8163-93561892f1c4",
    "citation": "Erica Reiner and Martha T. Roth (eds. in charge) (1999). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 14: R. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)",
@@ -14712,13 +14682,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-14-r",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_R_1999_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-45e7d1364c27",
+   "work_id": "290dfaf5-7d39-515b-bb0f-60d0f961e14f",
    "citation": "Erica Reiner (ed. in charge) (1984). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 15: S. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14733,13 +14703,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-15-s",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_S_1984_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7e895712bb48",
+   "work_id": "772a8d7d-b523-5232-aa21-d44f643e898c",
    "citation": "A. Leo Oppenheim (ed. in charge) (1962). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 16: Ṣ. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14754,13 +14724,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-16-s",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Sade_1962_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-2fbb8ffd2517",
+   "work_id": "331c581f-d8ef-5fc2-b2a4-ed8dd9b61596",
    "citation": "Erica Reiner (ed. in charge) (1989). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 17: Š, Part 1. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14775,13 +14745,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-17-s-part-1",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Shin1_1989_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-25a656289278",
+   "work_id": "24ec9d56-1ca4-5749-a081-cc6f1c68f26a",
    "citation": "Erica Reiner (ed. in charge) (1992). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 17: Š, Part 2. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14796,13 +14766,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-17-s-part-2",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Shin2_1992_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-546909ae2ddf",
+   "work_id": "33560e34-8047-5eff-95c0-01029c3ebdec",
    "citation": "Erica Reiner (ed. in charge) (1992). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 17: Š, Part 3. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14817,13 +14787,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-17-s-part-3",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Shin3_1992_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-5e37de364f33",
+   "work_id": "0779632b-5d40-5686-93a3-724edd0fa6ac",
    "citation": "Erica Reiner (ed. in charge) (2006). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 18: T. Chicago: The Oriental Institute.",
    "authors": [
     "Reiner, Erica (ed.)"
@@ -14838,13 +14808,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-18-t",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_T_2006_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9ce3a154f784",
+   "work_id": "f15c1efb-bd68-51b6-9bc5-2cf91036c8d7",
    "citation": "Martha T. Roth (ed. in charge) (2006). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 19: Ṭ. Chicago: The Oriental Institute.",
    "authors": [
     "Roth, Martha T. (ed.)"
@@ -14859,13 +14829,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-19-t",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Tet_2006_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-f3522e9dd906",
+   "work_id": "97237393-20fe-5ce5-84be-c92a845765a6",
    "citation": "Martha T. Roth (ed. in charge) (2010). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 20: U and W. Chicago: The Oriental Institute.",
    "authors": [
     "Roth, Martha T. (ed.)"
@@ -14880,13 +14850,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-20-u-w",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_U-W_2010_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9087339583e3",
+   "work_id": "f02eb842-2b31-5958-a71d-678c965a4af4",
    "citation": "A. Leo Oppenheim (ed. in charge) (1961). The Assyrian Dictionary of the Oriental Institute of the University of Chicago, Volume 21: Z. Chicago: The Oriental Institute.",
    "authors": [
     "Oppenheim, A. Leo (ed.)"
@@ -14901,13 +14871,13 @@
    "public_url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary-volume-21-z",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/CAD_Z_1961_Assyrian-Dictionary.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-a59502bb1606",
+   "work_id": "8a8e3315-4168-595d-9535-319d9fcd3f7d",
    "citation": "Cooke, G. A. (1903). A Text-Book of North-Semitic Inscriptions: Moabite, Hebrew, Phoenician, Aramaic, Nabataean, Palmyrene, Jewish. Oxford: Clarendon Press.",
    "authors": [
     "Cooke, George Albert"
@@ -14922,7 +14892,7 @@
    "public_url": "https://archive.org/details/textbookofnorths00cookuoft",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/Cooke_1903_Text-Book-of-North-Semitic-Inscriptions.pdf",
    "private_paths_other": [
@@ -14930,7 +14900,7 @@
    ]
   },
   {
-   "work_id": "w-64c8973e0fb2",
+   "work_id": "198187d1-904a-599c-ba04-5103fd7dc17c",
    "citation": "Delitzsch, F. (1896). Assyrisches Handwörterbuch. Leipzig: J. C. Hinrichs.",
    "authors": [
     "Delitzsch, Friedrich"
@@ -14945,13 +14915,13 @@
    "public_url": "https://archive.org/details/assyrischeshandw00deli",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Delitzsch_1896_Assyrisches-Handwoerterbuch.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-8a481963402a",
+   "work_id": "42373a05-3bd0-5ef2-8359-4ceee0ecb15e",
    "citation": "Gesenius, W., Kautzsch, E. (ed.), Collins, G. W. (trans.), & Cowley, A. E. (rev.) (1898). Gesenius' Hebrew Grammar, as edited and enlarged by E. Kautzsch. Translated from the 25th German edition; revised to the 26th edition. Oxford: Clarendon Press.",
    "authors": [
     "Gesenius, Wilhelm",
@@ -14969,13 +14939,13 @@
    "public_url": "https://archive.org/details/geseniushebrewgr0000gese_z4h3",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Gesenius-Kautzsch-Collins-Cowley_1898_Hebrew-Grammar_1st-English-ed.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7a88f3e04f92",
+   "work_id": "2c810035-f537-5f6f-a33a-ab897eef9b2d",
    "citation": "Gesenius, W., Kautzsch, E. (ed.), & Cowley, A. E. (rev.) (1910). Gesenius' Hebrew Grammar, as edited and enlarged by the late E. Kautzsch. Second English edition, revised in accordance with the 28th German edition (1909). Oxford: Clarendon Press.",
    "authors": [
     "Gesenius, Wilhelm",
@@ -14992,7 +14962,7 @@
    "public_url": "https://archive.org/details/geseniushebrewgr00geseuoft",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/Gesenius-Kautzsch-Cowley_1910_Hebrew-Grammar_2nd-English-ed.pdf",
    "private_paths_other": [
@@ -15000,7 +14970,7 @@
    ]
   },
   {
-   "work_id": "w-6e7da605b4ab",
+   "work_id": "7eb02c92-708a-5cf6-9cd7-45f335960966",
    "citation": "Jastrow, M. (1903). A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature. Volume I (א-כ). London: Luzac; New York: G. P. Putnam's Sons.",
    "authors": [
     "Jastrow, Marcus"
@@ -15015,7 +14985,7 @@
    "public_url": "https://archive.org/details/dictionaryoftarg01jastuoft",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/Jastrow_1903_Dictionary-of-the-Targumim-Talmud-Midrashic-Literature_vol1.pdf",
    "private_paths_other": [
@@ -15023,7 +14993,7 @@
    ]
   },
   {
-   "work_id": "w-43b603ec5b24",
+   "work_id": "5889e061-5c67-581c-af54-8259c162c85b",
    "citation": "Jastrow, M. (1903). A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature. Volume II (ל-ת). London: Luzac; New York: G. P. Putnam's Sons.",
    "authors": [
     "Jastrow, Marcus"
@@ -15038,13 +15008,13 @@
    "public_url": "https://archive.org/details/adictionarytarg00jastgoog",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Jastrow_1903_Dictionary-of-the-Targumim-Talmud-Midrashic-Literature_vol2.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-fd5b1f4f19b1",
+   "work_id": "56e2a85b-e264-52ce-86e5-75518e231a24",
    "citation": "Lidzbarski, M. (1898). Handbuch der nordsemitischen Epigraphik nebst ausgewählten Inschriften. I. Text. Weimar: Emil Felber.",
    "authors": [
     "Lidzbarski, Mark"
@@ -15059,13 +15029,13 @@
    "public_url": "https://archive.org/details/handbuchdernord01lidzgoog",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Lidzbarski_1898_Handbuch-der-nordsemitischen-Epigraphik_Teil1-Text.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-4db073f40db5",
+   "work_id": "dce5564a-8515-50a2-935f-336362d46d2b",
    "citation": "Lidzbarski, M. (1898). Handbuch der nordsemitischen Epigraphik nebst ausgewählten Inschriften. II. Teil: Tafeln. Weimar: Emil Felber.",
    "authors": [
     "Lidzbarski, Mark"
@@ -15080,7 +15050,7 @@
    "public_url": "https://archive.org/details/handbuchdernords00lidzuoft",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/Lidzbarski_1898_Handbuch-der-nordsemitischen-Epigraphik_Teil2-Tafeln.pdf",
    "private_paths_other": [
@@ -15088,7 +15058,7 @@
    ]
   },
   {
-   "work_id": "w-35f2300b1ff1",
+   "work_id": "e7225c35-8873-5c5d-83d8-27e266d03cd4",
    "citation": "Payne Smith, J. (Mrs. Margoliouth) (ed.) (1903). A Compendious Syriac Dictionary, Founded upon the Thesaurus Syriacus of R. Payne Smith. Oxford: Clarendon Press.",
    "authors": [
     "Payne Smith, J. (Mrs. Margoliouth) (ed.)"
@@ -15103,7 +15073,7 @@
    "public_url": "https://archive.org/details/ACompendiousSyriacDictionarybasedOnR.PayneSmith-Vol011903Oxford",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/PayneSmith_1903_Compendious-Syriac-Dictionary.pdf",
    "private_paths_other": [
@@ -15111,7 +15081,7 @@
    ]
   },
   {
-   "work_id": "w-0b07bbdcb692",
+   "work_id": "d1d09e74-d589-5605-98ca-0c63029ee016",
    "citation": "Rendsburg, G. A. (1982). On Jan Best's \"Decipherment\" of Minoan Linear A. Journal of the Ancient Near Eastern Society 14, 79-87.",
    "authors": [
     "Rendsburg, Gary A."
@@ -15126,13 +15096,13 @@
    "public_url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/JANES_Jan-Best.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Rendsburg_1982_On-Jan-Bests-Decipherment-of-Minoan-Linear-A_JANES14.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-53b8a79c1fba",
+   "work_id": "ac3496d5-5a75-5f81-a53a-a306b2f8235b",
    "citation": "Rendsburg, G. A. (1996). \"Someone Will Succeed in Deciphering Minoan\": Cyrus H. Gordon and Minoan Linear A. The Biblical Archaeologist 59(1), 36-43. https://doi.org/10.2307/3210534",
    "authors": [
     "Rendsburg, Gary A."
@@ -15147,13 +15117,13 @@
    "public_url": "https://doi.org/10.2307/3210534",
    "open_access": false,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Rendsburg_1996_Someone-Will-Succeed-in-Deciphering-Minoan_BA59.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-0db26d5bc256",
+   "work_id": "a8825668-12fe-56f7-9b3a-bf57c201ece0",
    "citation": "Rendsburg, G. A. (1998). On the Potential Significance of the Linear A Inscriptions Recently Excavated in Israel. Aula Orientalis 16, 289-291.",
    "authors": [
     "Rendsburg, Gary A."
@@ -15168,7 +15138,7 @@
    "public_url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/AO_LinearA.pdf",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "CORE",
    "files": "2 files (full, ocr-copy)",
    "private_path": "references/inbox/semitic-2026-08-13/Rendsburg_1998_Linear-A-Inscriptions-Excavated-in-Israel_AulaOrientalis16.pdf",
    "private_paths_other": [
@@ -15176,7 +15146,7 @@
    ]
   },
   {
-   "work_id": "w-ce95dfaa2482",
+   "work_id": "29978e95-3f7c-5fba-8100-ffb01077b20a",
    "citation": "Rendsburg, G. A. (2000). Is Linear A Semitic? Sidebar to H. Shanks, Against the Tide: An Interview with Maverick Scholar Cyrus Gordon. Biblical Archaeology Review 26(6), November/December 2000, 60-61.",
    "authors": [
     "Rendsburg, Gary A."
@@ -15191,13 +15161,13 @@
    "public_url": "https://library.biblicalarchaeology.org/sidebar/is-linear-a-semitic/",
    "open_access": false,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Rendsburg_2000_Is-Linear-A-Semitic_BAR26-6_with-Shanks-interview.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e75099141f76",
+   "work_id": "c1c79f14-817d-519f-a1e7-2172736eb0d2",
    "citation": "Rendsburg, G. A. (n.d.). Jan Best and Minoan Linear A. Newsletter for Ugaritic Studies, p. 11.",
    "authors": [
     "Rendsburg, Gary A."
@@ -15212,13 +15182,13 @@
    "public_url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/NUS%20Jan%20Best%20and%20Minoan.pdf",
    "open_access": true,
    "link_status": "candidate",
-   "category": "INBOX",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Rendsburg_nd_Jan-Best-and-Minoan-Linear-A_NewsletterUgariticStudies.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-d027c4a5f078",
+   "work_id": "eb1746ba-14f1-53f7-ad46-b1cdc2461bac",
    "citation": "Wright, W. (1890). Lectures on the Comparative Grammar of the Semitic Languages. From the papers of the late William Wright. Cambridge: University Press; New York: Macmillan.",
    "authors": [
     "Wright, William"
@@ -15233,13 +15203,13 @@
    "public_url": "https://archive.org/details/lecturesoncompar00wrig_0",
    "open_access": true,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/semitic-2026-08-13/Wright_1890_Lectures-on-Comparative-Grammar-of-the-Semitic-Languages.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-142021e84be2",
+   "work_id": "6d8f1780-247f-5753-a385-6fb16cee409d",
    "citation": "Miguel Valério, 'Linguistic Awareness in the Development of the Anatolian Hieroglyphic Sign Values', Studi Micenei ed Egeo-Anatolici Nuova Serie 4 (2018), pp. 143-160.",
    "authors": null,
    "year": 2018,
@@ -15252,7 +15222,7 @@
    "public_url": "https://smea.ispc.cnr.it/wp-content/uploads/2025/09/Val%C3%A9rio_SMEA_04.pdf",
    "open_access": null,
    "link_status": "verified",
-   "category": "INBOX",
+   "category": "COMPARATIVE",
    "files": null,
    "private_path": "references/inbox/valerio-2018-anatolian-hieroglyphic/Valerio_SMEA_04.pdf",
    "private_paths_other": []
@@ -15323,7 +15293,7 @@
    "private_paths_other": []
   },
   {
-   "work_id": "w-6b0e9ef1c89a",
+   "work_id": "bb310ab4-5251-505d-adca-e0b2e6506f9d",
    "citation": "Sakellarakis, Y. and Sapouna-Sakellaraki, E. (1997). Archanes. Minoan Crete in a New Light.",
    "authors": [
     "Sakellarakis, Y.",
@@ -15339,13 +15309,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/ANZb1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-57be57c92ed2",
+   "work_id": "f5690645-2081-5805-95d7-564891dcacc6",
    "citation": "Fol, A. and Schmitt, R. (2000). A Linear A Text on a Clay Reel from Drama, South-East Bulgaria? Praehistorische Zeitschrift 75(1), 56-62. https://doi.org/10.1515/prhz.2000.75.1.56",
    "authors": [
     "Fol, A.",
@@ -15361,13 +15331,13 @@
    "public_url": "https://doi.org/10.1515/prhz.2000.75.1.56",
    "open_access": null,
    "link_status": "verified",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/DRAZg1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-89a38b717489",
+   "work_id": "8aeb8be6-9354-5a00-b126-2a81e6c41f0c",
    "citation": "Godart, L. and Olivier, J. P. (1976). Recueil des inscriptions en linéaire A. Tablettes éditées avant 1970.",
    "authors": [
     "Godart, L.",
@@ -15383,13 +15353,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/GORILA-Vol1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9df7234e5219",
+   "work_id": "0d805c48-5781-5151-8251-78ab78eb1ef9",
    "citation": "Godart, L. and Olivier, J. P. (1979). Recueil des inscriptions en linéaire A. Nodules, scellés et rondelles édités avant 1970.",
    "authors": [
     "Godart, L.",
@@ -15405,13 +15375,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/GORILA-Vol2.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-b64919651686",
+   "work_id": "bffeebd9-47d1-5ba9-b68a-a24178f4af97",
    "citation": "Godart, L. and Olivier, J. P. (1976). Recueil des inscriptions en linéaire A. [..] édités en 1975 et 1976.",
    "authors": [
     "Godart, L.",
@@ -15427,13 +15397,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/GORILA-Vol3.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-28f5e2fb4249",
+   "work_id": "e33a683f-fc16-5c44-a3e4-f508fe356c42",
    "citation": "Godart, L. and Olivier, J. P. (1982). Recueil des inscriptions en linéaire A. Autres documents.",
    "authors": [
     "Godart, L.",
@@ -15449,13 +15419,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/GORILA-Vol4.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-fbddb2d2edf7",
+   "work_id": "1994a56f-63a0-5794-aeb6-1dbc02eb84e6",
    "citation": "Godart, L. and Olivier, J. P. (1985). Recueil des inscriptions en linéaire A. Addenda, corrigenda, concordances, index et planches des signes.",
    "authors": [
     "Godart, L.",
@@ -15471,13 +15441,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/GORILA-Vol5.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-57301d2842e8",
+   "work_id": "cc60d3b5-1d86-5c7a-95b3-6fcb500851fd",
    "citation": "Halbherr, F. (1905). Lavori eseguiti dalla Missione archeologica italiana in Creta dal 15 dicembre 1903 al 15 agosto 1905. Rendiconti della Reale Accademia dei Lincei, Classe di scienze morali, storiche e filologiche.",
    "authors": [
     "Halbherr, F."
@@ -15492,13 +15462,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/HTWb229.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e30092197c69",
+   "work_id": "e903055d-2b14-53ea-9790-4c6efc17e932",
    "citation": "Kanta, A. and Perna, M. (n.d.). A Late Minoan IIIA-B bull bearing a Linear inscription from the «Piazzale dei Sacelli» of Haghia Triada. In Studi in onore di Vincenzo La Rosa, pp. 285-296.",
    "authors": [
     "Kanta, A.",
@@ -15514,13 +15484,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/HTZf.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-35101987aa0c",
+   "work_id": "9f303c62-26aa-5195-9f15-6f04176c68d9",
    "citation": "Halbherr, F., Stefani, E. and Banti, L. (n.d.). Capitolo VI. I magazzini ad est del quartiere signorile di Nord-Ovest.",
    "authors": [
     "Halbherr, F.",
@@ -15537,13 +15507,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/HTZf163.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-9e6fd109ab2f",
+   "work_id": "f692c14c-0135-5969-baa9-7b9e274c200d",
    "citation": "Perna, M. (2011). Επιγραφή Γραμμικής Γραφής Α από το σπήλαιο της Ειλειθυίας στην Ινατο. In Ελουθία Χαριστήιον. Το ιερό σπήλαιο της Ειλειθυίας στον Τσούτσουρο, pp. 38-41.",
    "authors": [
     "Perna, M."
@@ -15558,13 +15528,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/INZb1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-77d8d8005c47",
+   "work_id": "a0b4a0e2-f3a2-5f26-90ee-a7f3591f6cd2",
    "citation": "Karetsou, A. (n.d.). Δύο νέες επιγραφές Γραμμικής Γραφής Α από το ιερό κορυφής Γιούχτα.",
    "authors": [
     "Karetsou, A."
@@ -15579,13 +15549,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/IOZa15.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-de7c41703fba",
+   "work_id": "348d3ff1-83cf-5ae8-aa2a-68d022df409b",
    "citation": "Levi, D. (1959). Cronaca d'arte. La villa rurale minoica di Gortina. Bollettino d'Arte.",
    "authors": [
     "Levi, D."
@@ -15600,13 +15570,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KANZa1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-8d1e6017eb88",
+   "work_id": "40cb4392-2019-5079-a9c1-525b64750b78",
    "citation": "Hallager, E., Tzedakis, Y. and Andreadaki-Vlazaki, M. (n.d.). The Greek-Swedish-Danish Excavations at Kastelli, Khania 2010: a preliminary report. Proceedings of the Danish Institute at Athens, 209-220.",
    "authors": [
     "Hallager, E.",
@@ -15623,13 +15593,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KH102.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-7f9521d39a70",
+   "work_id": "2eb4caf4-b478-5c22-9009-fa815cefab2b",
    "citation": "Hallager, E. and Andreadaki-Vlazaki, M. (n.d.). The Greek-Swedish-Danish Excavations 2014. A preliminary report. Proceedings of the Danish Institute at Athens, 281-293. https://doi.org/10.2307/j.ctv3405qph.13",
    "authors": [
     "Hallager, E.",
@@ -15645,13 +15615,13 @@
    "public_url": "https://doi.org/10.2307/j.ctv3405qph.13",
    "open_access": null,
    "link_status": "candidate",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KH104.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e0cafbed0aed",
+   "work_id": "bd6b6379-bfa0-5082-b55a-00ba1388e122",
    "citation": "Anon. (n.d.). [untitled]. Kadmos.",
    "authors": [],
    "year": null,
@@ -15664,13 +15634,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KH92.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-2c44f496968c",
+   "work_id": "ebc9f85b-c37f-5597-8906-a76d688a6dd6",
    "citation": "Hallager, E., Vlasakis, M. and Markoulakis, S. (n.d.). New and hitherto unpublished Linear A documents from Kastelli, Khania. https://doi.org/10.1515/kadm.1991.30.1.34",
    "authors": [
     "Hallager, E.",
@@ -15687,13 +15657,13 @@
    "public_url": "https://doi.org/10.1515/kadm.1991.30.1.34",
    "open_access": null,
    "link_status": "candidate",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KH94.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-63d4a84d1fbe",
+   "work_id": "0d4fd389-10ea-506f-bb1b-e65e57580858",
    "citation": "Andreadaki-Vlazaki, M. and Hallager, E. (2018). Some unpublished Linear A documents from Khania. Kadmos 57(1-2), 33-44. https://doi.org/10.1515/kadmos-2018-0004",
    "authors": [
     "Andreadaki-Vlazaki, M.",
@@ -15709,13 +15679,13 @@
    "public_url": "https://doi.org/10.1515/kadmos-2018-0004",
    "open_access": null,
    "link_status": "verified",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KHWc2124.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-dcd2a3b9d63a",
+   "work_id": "b7abb8d5-0f95-57eb-8d89-6adea27f09a6",
    "citation": "Hallager, E. (1995). Four inscribed hanging nodules in the Heraklion Museum. Proceedings of the Danish Institute at Athens.",
    "authors": [
     "Hallager, E."
@@ -15730,13 +15700,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KNWa50.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-853f41279850",
+   "work_id": "8712a02d-f87a-56a8-a461-99321dd64c38",
    "citation": "Owens, G. A. (n.d.). A possible reading of Linear A PH Zb 4.",
    "authors": [
     "Owens, G. A."
@@ -15751,13 +15721,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "ANCILLARY",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/KNZe49.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-835ca32201d0",
+   "work_id": "dbf44ee2-01ab-5ad5-850a-d14d2b2871ce",
    "citation": "Finkelberg, M., Uchitel, A. and Ussishkin, D. (1996). A Linear A Inscription from Tel Lachish (LACH ZA 1). Tel Aviv 23(2), 195-208. https://doi.org/10.1179/tav.1996.1996.2.195",
    "authors": [
     "Finkelberg, M.",
@@ -15774,13 +15744,13 @@
    "public_url": "https://doi.org/10.1179/tav.1996.1996.2.195",
    "open_access": null,
    "link_status": "verified",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/LACHZa1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-e50c77c6fd6e",
+   "work_id": "9b721b2f-1462-57cd-9c4c-1d88d4f3e01c",
    "citation": "Anon. (n.d.). Kentro. The Newsletter of the INSTAP Study Center for East Crete 10 (Winter 2007-2008). Kentro. The Newsletter of the INSTAP Study Center for East Crete.",
    "authors": [],
    "year": null,
@@ -15793,13 +15763,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/MOZb2.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-54f5d4054658",
+   "work_id": "b2c31832-df73-58d2-aea4-fa0cdd1abe2a",
    "citation": "Palaima, T. G. (n.d.). The Inscribed Bronze 'Kessel' from Shaft Grave IV and Cretan Heirlooms of the Bronze Artist Named 'Aigeus' vel sim. in the Mycenaean Palatial Period.",
    "authors": [
     "Palaima, T. G."
@@ -15814,13 +15784,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/MYZf1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-6a63197b3971",
+   "work_id": "580da24c-08c5-54dc-b2b0-f4b8f6e97b2e",
    "citation": "Godart, L. (1989). Appendice A. L'iscrizione NE Za 1. In Scavi a Nerokourou, Kydonias, pp. 281-283.",
    "authors": [
     "Godart, L."
@@ -15835,13 +15805,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/NEZa1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-6a1dd5e2c3cb",
+   "work_id": "f44b8c4c-700b-5f94-b74d-ed0f8bae59b8",
    "citation": "Militello, P. (2016). Un nuovo frammento di tavoletta in lineare A da Festòs (PH 54). Annuario della Scuola Archeologica di Atene e delle Missioni Italiane in Oriente, 139-154.",
    "authors": [
     "Militello, P."
@@ -15856,13 +15826,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/PH54.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-edf81bce9d03",
+   "work_id": "3f9a619f-08eb-50b8-b837-64220dd51bac",
    "citation": "Knappett, C., Del Freo, M. and Zurbach, J. (2017). A fragmentary libation table with inscription in Linear A from Petsophas, Palaikastro (PK Za 27). Studi Micenei ed Egeo-Anatolici, 73-82.",
    "authors": [
     "Knappett, C.",
@@ -15879,13 +15849,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/PKZa27.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-89e37d58d99a",
+   "work_id": "0ead52c8-0f82-5d6f-8bb9-9e3841512477",
    "citation": "Del Freo, M., Zurbach, J. and Knappett, C. (2022). A Fragment of a Libation Table Inscribed in Linear A from Petsophas, Palaikastro (PK Za 28). In Megistos Kouros. Studies in Honour of Hugh Sackett, pp. 128-131.",
    "authors": [
     "Del Freo, M.",
@@ -15902,13 +15872,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/PKZa28.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-a85976d23d9e",
+   "work_id": "eae512fe-1aac-5e16-99c9-848d10b06385",
    "citation": "MacGillivray, J. A., Sackett, L. H., Driessen, J. M., Hatzaki, E. and Schoep, I. (1998). Excavations at Palaikastro, 1994 and 1996. The Annual of the British School at Athens 93, 221-268. https://doi.org/10.1017/s0068245400003440",
    "authors": [
     "MacGillivray, J. A.",
@@ -15927,13 +15897,13 @@
    "public_url": "https://doi.org/10.1017/s0068245400003440",
    "open_access": null,
    "link_status": "verified",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/PKZb24.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-c29df93c5d74",
+   "work_id": "d46edf8c-de92-5160-8d54-07d504c3ca55",
    "citation": "Perna, M., Kanta, A. and Tyree, L. (2005). An Unpublished Inscription in Linear A from the Skoteino Cave, Crete (SKO Zc 1). In Studi in onore di Enrica Fiandra. Contributi di archeologia egea e vicinorientale, pp. 321-333.",
    "authors": [
     "Perna, M.",
@@ -15950,13 +15920,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/SKOZc1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-cb4ab92288a8",
+   "work_id": "ac53ec6f-1ac9-5c7f-bd64-732409565642",
    "citation": "Karnava, A. (2005). The Tel Haror Inscription and Crete: A Further Link. In Emporia. Aegeans in the Central and Eastern Mediterranean, pp. 837-843. https://web.archive.org/web/20051222012041/http://www.ulg.ac.be/archgrec/aegaeum25.html",
    "authors": [
     "Karnava, A."
@@ -15971,13 +15941,13 @@
    "public_url": "https://web.archive.org/web/20051222012041/http://www.ulg.ac.be/archgrec/aegaeum25.html",
    "open_access": null,
    "link_status": "verified",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/TELZb1.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-fe5d94328f21",
+   "work_id": "1754bba0-dfd2-52f3-8142-6faace5725d0",
    "citation": "Boulotis, C. (2008). Οι πινακίδες Γραμμικής Α από το Ακρωτήρι (THE 7-12): όψεις της οικονομικής ζωής του οικισμού. In Ακρωτήρι Θήρας. Τριάντα χρόνια έρευνας 1967-1997.",
    "authors": [
     "Boulotis, Ch."
@@ -15992,13 +15962,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/THE7.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-28a40f6a5a86",
+   "work_id": "e3852b28-5b14-5fb3-936f-981a9abb69bd",
    "citation": "Marinatos, S. (1999). Excavations at Thera I-III, 1967-1969 seasons.",
    "authors": [
     "Marinatos, S."
@@ -16013,13 +15983,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/THEZb2.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-95f3292914b7",
+   "work_id": "9a5faa76-f727-5586-acdd-e43dd2f09603",
    "citation": "Doumas, C. (2019). Ανασκαφή Ακρωτηρίου Θήρας. Πρακτικά της εν Αθήναις Αρχαιολογικής Εταιρείας, 287-301.",
    "authors": [
     "Doumas, Ch."
@@ -16034,13 +16004,13 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/THEZg16.pdf",
    "private_paths_other": []
   },
   {
-   "work_id": "w-16e83aaaefc0",
+   "work_id": "4400b79c-b9ec-5bfa-8aab-979c683d8dc0",
    "citation": "Tzachili, I. and Georgakopoulos, K. (n.d.). Ενεπίγραφες μαρτυρίες από το ιερό κορυφής του Βρύσινα.",
    "authors": [
     "Tzachili, I.",
@@ -16056,7 +16026,7 @@
    "public_url": null,
    "open_access": null,
    "link_status": "unresolved",
-   "category": "LINEARA-XYZ-PAPERS",
+   "category": "SOURCE-EDITION",
    "files": null,
    "private_path": "sources/repos/mwenge--lineara.xyz/papers/VRYZb2.pdf",
    "private_paths_other": []

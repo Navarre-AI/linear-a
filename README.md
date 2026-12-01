@@ -51,7 +51,9 @@ All data is under `linear_a/data/`.
 | `museum_inventory` | Transcribed from GORILA. |
 | `sign_count` | Transcribed from SigLA. |
 | `signs` | Transcribed from SigLA. One entry per sign occurrence, with `n` (position), `type` (the sign siglum), `role`, `reading` and `certain`. |
-| `unicode_text` | Transcribed from lineara.xyz, or built by us from the SigLA sign list. |
+| `unicode_text` | The sign-by-sign glyph text, from lineara.xyz. Where `glyph_layer` is `lineara-raw` it is lineara.xyz's raw `transcription`, unchanged; where it is `lineara-raw+corrections` it is read from the edition named in `linear_a/data/corrections.json`; where it is `lineara-derived` it is lineara.xyz's derived `parsedInscription`, because the raw transcription is empty or is a group listing of several sealings (`glyph_layer_note` says which). It carries lacuna marks (U+1076B to U+1076F), word dividers, numerals and line breaks, and no brackets, dots or erasure marks. See `verification/lineara-raw-glyphs-2026-10-17.md`. |
+| `glyph_layer`, `glyph_layer_note` | Ours. Where `unicode_text` comes from: `lineara-raw`, `lineara-raw+corrections`, `lineara-derived`, `sigla` (no record yet) or `none`. |
+| `unicode_text_doubtful` | On the corrected records only: the offsets (0-based, by codepoint) in `unicode_text` of the signs the edition dots. |
 | `words` | Transcribed from SigLA, or from lineara.xyz. In a SigLA word, `re?` is a sign SigLA marks unsure, `[?]` is a sign SigLA shows but does not identify, `[unclassified]` is a sign SigLA labels unclassified, and a SigLA subscript is kept as a digit (`ra2`). See `verification/layer-check-2026-09-18.md`. |
 | `word_source` | Ours. Which of those two gave the `words` value. |
 | `parent_object`, `face_count` | Ours. The physical object that this face belongs to. |
@@ -118,6 +120,21 @@ defect, the cause, the fix, and the count of records that changed. The audit fil
 `sources/intermediate/sign_reconciliation.json` hold the counts that those checks
 produced.
 
+### Contested places
+
+`contested.json` lists every place where the sources this dataset draws on read a
+record differently, or where one of them says nothing: 597 entries on 423 records. Each
+entry has a kind (sign, word, lacuna, divider, numeral, line, document-identity,
+page-reference, layer-conflict, metadata), a position where a source gives one, a
+status (`open`, `resolved-by-edition`, `copies differ`) and a list of readings. Every
+reading names its source (an edition, SigLA, lineara.xyz's raw or derived layer, a
+reader's register, or our own check of the page) and the page or record it comes from.
+No field says which reading is right. Where GORILA's facsimile and normalized copy
+differ, both are listed under GORILA with the copy named. 60 entries come from the
+register of differences Andrea Catino sent on 2026-10-14, credited by name with
+Andrea's consent. The file is generated in the private companion repository by
+`scripts/build_contested.py`; the paths in `evidence_files` are paths there.
+
 ## Data descriptions
 
 Every line below is a count of what a file in this repository holds. Each one
@@ -131,7 +148,7 @@ the SigLA import before the merge, 772 records. A count from one layer does not
 refute a count from the other.
 
 1. `corpus.json` holds 1,884 of 1,884 records. 762 of 1,884 carry a `signs`
-   array, 670 of 1,884 carry a `words` field, of which 666 are non-empty, and
+   array, 705 of 1,884 carry a `words` field, of which 695 are non-empty, and
    352 of 1,884 carry `parent_object`. A record is one inscribed face, so a
    record count is not an object count.
 2. `corpus.json` holds 4,936 sign occurrences, across the 762 records that
@@ -141,9 +158,9 @@ refute a count from the other.
    leading site codes. `gorila_sign_variants.json` holds 181 of 181 sign
    records with 694 of 694 attestation references.
 4. `sources/sigla/corpus_structured.json` holds 772 of 772 records across 18 of
-   18 site labels. 432 of 772 carry a non-empty word array. Those arrays hold
-   1,228 of 1,228 entries and 793 of 793 distinct strings, of which 991 of
-   1,228 entries and 719 of 793 types carry a hyphen.
+   18 site labels. 467 of 772 carry a non-empty word array. Those arrays hold
+   1,338 of 1,338 entries and 855 of 855 distinct strings, of which 1,048 of
+   1,338 entries and 778 of 855 types carry a hyphen.
 5. The same file holds 4,935 of 4,935 parsed sign occurrences: syllabogram
    3,286, logogram 1,175, fraction 313, erasure 100 and transaction 61. At
    least one logogram-role occurrence appears in 515 of 772 records.
@@ -157,8 +174,8 @@ refute a count from the other.
    logogram 36 of 48, syllabogram 11 of 48, erasure 1 of 48 and fraction 0 of
    48. Haghia Triada holds 36 of 48. Of the 32 of 48 records typed `nodule`,
    32 of 32 hold exactly one parsed sign.
-8. The codepoint U+10655 occurs in the `unicode_text` of 272 of 1,884 records
-   of `corpus.json`. 234 of those 272 are `Wa` records, and 230 of 234 hold
+8. The codepoint U+10655 occurs in the `unicode_text` of 273 of 1,884 records
+   of `corpus.json`. 234 of those 273 are `Wa` records, and 230 of 234 hold
    exactly one Linear A codepoint. This is a different layer from item 7, and
    the two counts are not comparable.
 9. `signs.json` holds 403 of 403 top-level keys: 402 sign entries and one
@@ -226,9 +243,9 @@ One record is one inscribed face.
 - **Damage placeholders.** 358 of the 4,936 sign occurrences have `type: null`,
   `reading: null` and `certain: false`. They mark a sign position where the source reads
   damage, not a sign. Count them as positions, not as signs.
-- **Partial fields.** `words` is present on 666 records and `signs` on 762, because
+- **Partial fields.** `words` is present on 695 records and `signs` on 762, because
   SigLA carries the per-sign data and SigLA holds 772 of the 1,884 records.
-  `unicode_text` is present on 1,707 records. `period` is empty or `unknown` on 348
+  `unicode_text` is present on 1,709 records. `period` is empty or `unknown` on 348
   records.
 - **`linguistic_value` and `is_ethnographic`.** These two fields are ours. An earlier
   merge set them. They are not source data and they are not verified. Do not read them
