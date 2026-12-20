@@ -6007,7 +6007,7 @@
     "scribe": "HT Scribe 9",
     "findspot": "Casa Room 9",
     "sign_count": 20,
-    "unicode_text": "𐙳𐄒𐄊𐙇𐄕𐄍\n𐘭𐘻𐘤𐄐𐄉𐘺𐘱𐄐\n𐙂𐘰𐘅𐘹𐄍𐘠𐄍\n𐘱𐚅𐄐𐙚𐘹𐄈𐙳𐘶\n𐄎𐙂𐘁𐄙𐄕",
+    "unicode_text": "𐙳𐄒𐄊𐙇𐄕𐄎\n𐘭𐘻𐘤𐄐𐄉𐘺𐘱𐄐\n𐙂𐘰𐘅𐘹𐄍𐘠𐄍\n𐘱𐚅𐄐𐙚𐘹𐄈𐙳𐘶\n𐄎𐙂𐘁𐄙𐄕",
     "signs": [
       {
         "n": 1,
@@ -6166,7 +6166,7 @@
     "museum_inventory": "HM 1362",
     "gorila_dating": "MR I B",
     "gorila_scribe": "9 HT",
-    "glyph_layer": "lineara-raw"
+    "glyph_layer": "lineara-raw+corrections"
   },
   "HT 11a": {
     "id": "HT 11a",

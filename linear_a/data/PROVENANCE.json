@@ -84,6 +84,11 @@
           "script": "(no script here) 4 records",
           "command": "values set from the sign_corrections file in linear_a/data by a script in the private companion repository",
           "record": "RELEASE-NOTES-2026-12-20.md"
+        },
+        {
+          "script": "(no script here) HT 119",
+          "command": "values set from the sign_corrections file in linear_a/data by a script in the private companion repository",
+          "record": "RELEASE-NOTES-2026-12-20.md"
         }
       ],
       "note": "The script that first built this file is not in this repository, so the file is hand-maintained here. Every later change is a dated post-pass script in linear_a/, listed in post_passes in the order it ran."
@@ -580,7 +585,7 @@
         "the edition pages cited in each entry",
         "lineara.xyz LinearAInscriptions.js (the old text of each entry)"
       ],
-      "note": "5 records, each read twice on the printed page by separate readers. Work file in the private companion repository."
+      "note": "6 records, each checked on the printed page: five read twice by separate readers, HT 119 read once. Work file in the private companion repository."
     },
     "linear_a/data/word_corrections_2026-12-18.json": {
       "kind": "source transcription",

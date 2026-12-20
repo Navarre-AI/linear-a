@@ -209,6 +209,20 @@
     "i-na-ja-pa-qa"
    ],
    "checked": "two separate readings of the printed page, 2026-12-20. They differ on the third sign of pi-te-ri (53 or 63): the index, GORILA V, p. 150, prints 53."
+  },
+  {
+   "record": "HT 119",
+   "editions": [
+    {
+     "edition": "Godart and Olivier, GORILA I",
+     "page": "203",
+     "what": "line .1: 68, not 67"
+    }
+   ],
+   "unicode_text_old": "𐙳𐄒𐄊𐙇𐄕𐄍\n𐘭𐘻𐘤𐄐𐄉𐘺𐘱𐄐\n𐙂𐘰𐘅𐘹𐄍𐘠𐄍\n𐘱𐚅𐄐𐙚𐘹𐄈𐙳𐘶\n𐄎𐙂𐘁𐄙𐄕",
+   "unicode_text_new": "𐙳𐄒𐄊𐙇𐄕𐄎\n𐘭𐘻𐘤𐄐𐄉𐘺𐘱𐄐\n𐙂𐘰𐘅𐘹𐄍𐘠𐄍\n𐘱𐚅𐄐𐙚𐘹𐄈𐙳𐘶\n𐄎𐙂𐘁𐄙𐄕",
+   "dotted": [],
+   "checked": "read on the printed page, 2026-12-20: 68 in the drawing of line .1 and 68 again in the list below it. GORILA V, pp. 73-74 (corrigenda) has no entry for HT 119."
   }
  ]
 }
