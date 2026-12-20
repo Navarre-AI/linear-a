@@ -1,0 +1,32 @@
+{
+ "_about": "Word grouping corrections. Grouping only: sign values, dots and brackets are unchanged.",
+ "date": "2026-12-18",
+ "corrections": [
+  {
+   "record": "PE 1",
+   "old": [
+    "u-ka-re-a-se-si-na",
+    "ku-pa-ri",
+    "]gra+pa",
+    "e-ka[",
+    "]vir+[?]"
+   ],
+   "new": [
+    "u-ka-re",
+    "a-se-si-na",
+    "ku-pa-ri",
+    "]gra+pa",
+    "e-ka[",
+    "]vir+[?]"
+   ],
+   "editions": [
+    {
+     "edition": "Del Freo and Zurbach 2024, RILA Supplement 1 (EtCret 21-6)",
+     "page": "39",
+     "what": "PE 1.1-2: a divider after the third sign; u-ka-re and a-se-si-na are two groups (index p. 186: 08-09-41-06 PE 1.1-2)"
+    }
+   ],
+   "checked": "two separate readings of the printed page, 2026-12-20: signs, dots and word boundaries the same as the new text"
+  }
+ ]
+}

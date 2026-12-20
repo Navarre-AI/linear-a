@@ -58,6 +58,157 @@
     "i-ja["
    ],
    "checked": "two separate readings of the printed page, 2026-12-20: signs, dots and joined words the same as the new text"
+  },
+  {
+   "record": "PK Za 14",
+   "editions": [
+    {
+     "edition": "Godart and Olivier, GORILA IV",
+     "page": "40",
+     "what": "a: me dotted; one word tu-me-i across the two sides"
+    }
+   ],
+   "unicode_text_old": "𐝫𐘹𐘋\n𐘚𐄁𐘱𐘞𐘞𐝫",
+   "unicode_text_new": "𐝫𐘹𐘋\n𐘚𐄁𐘱𐘞𐘞𐝫",
+   "dotted": [
+    2
+   ],
+   "old": [
+    "]tu-me",
+    "ja-sa-sa["
+   ],
+   "new": [
+    "]tu-me?-i",
+    "ja-sa-sa["
+   ],
+   "checked": "two separate readings of the printed page, 2026-12-20: signs, dots and word boundaries the same as the new text"
+  },
+  {
+   "record": "PK 1",
+   "editions": [
+    {
+     "edition": "Godart and Olivier, GORILA I",
+     "page": "281",
+     "what": ".1: one word with one lost sign, si-[.]-ne-ti; dots in .4, .5, .6 and .8"
+    },
+    {
+     "edition": "Godart and Olivier, GORILA V",
+     "page": "75",
+     "what": "corrigenda, PK 1.1: a dotted stroke after ti; PK 1.6: 29-73, both dotted; ni-mi called difficult"
+    },
+    {
+     "edition": "Godart and Olivier, GORILA V",
+     "page": "257",
+     "what": "index: 77-16, 16 dotted, PK 1.1"
+    }
+   ],
+   "unicode_text_old": "𐘤𐝫𐄁𐝫𐘗𐘠𐄇𐘾𐘌𐄈\n—\n𐘇𐘬𐘍𐄇𐘷𐘳𐘙𐄇\n—\n𐘷𐘠𐘃𐄇𐘵𐘾𐘻𐘍𐘤\n—\n𐘚𐘅𐄇\n—\n𐘵𐘃𐘱𐄇\n—\n𐘴𐘅𐘹𐘲𐄇𐘝𐘻𐄇𐘹\n—\n𐘲𐄇𐙁𐘠𐘍𐘚𐘃𐄇\n—\n𐙁𐘃𐘠𐄇𐙁𐘾𐘚𐘳𐄇",
+   "unicode_text_new": "𐘤𐝫𐘗𐘠𐄁𐘾𐘌𐄈\n—\n𐘇𐘬𐘍𐄇𐘷𐘳𐘙𐄇\n—\n𐘷𐘠𐘃𐄇𐘵𐘾𐘻𐘍𐘤\n—\n𐘚𐘅𐄇\n—\n𐘵𐘃𐘱𐄇\n—\n𐘴𐘅𐘹𐘲𐄇𐘜𐘻𐄇𐘹\n—\n𐘲𐄇𐙁𐘠𐘍𐘚𐘃𐄇\n—\n𐙁𐘃𐘠𐄇𐙁𐘾𐘚𐘳𐄇",
+   "dotted": [
+    4,
+    6,
+    34,
+    35,
+    36,
+    41,
+    42,
+    52,
+    53,
+    54,
+    55,
+    70,
+    71
+   ],
+   "old": [
+    "si[",
+    "]ne-ti",
+    "ka-qa",
+    "a-du-za",
+    "ta2-ta-re",
+    "ta2-ti-te",
+    "o-ka-mi-za-si",
+    "i-na",
+    "o-te-ja",
+    "ra-na-tu-su",
+    "ni-mi",
+    "ma-ti-za-i-te",
+    "ma-te-ti",
+    "ma-ka-i-ta"
+   ],
+   "new": [
+    "si-[?]-ne-ti",
+    "ka-qa?",
+    "a-du-za",
+    "ta2-ta-re",
+    "ta2-ti-te",
+    "o-ka-mi-za-si-i?-na?",
+    "o-te?-ja?",
+    "ra-na-tu-su",
+    "pu2?-mi?",
+    "tu?-su",
+    "ma-ti-za-i-te",
+    "ma?-te?-ti",
+    "ma-ka-i-ta"
+   ],
+   "checked": "two separate readings of the printed page, 2026-12-20. They differ on the stroke after the first word (number 1 or divider): GORILA V, p. 75 settles it as a divider, dotted. The dot under sign 16 is in the index, GORILA V, p. 257, and in neither reading."
+  },
+  {
+   "record": "PK Za 11",
+   "editions": [
+    {
+     "edition": "Godart and Olivier, GORILA IV",
+     "page": "34",
+     "what": "faces a-b: the group ends in AB 01 (da, dotted), after two lost signs and no divider"
+    },
+    {
+     "edition": "Godart and Olivier, GORILA IV",
+     "page": "34",
+     "what": "a-b: one group, a-di-ki-te-te-[.]-[.]-da, da dotted"
+    },
+    {
+     "edition": "Godart and Olivier, GORILA V",
+     "page": "150",
+     "what": "index: 39-04-53, 53 dotted, PK Za 11b"
+    }
+   ],
+   "unicode_text_old": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁\n𐄁𐝫𐘙𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘘𐘾𐘅𐘠𐄁\n𐘚𐘢𐘅𐘻𐘅𐝫𐘤𐘘𐝫𐄁𐝫𐄁𐘚𐘅𐘱𐘂𐘌",
+   "unicode_text_new": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫\n𐝫𐘀𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘘𐘾𐘅𐘠𐄁\n𐘚𐘢𐘅𐘻𐘅𐝫𐘤𐘘𐝫𐄁𐘚𐘅𐘱𐘂𐘌",
+   "dotted": [
+    0,
+    15,
+    19,
+    23,
+    24,
+    25,
+    26,
+    43,
+    44,
+    45
+   ],
+   "old": [
+    "a-ta-i-*301-wa-e",
+    "a-di-ki-te-te[",
+    "]re",
+    "pi-te-ri",
+    "a-ko-a-ne",
+    "sa-sa-ra-me",
+    "u-na-ru-ka-na-ti",
+    "i-pi-na-mi-na[",
+    "]si-ru[",
+    "i-na-ja-pa-qa"
+   ],
+   "new": [
+    "a?-ta-i-*301-wa-e",
+    "a-di-ki-te-te-[?]-[?]-da?",
+    "pi-te-ri?",
+    "a-ko-a?-ne?",
+    "a?-sa-sa-ra-me",
+    "u-na-ru-ka-na-ti",
+    "i-pi-na?-mi?-na?[",
+    "]si-ru[",
+    "i-na-ja-pa-qa"
+   ],
+   "checked": "two separate readings of the printed page, 2026-12-20. They differ on the third sign of pi-te-ri (53 or 63): the index, GORILA V, p. 150, prints 53."
   }
  ]
 }

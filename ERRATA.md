@@ -9,6 +9,10 @@ Words convention: `]` before or `[` after a word marks a lacuna at that edge; a 
 written; a trailing `?` on a value marks a sign the edition dots (the convention the SigLA-sourced
 words already use). Applied by `linear_a/apply_hand_corrections_2026-10-15.py`.
 
+## 2026-12-20: PE 1, PK Za 14, PK 1 and PK Za 11, words cut or joined in the wrong place
+
+Listed with before, after and printed page in `RELEASE-NOTES-2026-12-20.md`.
+
 ## 2026-12-20: IO Za 12 and KN Za 10, words cut at the edge of the stone
 
 Listed with before, after and printed page in `RELEASE-NOTES-2026-12-20.md`.

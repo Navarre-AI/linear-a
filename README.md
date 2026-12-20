@@ -123,7 +123,7 @@ produced.
 ### Contested places
 
 `contested.json` lists every place where the sources this dataset draws on read a
-record differently, or where one of them says nothing: 597 entries on 423 records. Each
+record differently, or where one of them says nothing: 598 entries on 424 records. Each
 entry has a kind (sign, word, lacuna, divider, numeral, line, document-identity,
 page-reference, layer-conflict, metadata), a position where a source gives one, a
 status (`open`, `resolved-by-edition`, `copies differ`) and a list of readings. Every

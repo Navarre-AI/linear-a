@@ -62,14 +62,14 @@
   "../linear-a-public/linear_a/data/signs.json": "7af75c6e5ee15e44d749222d6c6cebb09b9f9f0369b3dd5b6430451314a95387"
  },
  "summary": {
-  "entries": 597,
-  "documents": 423,
+  "entries": 598,
+  "documents": 424,
   "corpus_records": 1884,
   "by_kind": {
-   "sign": 55,
+   "sign": 58,
    "word": 7,
    "lacuna": 77,
-   "divider": 77,
+   "divider": 75,
    "numeral": 2,
    "line": 12,
    "document-identity": 24,
@@ -78,25 +78,25 @@
    "metadata": 2
   },
   "by_status": {
-   "open": 362,
-   "resolved-by-edition": 210,
+   "open": 360,
+   "resolved-by-edition": 213,
    "copies differ": 25
   },
-  "documents_open": 264,
-  "readings": 1823,
+  "documents_open": 263,
+  "readings": 1832,
   "readings_by_source_kind": {
-   "edition": 711,
+   "edition": 713,
    "SigLA": 67,
-   "lineara.xyz raw": 520,
+   "lineara.xyz raw": 518,
    "lineara.xyz derived": 60,
-   "reporter's register": 60,
-   "our hand check": 60,
-   "our data": 340,
+   "reporter's register": 63,
+   "our hand check": 63,
+   "our data": 343,
    "other publication": 5
   },
   "register_rows_indexed": 60,
   "register_rows_not_indexed": 3,
-  "single_reading_entries": 54
+  "single_reading_entries": 53
  },
  "not_indexed": [
   {
@@ -30338,36 +30338,46 @@
    "other_docs": []
   },
   {
-   "id": "PK-1-divider-1",
+   "id": "PK-1-sign-1",
    "doc": "PK 1",
    "source_id": "PK 1",
-   "kind": "divider",
-   "position": {
-    "line": 1,
-    "token": 2
-   },
-   "alignment": "positioned in the stored glyph text",
+   "kind": "sign",
+   "position": null,
+   "alignment": "not aligned: the edition's point is given in words",
    "readings": [
     {
      "source": "lineara.xyz raw transcription",
      "source_kind": "lineara.xyz raw",
-     "reading": "AB041(si) # | # AB024(ne) AB037(ti) (lacuna, word divider, lacuna, with two items either side)",
-     "page": "lineara.xyz record PK1, line 1",
+     "reading": "line 1: AB041(si) # | # AB024(ne) AB037(ti) N:one AB077(ka) AB016(qa) N:two / line 2: EM DASH / line 3: AB008(a) AB051(du) AB017(za) N:one AB066(ta2) AB059(ta) AB027(re) N:one / line 4: EM DASH / line 5: AB066(ta2) AB037(ti) AB004(te) N:one AB061(o) AB077(ka) AB073(mi) AB017(za) AB041(si) / line 6: EM DASH / line 7: AB028(i) AB006(na) N:one / line 8: EM DASH / line 9: AB061(o) AB004(te) AB057(ja) N:one / line 10: EM DASH / line 11: AB060(ra) AB006(na) AB069(tu) AB058(su) N:one AB030(ni) AB073(mi) N:one AB069(tu) / line 12: EM DASH / line 13: AB058(su) N:one AB080(ma) AB037(ti) AB017(za) AB028(i) AB004(te) N:one / line 14: EM DASH / line 15: AB080(ma) AB004(te) AB037(ti) N:one AB080(ma) AB077(ka) AB028(i) AB059(ta) N:one",
+     "page": "lineara.xyz record PK1",
      "date": null,
      "note": null,
      "locator": {
       "record": "PK1",
       "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
      }
+    },
+    {
+     "source": "Godart and Olivier, GORILA I",
+     "source_kind": "edition",
+     "reading": ".1: one word with one lost sign, si-[.]-ne-ti; dots in .4, .5, .6 and .8",
+     "page": "p. 281",
+     "date": null,
+     "note": "Read on the page; the site's text was corrected on 2026-12-19.",
+     "locator": {
+      "work": "Godart and Olivier, GORILA I",
+      "page": "p. 281",
+      "file": "docs/sign_corrections_2026-12-19.json"
+     }
     }
    ],
-   "status": "open",
+   "status": "resolved-by-edition",
    "notes": [
-    "Not checked against an edition page yet."
+    "Found by lineara.eu. Corrected by lineara.eu."
    ],
-   "origin": "lacuna, divider, lacuna place PK 1 line 1",
+   "origin": "sign_corrections_2026-12-19.json PK 1",
    "evidence_files": [
-    "research/foundations-2026-10-17/step6/CONTESTED-RAW-VS-EDITION.md"
+    "docs/sign_corrections_2026-12-19.json"
    ],
    "other_docs": []
   },
@@ -30729,28 +30739,9 @@
    "doc": "PK Za 11",
    "source_id": "PK Za 11",
    "kind": "sign",
-   "position": {
-    "lines": [
-     1,
-     2,
-     3,
-     4
-    ]
-   },
-   "alignment": "lines as the verdict names them; the verdict does not say which line carries which point",
+   "position": null,
+   "alignment": "not aligned: the edition's point is given in words",
    "readings": [
-    {
-     "source": "GORILA IV (Godart and Olivier 1982)",
-     "source_kind": "edition",
-     "reading": "Page read; reading not transcribed.",
-     "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)",
-     "date": "1982",
-     "note": "Typed from the page by our hand check, 2026-10-17 (step 6, batch 05).",
-     "locator": {
-      "work": "GORILA IV (Godart and Olivier 1982)",
-      "page": "p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)"
-     }
-    },
     {
      "source": "lineara.xyz raw transcription",
      "source_kind": "lineara.xyz raw",
@@ -30762,14 +30753,28 @@
       "record": "PKZa11",
       "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
      }
+    },
+    {
+     "source": "Godart and Olivier, GORILA IV",
+     "source_kind": "edition",
+     "reading": "faces a-b: the group ends in AB 01 (da, dotted), after two lost signs and no divider",
+     "page": "p. 34",
+     "date": null,
+     "note": "Read on the page; the site's text was corrected on 2026-12-19.",
+     "locator": {
+      "work": "Godart and Olivier, GORILA IV",
+      "page": "p. 34",
+      "file": "docs/sign_corrections_2026-12-19.json"
+     }
     }
    ],
-   "status": "open",
-   "notes": [],
-   "origin": "step 6 verdict PK Za 11 (disagree; class sign reading)",
+   "status": "resolved-by-edition",
+   "notes": [
+    "Found by lineara.eu. Corrected by lineara.eu."
+   ],
+   "origin": "sign_corrections_2026-12-19.json PK Za 11",
    "evidence_files": [
-    "research/foundations-2026-10-17/step6/VERDICTS.json",
-    "research/foundations-2026-10-17/STEP-6-VERIFICATION.md"
+    "docs/sign_corrections_2026-12-19.json"
    ],
    "other_docs": []
   },
@@ -30794,22 +30799,45 @@
      "reading": "Page read; reading not transcribed.",
      "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)",
      "date": "1982",
-     "note": "Typed from the page by our hand check, 2026-10-17 (step 6, batch 05).",
+     "note": "Typed from the page by our hand check, 2026-10-17 (step 6, batch 05). The check read an earlier glyph text of this record than the one stored now.",
      "locator": {
       "work": "GORILA IV (Godart and Olivier 1982)",
       "page": "p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)"
      }
     },
     {
-     "source": "lineara.xyz raw transcription",
-     "source_kind": "lineara.xyz raw",
-     "reading": "line 1: AB008(a) AB059(ta) AB028(i) A301(*301) AB054(wa) AB038(e) | AB008(a) AB007(di) AB067(ki) AB004(te) AB004(te) # | / line 2: | # AB027(re) | AB039(pi) AB004(te) AB053(ri) | AB008(a) AB070(ko) AB008(a) AB024(ne) | AB008(a) / line 3: AB031(sa) AB031(sa) AB060(ra) AB013(me) | AB010(u) AB006(na) AB026(ru) AB077(ka) AB006(na) AB037(ti) | / line 4: AB028(i) AB039(pi) AB006(na) AB073(mi) AB006(na) # AB041(si) AB026(ru) # | # | AB028(i) AB006(na) AB057(ja) AB003(pa) AB016(qa)",
+     "source": "our glyph text, rebuilt from the edition (docs/corrections.json)",
+     "source_kind": "our data",
+     "reading": "line 1: AB008(a) AB059(ta) AB028(i) A301(*301) AB054(wa) AB038(e) | AB008(a) AB007(di) AB067(ki) AB004(te) AB004(te) # / line 2: # AB001(da) | AB039(pi) AB004(te) AB053(ri) | AB008(a) AB070(ko) AB008(a) AB024(ne) | AB008(a) / line 3: AB031(sa) AB031(sa) AB060(ra) AB013(me) | AB010(u) AB006(na) AB026(ru) AB077(ka) AB006(na) AB037(ti) | / line 4: AB028(i) AB039(pi) AB006(na) AB073(mi) AB006(na) # AB041(si) AB026(ru) # | AB028(i) AB006(na) AB057(ja) AB003(pa) AB016(qa)",
      "page": "lineara.xyz record PKZa11",
      "date": null,
      "note": null,
      "locator": {
-      "record": "PKZa11",
-      "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
+      "record": "PKZa11"
+     }
+    },
+    {
+     "source": "Andrea Catino's answers from GORILA (2026-12-15)",
+     "source_kind": "reporter's register",
+     "reading": "edition readings of this document where lineara.xyz drops a lacuna (edition line numbers) Edition readings: a-b (type 1): A-DI-KI-TE-TE-[· ·]-DA (one word on the a-b corner, two lost signs; DA dotted) [lineara: A-DI-KI-TE-TE · / · RE ·] | d (type 1): ⌊SI⌋-RU-[·] (word with a lost sign) [lineara: SI-RU · […] ·]",
+     "page": "GORILA IV p. 34",
+     "date": "2026-12-15",
+     "note": "Reported by Andrea Catino (ORCID 0009-0005-4157-5163).",
+     "locator": {
+      "work": "Andrea Catino's answers from GORILA",
+      "record": "PK-Za-11-lacuna-1",
+      "file": "references/inbox/catino-gorila-audit-2026-12-15/open_entries_answered_by_gorila_audit_v4.csv"
+     }
+    },
+    {
+     "source": "our reading of the GORILA page (2026-12-16)",
+     "source_kind": "our hand check",
+     "reading": "a ends 'sign sign-[·]'; b begins '[·]-sign(dotted) ·'. Continuous copy line .1: '...sign sign-[· ·]-sign(dotted) ·'. d: '...sign5⌞ (blank) ⌟ sign sign-[·] · sign sign sign sign sign'; continuous .4 the same: '⌞ ⌟ sign sign-[·] · ...'.",
+     "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg)",
+     "date": "2026-12-16",
+     "note": "Agrees: across the a-b corner the edition prints one word ending TE-TE-[· ·]-(dotted sign), two lost signs joined by hyphens, no divider inside; and on d RU-[·], a word with one lost sign, then a divider. Differs: SI is not between half brackets; the half brackets ⌞ ⌟ enclose an empty space before SI. Our lineara.xyz raw drops both lacunae as written by the edition: at a-b it has '# |' / '| #' (dividers inside the word, one lacuna each side) and on d '# | # |' where the edition prints -[·] · .",
+     "locator": {
+      "file": "research/catino-audit-check-2026-12-16/crops/batch-5/PKZa11_p34_d_halfbr_faces.png"
      }
     }
    ],
@@ -30818,56 +30846,15 @@
    "origin": "step 6 verdict PK Za 11 (disagree; class lacuna mark)",
    "evidence_files": [
     "research/foundations-2026-10-17/step6/VERDICTS.json",
-    "research/foundations-2026-10-17/STEP-6-VERIFICATION.md"
+    "research/foundations-2026-10-17/STEP-6-VERIFICATION.md",
+    "references/inbox/catino-gorila-audit-2026-12-15/open_entries_answered_by_gorila_audit_v4.csv",
+    "research/catino-audit-check-2026-12-16/VERDICTS.json",
+    "research/catino-audit-check-2026-12-16/VERIFICATION.md"
    ],
    "other_docs": []
   },
   {
    "id": "PK-Za-11-divider-1",
-   "doc": "PK Za 11",
-   "source_id": "PK Za 11",
-   "kind": "divider",
-   "position": {
-    "line": 4,
-    "token": 9
-   },
-   "alignment": "positioned in the stored glyph text",
-   "readings": [
-    {
-     "source": "lineara.xyz raw transcription",
-     "source_kind": "lineara.xyz raw",
-     "reading": "AB041(si) AB026(ru) # | # | AB028(i) (lacuna, word divider, lacuna, with two items either side)",
-     "page": "lineara.xyz record PKZa11, line 4",
-     "date": null,
-     "note": null,
-     "locator": {
-      "record": "PKZa11",
-      "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
-     }
-    },
-    {
-     "source": "GORILA IV (Godart and Olivier 1982)",
-     "source_kind": "edition",
-     "reading": "SI RU-[.] | I NA JA PA QA : one lacuna, one divider",
-     "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)",
-     "date": "1982",
-     "note": "Read on the page by our hand check, 2026-10-17 (step 6, batch 05): lost sign and divider.",
-     "locator": {
-      "work": "GORILA IV (Godart and Olivier 1982)",
-      "page": "p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)"
-     }
-    }
-   ],
-   "status": "open",
-   "notes": [],
-   "origin": "lacuna, divider, lacuna place PK Za 11 line 4",
-   "evidence_files": [
-    "research/foundations-2026-10-17/step6/CONTESTED-RAW-VS-EDITION.md"
-   ],
-   "other_docs": []
-  },
-  {
-   "id": "PK-Za-11-divider-2",
    "doc": "PK Za 11",
    "source_id": "PK Za 11",
    "kind": "divider",
@@ -30887,22 +30874,45 @@
      "reading": "Page read; reading not transcribed.",
      "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)",
      "date": "1982",
-     "note": "Typed from the page by our hand check, 2026-10-17 (step 6, batch 05).",
+     "note": "Typed from the page by our hand check, 2026-10-17 (step 6, batch 05). The check read an earlier glyph text of this record than the one stored now.",
      "locator": {
       "work": "GORILA IV (Godart and Olivier 1982)",
       "page": "p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)"
      }
     },
     {
-     "source": "lineara.xyz raw transcription",
-     "source_kind": "lineara.xyz raw",
-     "reading": "line 1: AB008(a) AB059(ta) AB028(i) A301(*301) AB054(wa) AB038(e) | AB008(a) AB007(di) AB067(ki) AB004(te) AB004(te) # | / line 2: | # AB027(re) | AB039(pi) AB004(te) AB053(ri) | AB008(a) AB070(ko) AB008(a) AB024(ne) | AB008(a) / line 3: AB031(sa) AB031(sa) AB060(ra) AB013(me) | AB010(u) AB006(na) AB026(ru) AB077(ka) AB006(na) AB037(ti) | / line 4: AB028(i) AB039(pi) AB006(na) AB073(mi) AB006(na) # AB041(si) AB026(ru) # | # | AB028(i) AB006(na) AB057(ja) AB003(pa) AB016(qa)",
+     "source": "our glyph text, rebuilt from the edition (docs/corrections.json)",
+     "source_kind": "our data",
+     "reading": "line 1: AB008(a) AB059(ta) AB028(i) A301(*301) AB054(wa) AB038(e) | AB008(a) AB007(di) AB067(ki) AB004(te) AB004(te) # / line 2: # AB001(da) | AB039(pi) AB004(te) AB053(ri) | AB008(a) AB070(ko) AB008(a) AB024(ne) | AB008(a) / line 3: AB031(sa) AB031(sa) AB060(ra) AB013(me) | AB010(u) AB006(na) AB026(ru) AB077(ka) AB006(na) AB037(ti) | / line 4: AB028(i) AB039(pi) AB006(na) AB073(mi) AB006(na) # AB041(si) AB026(ru) # | AB028(i) AB006(na) AB057(ja) AB003(pa) AB016(qa)",
      "page": "lineara.xyz record PKZa11",
      "date": null,
      "note": null,
      "locator": {
-      "record": "PKZa11",
-      "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
+      "record": "PKZa11"
+     }
+    },
+    {
+     "source": "Andrea Catino's answers from GORILA (2026-12-15)",
+     "source_kind": "reporter's register",
+     "reading": "in this document the edition has: 1 lost sign(s) or lacuna Edition readings: a-b (type 1): A-DI-KI-TE-TE-[· ·]-DA (one word on the a-b corner, two lost signs; DA dotted) [lineara: A-DI-KI-TE-TE · / · RE ·] | d (type 1): ⌊SI⌋-RU-[·] (word with a lost sign) [lineara: SI-RU · […] ·]",
+     "page": "GORILA IV p. 34",
+     "date": "2026-12-15",
+     "note": "Reported by Andrea Catino (ORCID 0009-0005-4157-5163).",
+     "locator": {
+      "work": "Andrea Catino's answers from GORILA",
+      "record": "PK-Za-11-divider-2",
+      "file": "references/inbox/catino-gorila-audit-2026-12-15/open_entries_answered_by_gorila_audit_v4.csv"
+     }
+    },
+    {
+     "source": "our reading of the GORILA page (2026-12-16)",
+     "source_kind": "our hand check",
+     "reading": "Face a ends 'sign sign-[·]' and face b begins '[·]-sign(dotted) ·'; continuous copy line .1: '...TE TE-[· ·]-sign(dotted) ·' (TE by our raw's values). No divider between the TE TE group, the two lost signs and the dotted sign.",
+     "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg)",
+     "date": "2026-12-16",
+     "note": "This row has no token position; read as the a-b corner, the other lacuna place in his readings. The edition prints two lost signs inside one word there, with no divider. Our lineara.xyz raw has 'TE TE # |' at the end of line 1 and '| # RE |' at the start of line 2: two dividers inside what the edition prints as one word. His count '1 lost sign(s) or lacuna' counts the bracket group once; his own reading [· ·] (two signs) matches the page.",
+     "locator": {
+      "file": "research/catino-audit-check-2026-12-16/crops/batch-5/PKZa11_p34_cont_12.png"
      }
     }
    ],
@@ -30911,7 +30921,85 @@
    "origin": "step 6 verdict PK Za 11 (disagree; class word divider)",
    "evidence_files": [
     "research/foundations-2026-10-17/step6/VERDICTS.json",
-    "research/foundations-2026-10-17/STEP-6-VERIFICATION.md"
+    "research/foundations-2026-10-17/STEP-6-VERIFICATION.md",
+    "references/inbox/catino-gorila-audit-2026-12-15/open_entries_answered_by_gorila_audit_v4.csv",
+    "research/catino-audit-check-2026-12-16/VERDICTS.json",
+    "research/catino-audit-check-2026-12-16/VERIFICATION.md"
+   ],
+   "other_docs": []
+  },
+  {
+   "id": "PK-Za-11-sign-3",
+   "doc": "PK Za 11",
+   "source_id": "PK Za 11",
+   "kind": "sign",
+   "position": {
+    "lines": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "alignment": "lines as the verdict names them; the verdict does not say which line carries which point",
+   "readings": [
+    {
+     "source": "GORILA IV (Godart and Olivier 1982)",
+     "source_kind": "edition",
+     "reading": "Page read; reading not transcribed.",
+     "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)",
+     "date": "1982",
+     "note": "Typed from the page by our hand check, 2026-10-17 (step 6, batch 05). The check read an earlier glyph text of this record than the one stored now.",
+     "locator": {
+      "work": "GORILA IV (Godart and Olivier 1982)",
+      "page": "p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg), face-by-face transcription a-d and continuous normalized copy; facsimiles GORILA IV pp. 32-33 (scans 074, 075)"
+     }
+    },
+    {
+     "source": "our glyph text, rebuilt from the edition (docs/corrections.json)",
+     "source_kind": "our data",
+     "reading": "line 1: AB008(a) AB059(ta) AB028(i) A301(*301) AB054(wa) AB038(e) | AB008(a) AB007(di) AB067(ki) AB004(te) AB004(te) # / line 2: # AB001(da) | AB039(pi) AB004(te) AB053(ri) | AB008(a) AB070(ko) AB008(a) AB024(ne) | AB008(a) / line 3: AB031(sa) AB031(sa) AB060(ra) AB013(me) | AB010(u) AB006(na) AB026(ru) AB077(ka) AB006(na) AB037(ti) | / line 4: AB028(i) AB039(pi) AB006(na) AB073(mi) AB006(na) # AB041(si) AB026(ru) # | AB028(i) AB006(na) AB057(ja) AB003(pa) AB016(qa)",
+     "page": "lineara.xyz record PKZa11",
+     "date": null,
+     "note": null,
+     "locator": {
+      "record": "PKZa11"
+     }
+    },
+    {
+     "source": "Andrea Catino's answers from GORILA (2026-12-15)",
+     "source_kind": "reporter's register",
+     "reading": "sign-related rows of this document: dotted, restored, erased or different signs (edition line numbers; the audit did not re-read sign identity) Edition readings: a-b (type 2): DA dotted [lineara: RE certain] | a-d (type 2): other dotted signs on all faces (a: initial A) and SI between half brackets [lineara: certain]",
+     "page": "GORILA IV p. 34",
+     "date": "2026-12-15",
+     "note": "Reported by Andrea Catino (ORCID 0009-0005-4157-5163).",
+     "locator": {
+      "work": "Andrea Catino's answers from GORILA",
+      "record": "PK-Za-11-sign-2",
+      "file": "references/inbox/catino-gorila-audit-2026-12-15/open_entries_answered_by_gorila_audit_v4.csv"
+     }
+    },
+    {
+     "source": "our reading of the GORILA page (2026-12-16)",
+     "source_kind": "our hand check",
+     "reading": "The continuous copy (lower half) repeats this: .1 ends -[· ·]-(dotted bar sign) · ; .4 '...sign5⌞ ⌟ sign sign-[·] · ...'. Notes: '.a Dernier signe pourrait a la rigueur etre' three alternative signs; '.d' three signs (third dotted) 'n'est pas exclu'.",
+     "page": "GORILA IV p. 34 (gorila/raw-pages/vol4/EtCret_21-4_1982_076.jpg); facsimiles c, d on p. 33 (EtCret_21-4_1982_075.jpg)",
+     "date": "2026-12-16",
+     "note": "Agrees: the sign at the start of face b (after [·]-) is dotted; the initial sign of face a is dotted; faces a, b and d carry dotted signs. Differs: face c has no dotted sign in the face-by-face copy (so not 'all faces'); and the half brackets on d do not enclose SI: the page prints sign5⌞, an empty space, ⌟ and then SI outside them. Sign identity was not re-read: the dotted sign on b is drawn as a vertical stroke with a short bar to the right; our lineara.xyz raw reads RE (AB027) at that place, given as certain.",
+     "locator": {
+      "file": "research/catino-audit-check-2026-12-16/crops/batch-5/PKZa11_p34_faces_ab.png"
+     }
+    }
+   ],
+   "status": "open",
+   "notes": [],
+   "origin": "step 6 verdict PK Za 11 (disagree; class sign reading)",
+   "evidence_files": [
+    "research/foundations-2026-10-17/step6/VERDICTS.json",
+    "research/foundations-2026-10-17/STEP-6-VERIFICATION.md",
+    "references/inbox/catino-gorila-audit-2026-12-15/open_entries_answered_by_gorila_audit_v4.csv",
+    "research/catino-audit-check-2026-12-16/VERDICTS.json",
+    "research/catino-audit-check-2026-12-16/VERIFICATION.md"
    ],
    "other_docs": []
   },
@@ -31070,6 +31158,50 @@
    "evidence_files": [
     "research/foundations-2026-10-17/step6/VERDICTS.json",
     "research/foundations-2026-10-17/STEP-6-VERIFICATION.md"
+   ],
+   "other_docs": []
+  },
+  {
+   "id": "PK-Za-14-sign-1",
+   "doc": "PK Za 14",
+   "source_id": "PK Za 14",
+   "kind": "sign",
+   "position": null,
+   "alignment": "not aligned: the edition's point is given in words",
+   "readings": [
+    {
+     "source": "lineara.xyz raw transcription",
+     "source_kind": "lineara.xyz raw",
+     "reading": "line 1: # AB069(tu) AB013(me) / line 2: AB028(i) | AB057(ja) AB031(sa) AB031(sa) #",
+     "page": "lineara.xyz record PKZa14",
+     "date": null,
+     "note": null,
+     "locator": {
+      "record": "PKZa14",
+      "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
+     }
+    },
+    {
+     "source": "Godart and Olivier, GORILA IV",
+     "source_kind": "edition",
+     "reading": "a: me dotted; one word tu-me-i across the two sides",
+     "page": "p. 40",
+     "date": null,
+     "note": "Read on the page; the site's text was corrected on 2026-12-19.",
+     "locator": {
+      "work": "Godart and Olivier, GORILA IV",
+      "page": "p. 40",
+      "file": "docs/sign_corrections_2026-12-19.json"
+     }
+    }
+   ],
+   "status": "resolved-by-edition",
+   "notes": [
+    "Found by lineara.eu. Corrected by lineara.eu."
+   ],
+   "origin": "sign_corrections_2026-12-19.json PK Za 14",
+   "evidence_files": [
+    "docs/sign_corrections_2026-12-19.json"
    ],
    "other_docs": []
   },

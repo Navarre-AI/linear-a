@@ -62312,7 +62312,8 @@
     "period": "",
     "unicode_text": "𐘉𐘾𐘙𐘇𐘈𐘤\n𐘅𐙂𐘂𐘭𐙇𐄔𐝫\n𐛭𐄑𐄌𐝆𐘡𐘾𐝫\n𐙇𐄖𐄈𐛭𐄒\n𐄌",
     "words": [
-      "u-ka-re-a-se-si-na",
+      "u-ka-re",
+      "a-se-si-na",
       "ku-pa-ri",
       "]gra+pa",
       "e-ka[",
@@ -62321,7 +62322,7 @@
     "word_source": "lineara",
     "linguistic_value": "high",
     "is_ethnographic": false,
-    "word_layer": "lineara.xyz transcription (raw)",
+    "word_layer": "edition (word grouping correction 2026-12-18; see linear_a/data/word_corrections_2026-12-18.json)",
     "glyph_layer": "lineara-raw"
   },
   "PE 2": {
@@ -66442,21 +66443,20 @@
     "site": "Palaikastro",
     "type": "tablet",
     "period": "LM I",
-    "unicode_text": "𐘤𐝫𐄁𐝫𐘗𐘠𐄇𐘾𐘌𐄈\n—\n𐘇𐘬𐘍𐄇𐘷𐘳𐘙𐄇\n—\n𐘷𐘠𐘃𐄇𐘵𐘾𐘻𐘍𐘤\n—\n𐘚𐘅𐄇\n—\n𐘵𐘃𐘱𐄇\n—\n𐘴𐘅𐘹𐘲𐄇𐘝𐘻𐄇𐘹\n—\n𐘲𐄇𐙁𐘠𐘍𐘚𐘃𐄇\n—\n𐙁𐘃𐘠𐄇𐙁𐘾𐘚𐘳𐄇",
+    "unicode_text": "𐘤𐝫𐘗𐘠𐄁𐘾𐘌𐄈\n—\n𐘇𐘬𐘍𐄇𐘷𐘳𐘙𐄇\n—\n𐘷𐘠𐘃𐄇𐘵𐘾𐘻𐘍𐘤\n—\n𐘚𐘅𐄇\n—\n𐘵𐘃𐘱𐄇\n—\n𐘴𐘅𐘹𐘲𐄇𐘜𐘻𐄇𐘹\n—\n𐘲𐄇𐙁𐘠𐘍𐘚𐘃𐄇\n—\n𐙁𐘃𐘠𐄇𐙁𐘾𐘚𐘳𐄇",
     "words": [
-      "si[",
-      "]ne-ti",
-      "ka-qa",
+      "si-[?]-ne-ti",
+      "ka-qa?",
       "a-du-za",
       "ta2-ta-re",
       "ta2-ti-te",
-      "o-ka-mi-za-si",
-      "i-na",
-      "o-te-ja",
+      "o-ka-mi-za-si-i?-na?",
+      "o-te?-ja?",
       "ra-na-tu-su",
-      "ni-mi",
+      "pu2?-mi?",
+      "tu?-su",
       "ma-ti-za-i-te",
-      "ma-te-ti",
+      "ma?-te?-ti",
       "ma-ka-i-ta"
     ],
     "word_source": "lineara",
@@ -66465,8 +66465,23 @@
     "gorila_ref": "1, p. 280",
     "museum_inventory": "HM 86",
     "gorila_dating": "MR I",
-    "word_layer": "lineara.xyz transcription (raw)",
-    "glyph_layer": "lineara-raw"
+    "word_layer": "edition (sign correction 2026-12-19; see linear_a/data/sign_corrections_2026-12-19.json)",
+    "glyph_layer": "lineara-raw+corrections",
+    "unicode_text_doubtful": [
+      4,
+      6,
+      34,
+      35,
+      36,
+      41,
+      42,
+      52,
+      53,
+      54,
+      55,
+      70,
+      71
+    ]
   },
   "PK 3": {
     "id": "PK 3",
@@ -66524,16 +66539,15 @@
     "site": "Palaikastro",
     "type": "stone_vessel",
     "period": "",
-    "unicode_text": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁\n𐄁𐝫𐘙𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘘𐘾𐘅𐘠𐄁\n𐘚𐘢𐘅𐘻𐘅𐝫𐘤𐘘𐝫𐄁𐝫𐄁𐘚𐘅𐘱𐘂𐘌",
+    "unicode_text": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫\n𐝫𐘀𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁𐘇\n𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘘𐘾𐘅𐘠𐄁\n𐘚𐘢𐘅𐘻𐘅𐝫𐘤𐘘𐝫𐄁𐘚𐘅𐘱𐘂𐘌",
     "words": [
-      "a-ta-i-*301-wa-e",
-      "a-di-ki-te-te[",
-      "]re",
-      "pi-te-ri",
-      "a-ko-a-ne",
-      "sa-sa-ra-me",
+      "a?-ta-i-*301-wa-e",
+      "a-di-ki-te-te-[?]-[?]-da?",
+      "pi-te-ri?",
+      "a-ko-a?-ne?",
+      "a?-sa-sa-ra-me",
       "u-na-ru-ka-na-ti",
-      "i-pi-na-mi-na[",
+      "i-pi-na?-mi?-na?[",
       "]si-ru[",
       "i-na-ja-pa-qa"
     ],
@@ -66542,8 +66556,20 @@
     "is_ethnographic": false,
     "gorila_ref": "4, p. 32",
     "museum_inventory": "HM 1341",
-    "word_layer": "lineara.xyz transcription (raw)",
-    "glyph_layer": "lineara-raw"
+    "word_layer": "edition (sign correction 2026-12-19; see linear_a/data/sign_corrections_2026-12-19.json)",
+    "glyph_layer": "lineara-raw+corrections",
+    "unicode_text_doubtful": [
+      0,
+      15,
+      19,
+      23,
+      24,
+      25,
+      26,
+      43,
+      44,
+      45
+    ]
   },
   "PK Za 12": {
     "id": "PK Za 12",
@@ -66589,7 +66615,7 @@
     "period": "",
     "unicode_text": "𐝫𐘹𐘋\n𐘚𐄁𐘱𐘞𐘞𐝫",
     "words": [
-      "]tu-me",
+      "]tu-me?-i",
       "ja-sa-sa["
     ],
     "word_source": "lineara",
@@ -66597,8 +66623,11 @@
     "is_ethnographic": false,
     "gorila_ref": "4, p. 40",
     "museum_inventory": "A. Nik. M. 2470",
-    "word_layer": "lineara.xyz transcription (raw)",
-    "glyph_layer": "lineara-raw"
+    "word_layer": "edition (sign correction 2026-12-19; see linear_a/data/sign_corrections_2026-12-19.json)",
+    "glyph_layer": "lineara-raw+corrections",
+    "unicode_text_doubtful": [
+      2
+    ]
   },
   "PK Za 15": {
     "id": "PK Za 15",
