@@ -1,6 +1,6 @@
 {
  "schema": "contested index v1",
- "generated": "2026-12-01",
+ "generated": "2026-12-20",
  "program": "scripts/build_contested.py in the private companion repository; this copy by scripts/build_contested_public.py",
  "note": "Generated. Do not edit by hand. One entry per contested or missing position or fact; every reading carries its source and a page or record. No entry says which reading is right. Readings name signs by their sign number and value, never as Linear A characters. Paths in inputs and evidence_files are paths in the private companion repository.",
  "credits": {
@@ -64,12 +64,12 @@
  "summary": {
   "entries": 597,
   "documents": 423,
-  "corpus_records": 1872,
+  "corpus_records": 1884,
   "by_kind": {
-   "sign": 53,
+   "sign": 55,
    "word": 7,
    "lacuna": 77,
-   "divider": 79,
+   "divider": 77,
    "numeral": 2,
    "line": 12,
    "document-identity": 24,
@@ -78,14 +78,14 @@
    "metadata": 2
   },
   "by_status": {
-   "open": 364,
-   "resolved-by-edition": 208,
+   "open": 362,
+   "resolved-by-edition": 210,
    "copies differ": 25
   },
-  "documents_open": 266,
-  "readings": 1821,
+  "documents_open": 264,
+  "readings": 1823,
   "readings_by_source_kind": {
-   "edition": 709,
+   "edition": 711,
    "SigLA": 67,
    "lineara.xyz raw": 520,
    "lineara.xyz derived": 60,
@@ -96,7 +96,7 @@
   },
   "register_rows_indexed": 60,
   "register_rows_not_indexed": 3,
-  "single_reading_entries": 56
+  "single_reading_entries": 54
  },
  "not_indexed": [
   {
@@ -20454,36 +20454,46 @@
    "other_docs": []
   },
   {
-   "id": "IO-Za-12-divider-1",
+   "id": "IO-Za-12-sign-1",
    "doc": "IO Za 12",
    "source_id": "IO Za 12",
-   "kind": "divider",
-   "position": {
-    "line": 1,
-    "token": 1
-   },
-   "alignment": "positioned in the stored glyph text",
+   "kind": "sign",
+   "position": null,
+   "alignment": "not aligned: the edition's point is given in words",
    "readings": [
     {
      "source": "lineara.xyz raw transcription",
      "source_kind": "lineara.xyz raw",
-     "reading": "# | # | AB057(ja) (lacuna, word divider, lacuna, with two items either side)",
-     "page": "lineara.xyz record IOZa12, line 1",
+     "reading": "line 1: # | # | AB057(ja) AB031(sa) / line 2: AB031(sa) AB060(ra) AB013(me) | AB028(i) AB037(ti) #",
+     "page": "lineara.xyz record IOZa12",
      "date": null,
      "note": null,
      "locator": {
       "record": "IOZa12",
       "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
      }
+    },
+    {
+     "source": "Del Freo and Zurbach 2024, RILA Supplement 1 (EtCret 21-6)",
+     "source_kind": "edition",
+     "reading": "a: two lost signs, then a divider, ja-sa; b: sa and me dotted; one word ja-sa-sa-ra-me across the two sides",
+     "page": "p. 72",
+     "date": null,
+     "note": "Read on the page; the site's text was corrected on 2026-12-19.",
+     "locator": {
+      "work": "Del Freo and Zurbach 2024, RILA Supplement 1 (EtCret 21-6)",
+      "page": "p. 72",
+      "file": "docs/sign_corrections_2026-12-19.json"
+     }
     }
    ],
-   "status": "open",
+   "status": "resolved-by-edition",
    "notes": [
-    "Not checked against an edition page yet."
+    "Found by lineara.eu. Corrected by lineara.eu."
    ],
-   "origin": "lacuna, divider, lacuna place IO Za 12 line 1",
+   "origin": "sign_corrections_2026-12-19.json IO Za 12",
    "evidence_files": [
-    "research/foundations-2026-10-17/step6/CONTESTED-RAW-VS-EDITION.md"
+    "docs/sign_corrections_2026-12-19.json"
    ],
    "other_docs": []
   },
@@ -27694,36 +27704,46 @@
    "other_docs": []
   },
   {
-   "id": "KN-Za-10-divider-1",
+   "id": "KN-Za-10-sign-1",
    "doc": "KN Za 10",
    "source_id": "KN Za 10",
-   "kind": "divider",
-   "position": {
-    "line": 2,
-    "token": 5
-   },
-   "alignment": "positioned in the stored glyph text",
+   "kind": "sign",
+   "position": null,
+   "alignment": "not aligned: the edition's point is given in words",
    "readings": [
     {
      "source": "lineara.xyz raw transcription",
      "source_kind": "lineara.xyz raw",
-     "reading": "AB001(da) AB054(wa) # | # AB051(du) AB054(wa) (lacuna, word divider, lacuna, with two items either side)",
-     "page": "lineara.xyz record KNZa10, line 2",
+     "reading": "line 1: # AB059(ta) AB055(nu) AB023(mu) AB037(ti) | AB057(ja) AB031(sa) AB031(sa) AB060(ra) AB080(ma) / line 2: AB006(na) | AB001(da) AB054(wa) # | # AB051(du) AB054(wa) AB005(to) | AB028(i) AB057(ja) #",
+     "page": "lineara.xyz record KNZa10",
      "date": null,
      "note": null,
      "locator": {
       "record": "KNZa10",
       "version": "mirror of mwenge/lineara.xyz, LinearAInscriptions.js at private commit 8532b97a 2026-05-14"
      }
+    },
+    {
+     "source": "Godart and Olivier, GORILA IV",
+     "source_kind": "edition",
+     "reading": "b: one word with one lost sign, da-wa-[.]-du-wa-to, du and to dotted; a: mu dotted",
+     "page": "p. 9",
+     "date": null,
+     "note": "Read on the page; the site's text was corrected on 2026-12-19.",
+     "locator": {
+      "work": "Godart and Olivier, GORILA IV",
+      "page": "p. 9",
+      "file": "docs/sign_corrections_2026-12-19.json"
+     }
     }
    ],
-   "status": "open",
+   "status": "resolved-by-edition",
    "notes": [
-    "Not checked against an edition page yet."
+    "Found by lineara.eu. Corrected by lineara.eu."
    ],
-   "origin": "lacuna, divider, lacuna place KN Za 10 line 2",
+   "origin": "sign_corrections_2026-12-19.json KN Za 10",
    "evidence_files": [
-    "research/foundations-2026-10-17/step6/CONTESTED-RAW-VS-EDITION.md"
+    "docs/sign_corrections_2026-12-19.json"
    ],
    "other_docs": []
   },

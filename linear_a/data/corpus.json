@@ -46892,17 +46892,20 @@
     "site": "Iouktas",
     "type": "stone_vessel",
     "period": "LM I",
-    "unicode_text": "𐝫𐄁𐝫𐄁𐘱𐘞\n𐘞𐘴𐘋𐄁𐘚𐘠𐝫",
+    "unicode_text": "𐝫𐄁𐘱𐘞\n𐘞𐘴𐘋𐄁𐘚𐘠𐝫",
     "words": [
-      "ja-sa",
-      "sa-ra-me",
+      "ja-sa-sa?-ra-me?",
       "i-ti["
     ],
     "word_source": "lineara",
     "linguistic_value": "high",
     "is_ethnographic": false,
-    "word_layer": "lineara.xyz transcription (raw)",
-    "glyph_layer": "lineara-raw"
+    "word_layer": "edition (sign correction 2026-12-19; see linear_a/data/sign_corrections_2026-12-19.json)",
+    "glyph_layer": "lineara-raw+corrections",
+    "unicode_text_doubtful": [
+      5,
+      7
+    ]
   },
   "IO Za 13": {
     "id": "IO Za 13",
@@ -59204,12 +59207,11 @@
     "site": "Knossos",
     "type": "stone_vessel",
     "period": "LM IA",
-    "unicode_text": "𐝫𐘳𐘯𐘕𐘠𐄁𐘱𐘞𐘞𐘴𐙁\n𐘅𐄁𐘀𐘮𐝫𐄁𐝫𐘬𐘮𐘄𐄁𐘚𐘱𐝫",
+    "unicode_text": "𐝫𐘳𐘯𐘕𐘠𐄁𐘱𐘞𐘞𐘴𐙁\n𐘅𐄁𐘀𐘮𐝫𐘬𐘮𐘄𐄁𐘚𐘱𐝫",
     "words": [
-      "]ta-nu-mu-ti",
-      "ja-sa-sa-ra-ma",
-      "da-wa[",
-      "]du-wa-to",
+      "]ta-nu-mu?-ti",
+      "ja-sa-sa-ra-ma-na",
+      "da-wa-[?]-du?-wa-to?",
       "i-ja["
     ],
     "word_source": "lineara",
@@ -59218,8 +59220,13 @@
     "gorila_ref": "4, p. 8",
     "museum_inventory": "HM 2100",
     "gorila_dating": "MR I",
-    "word_layer": "lineara.xyz transcription (raw)",
-    "glyph_layer": "lineara-raw"
+    "word_layer": "edition (sign correction 2026-12-19; see linear_a/data/sign_corrections_2026-12-19.json)",
+    "glyph_layer": "lineara-raw+corrections",
+    "unicode_text_doubtful": [
+      3,
+      17,
+      19
+    ]
   },
   "KN Za 17": {
     "id": "KN Za 17",

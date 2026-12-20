@@ -50,6 +50,8 @@ LINEAR_A_LO, LINEAR_A_HI = 0x10600, 0x1077F
 # museum_inventory and inventory_number: the printed apparatus gives a museum
 #   code and no number, and prints a dash for the number.
 EM_DASH_DATA_FIELDS = {
+    "unicode_text_old",  # sign_corrections, the text before and after
+    "unicode_text_new",
     "unicode_text",
     "reading_ours",
     "museum_inventory",
@@ -59,6 +61,8 @@ EM_DASH_DATA_FIELDS = {
 # Fields that carry a Linear A glyph stream.
 GLYPH_DATA_FIELDS = {
     "unicode",       # signs.json, one glyph per sign entry
+    "unicode_text_old",  # sign_corrections, the text before and after
+    "unicode_text_new",
     "unicode_text",  # corpus.json and unified_corpus_v2.json, the glyph stream
     "reading_ours",  # corpus_audit_matrix.json, a copy of the glyph stream
 }
